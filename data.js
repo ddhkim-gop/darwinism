@@ -16300,8 +16300,8 @@ window.__STATIC_DATA__ = {
           "height": "73",
           "weight": "226",
           "years_exp": 7,
-          "status": "Active",
-          "injury_status": "Out",
+          "status": "Inactive",
+          "injury_status": "IR",
           "search_rank": 17
         },
         {
@@ -17993,7 +17993,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 38
         },
         {
