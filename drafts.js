@@ -1,5 +1,5 @@
-import { api } from "./dataService.js?v=202611282236";
-import { renderNav } from "./components/nav.js?v=202611282236";
+import { api } from "./dataService.js?v=202611291235";
+import { renderNav } from "./components/nav.js?v=202611291235";
 
 function el(id) {
     return document.getElementById(id);
