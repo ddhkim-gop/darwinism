@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.youtube.com/shorts/ppFMNr7F3Ik",
+      "player": "Bijan Robinson",
+      "meta": "RB \u00b7 ATL",
+      "date": "2026-11-29",
+      "author": "AtlantaFalcons",
+      "text": "Bijan Robinson wills his way into the end zone for the TD \ud83d\ude4c FOX | NFL+ #nfl #atlantafalcons",
+      "verified": true,
+      "faves": 52,
+      "secs": 17,
+      "game_id": "401873084",
+      "game_time": "Q2 13:36",
+      "play_key": "401873084:401873084935",
+      "played_at": "2026-11-29T18:36:47Z",
+      "poster": "https://i.ytimg.com/vi/ppFMNr7F3Ik/hqdefault.jpg",
+      "published": "2026-11-29T18:51:56Z",
+      "youtube": "ppFMNr7F3Ik",
+      "author_name": "Atlanta Falcons",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.youtube.com/shorts/6dRI-ZRAqRA",
       "player": "Joe Milton",
       "meta": "QB \u00b7 PHI",
