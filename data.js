@@ -15152,7 +15152,7 @@ window.__STATIC_DATA__ = {
           "weight": "225",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 384
         },
         {
@@ -16200,6 +16200,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 148
         },
         {
+          "player_id": "11625",
+          "espn_id": null,
+          "name": "Adonai Mitchell",
+          "position": "WR",
+          "team": "NYJ",
+          "birth_date": "2002-10-08",
+          "college": "Texas",
+          "height": "74",
+          "weight": "205",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 162
+        },
+        {
           "player_id": "11628",
           "espn_id": null,
           "name": "Marvin Harrison Jr.",
@@ -16273,21 +16288,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 39
-        },
-        {
-          "player_id": "5012",
-          "espn_id": 3116365,
-          "name": "Mark Andrews",
-          "position": "TE",
-          "team": "BAL",
-          "birth_date": "1995-09-06",
-          "college": "Oklahoma",
-          "height": "77",
-          "weight": "250",
-          "years_exp": 8,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 96
         },
         {
           "player_id": "5859",
@@ -16476,21 +16476,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 75
         },
         {
-          "player_id": "11729",
-          "espn_id": null,
-          "name": "Sione Vaki",
-          "position": "RB",
-          "team": "DET",
-          "birth_date": "2001-07-30",
-          "college": "Utah",
-          "height": "71",
-          "weight": "216",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 527
-        },
-        {
           "player_id": "12489",
           "espn_id": null,
           "name": "RJ Harvey",
@@ -16564,6 +16549,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 118
+        },
+        {
+          "player_id": "2505",
+          "espn_id": 2576925,
+          "name": "Darren Waller",
+          "position": "TE",
+          "team": "CAR",
+          "birth_date": "1992-09-13",
+          "college": "Georgia Tech",
+          "height": "78",
+          "weight": "238",
+          "years_exp": 11,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 355
         },
         {
           "player_id": "3198",
@@ -17300,7 +17300,7 @@ window.__STATIC_DATA__ = {
           "weight": "231",
           "years_exp": 12,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 60
         },
         {
@@ -17621,7 +17621,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 36
         },
         {
@@ -17666,7 +17666,7 @@ window.__STATIC_DATA__ = {
           "weight": "253",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 104
         },
         {
@@ -17732,7 +17732,7 @@ window.__STATIC_DATA__ = {
           "weight": "192",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 177
         },
         {
@@ -18675,6 +18675,62 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 12,
+      "created": "Nov 29, 2026 • 9:00 AM PT",
+      "transaction_id": "1432812483034226688",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "IconicJH"
+      ],
+      "added": [
+        {
+          "name": "Adonai Mitchell",
+          "position": "WR",
+          "team": "NYJ"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Mark Andrews",
+          "position": "TE",
+          "team": "BAL"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 12,
+      "created": "Nov 29, 2026 • 8:55 AM PT",
+      "transaction_id": "1432811312496271360",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "andyxia124"
+      ],
+      "added": [
+        {
+          "name": "Darren Waller",
+          "position": "TE",
+          "team": "CAR"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 12,
@@ -25040,7 +25096,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": "CLE"
+          "team": null
         }
       ],
       "faab": 0,
@@ -26245,7 +26301,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": "CLE"
+          "team": null
         }
       ],
       "dropped": [
@@ -26670,7 +26726,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": "CLE"
+          "team": null
         }
       ],
       "faab": 0,
@@ -26831,7 +26887,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": "CLE"
+          "team": null
         }
       ],
       "dropped": [
