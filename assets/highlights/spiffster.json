@@ -1,6 +1,6 @@
 {
   "team": "spiffster",
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -223,44 +223,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1122/0d6c3ded853e4654a496f7a3e4163ab71278/0d6c3ded853e4654a496f7a3e4163ab71278.jpg",
       "published": "2026-11-23T02:04:39Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1123/0d6c3ded-853e-4654-a496-f7a3e4163ab7/0d6c3ded-853e-4654-a496-f7a3e4163ab7.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50566343/fernando-mendoza-first-td-pass-68-yard-dime-ashton-jeanty",
-      "player": "Ashton Jeanty",
-      "meta": "RB \u00b7 LV",
-      "date": "2026-11-22",
-      "author": "ESPN",
-      "text": "Fernando Mendoza's first TD pass is a 68-yard dime to Ashton Jeanty. Fernando Mendoza's first TD pass is a 68-yard dime to Ashton Jeanty ",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873075",
-      "game_id": "401873075",
-      "game_time": "Q2 2:45",
-      "play_key": "401873075:4018730751881",
-      "played_at": "2026-11-22T22:40:12Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1122/23643070-9388-49a0-8718-07cbb9ec6929/23643070-9388-49a0-8718-07cbb9ec6929.jpg",
-      "published": "2026-11-22T22:52:00Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1122/23643070-9388-49a0-8718-07cbb9ec6929/23643070-9388-49a0-8718-07cbb9ec6929.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50563596/dj-moore-breaks-sea-lion-celly-td",
-      "player": "DJ Moore",
-      "meta": "WR \u00b7 BUF",
-      "date": "2026-11-22",
-      "author": "ESPN",
-      "text": "DJ Moore breaks out sea lion celly after TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873070",
-      "game_id": "401873070",
-      "game_time": "Q2 13:23",
-      "play_key": "401873070:4018730701100",
-      "played_at": "2026-11-22T18:42:49Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1122/0d08dfb44aaa4659b8bb418db9c95994868/0d08dfb44aaa4659b8bb418db9c95994868.jpg",
-      "published": "2026-11-22T18:52:08Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1122/0d08dfb4-4aaa-4659-b8bb-418db9c95994/0d08dfb4-4aaa-4659-b8bb-418db9c95994.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50616923/falcons-play-familiar-face-kirk-cousins",
