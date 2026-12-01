@@ -521,6 +521,9 @@ https://www.espn.com/video/clip/_/id/50649803/emeka-egbuka-hauls-strike-baker-ma
 https://www.espn.com/video/clip/_/id/50649950/bucky-irving-takes-69-yards-house-bucs-td
 https://www.espn.com/video/clip/_/id/50650037/chuba-hubbard-plows-end-zone-2nd-td
 https://www.espn.com/video/clip/_/id/50650101/jalen-coker-makes-amazing-td-grab-pad-panthers-lead
+https://www.espn.com/video/clip/_/id/50650165/bucky-irving-2nd-rushing-td-pulls-bucs-closer
+https://www.espn.com/video/clip/_/id/50650280/chuba-hubbard-crosses-goal-line-3rd-td
+https://www.espn.com/video/clip/_/id/50650380/chuba-hubbard-rushes-3-scores-panthers-take-bucs
 https://www.youtube.com/shorts/-Prt969WqGo
 https://www.youtube.com/shorts/-jZihgrZ1iw
 https://www.youtube.com/shorts/-ltaiQ2cubA
@@ -557,7 +560,6 @@ https://www.youtube.com/shorts/Ax0AgGJD6Jc
 https://www.youtube.com/shorts/BKZ_OKCXMYk
 https://www.youtube.com/shorts/BWMvCJzsSVg
 https://www.youtube.com/shorts/C8ipQWaQqok
-https://www.youtube.com/shorts/C9KuTNnZX7w
 https://www.youtube.com/shorts/CLdTX8tpmcw
 https://www.youtube.com/shorts/CLsGai-oYRY
 https://www.youtube.com/shorts/CZXxG859v0Y
@@ -688,8 +690,6 @@ https://www.youtube.com/shorts/xafut2NyiaY
 https://www.youtube.com/shorts/ySavFZXJji4
 https://www.youtube.com/shorts/z-MTbpSL_pA
 https://www.youtube.com/shorts/zsVzSQUPVQc
-https://x.com/49ers/status/2124713256392552827
-https://x.com/49ers/status/2124713886653771954
 https://x.com/49ers/status/2127184696589357126
 https://x.com/49ers/status/2127185865487372666
 https://x.com/49ers/status/2127190982546608175
@@ -778,7 +778,6 @@ https://x.com/NFL/status/2098210866361671970
 https://x.com/NFL/status/2098224339447656814
 https://x.com/NFL/status/2098242171513999386
 https://x.com/NFL/status/2099205601394041343
-https://x.com/NFL/status/2124711273325892065
 https://x.com/NFL/status/2125051785492783528
 https://x.com/NFL/status/2125052896542908551
 https://x.com/NFL/status/2125056049589973501
@@ -869,6 +868,9 @@ https://x.com/NFL/status/2127598960499962035
 https://x.com/NFL/status/2127600241688097135
 https://x.com/NFL/status/2127601914175160573
 https://x.com/NFL/status/2127604366437970229
+https://x.com/NFL/status/2127604579777044725
+https://x.com/NFL/status/2127607394532536524
+https://x.com/NFL/status/2127609120413094246
 https://x.com/NFLTDsVideos/status/2098243863588540602
 https://x.com/NFLTDsVideos/status/2099189736858419294
 https://x.com/NFLTDsVideos/status/2099201418368262610
@@ -945,6 +947,7 @@ https://x.com/NFLonFOX/status/2127103005279314254
 https://x.com/NFLonFOX/status/2127116793315828029
 https://x.com/NFLonFOX/status/2127170502280040612
 https://x.com/NFLonFOX/status/2127185864531022133
+https://x.com/NFLonFOX/status/2127479402913300531
 https://x.com/Nate_Tice/status/2095691914121265331
 https://x.com/NotJustFootball/status/2095953794605645913
 https://x.com/OwenGregorian/status/2096200858102813005
