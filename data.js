@@ -15593,7 +15593,7 @@ window.__STATIC_DATA__ = {
           "weight": "207",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 13
         },
         {
@@ -17315,7 +17315,7 @@ window.__STATIC_DATA__ = {
           "weight": "223",
           "years_exp": 9,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 291
         },
         {
@@ -24122,7 +24122,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Dameon Pierce",
           "position": "RB",
-          "team": null
+          "team": "CHI"
         }
       ],
       "faab": 0,
@@ -25096,7 +25096,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": null
+          "team": "LAC"
         }
       ],
       "faab": 0,
@@ -26301,7 +26301,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": null
+          "team": "LAC"
         }
       ],
       "dropped": [
@@ -26726,7 +26726,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": null
+          "team": "LAC"
         }
       ],
       "faab": 0,
@@ -26887,7 +26887,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaleel McLaughlin",
           "position": "RB",
-          "team": null
+          "team": "LAC"
         }
       ],
       "dropped": [
@@ -27783,7 +27783,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Dameon Pierce",
           "position": "RB",
-          "team": null
+          "team": "CHI"
         }
       ],
       "dropped": [
