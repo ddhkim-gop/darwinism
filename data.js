@@ -15153,7 +15153,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 1,
           "status": "Active",
           "injury_status": "Questionable",
-          "search_rank": 383
+          "search_rank": 385
         },
         {
           "player_id": "12519",
@@ -15228,7 +15228,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 0,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 162
+          "search_rank": 161
         },
         {
           "player_id": "13968",
@@ -15444,7 +15444,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 1,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 48
+          "search_rank": 49
         },
         {
           "player_id": "13298",
@@ -15909,21 +15909,6 @@ window.__STATIC_DATA__ = {
       "roster_id": 4,
       "players": [
         {
-          "player_id": "11563",
-          "espn_id": null,
-          "name": "Bo Nix",
-          "position": "QB",
-          "team": "DEN",
-          "birth_date": "2000-02-25",
-          "college": "Oregon",
-          "height": "74",
-          "weight": "217",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 45
-        },
-        {
           "player_id": "11583",
           "espn_id": null,
           "name": "Jonathon Brooks",
@@ -15951,7 +15936,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 2,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 63
+          "search_rank": 65
         },
         {
           "player_id": "11624",
@@ -16101,7 +16086,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 6,
           "status": "Inactive",
           "injury_status": "IR",
-          "search_rank": 29
+          "search_rank": 27
         },
         {
           "player_id": "7526",
@@ -16117,21 +16102,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 42
-        },
-        {
-          "player_id": "8135",
-          "espn_id": null,
-          "name": "Treylon Burks",
-          "position": "WR",
-          "team": "WAS",
-          "birth_date": "2000-03-23",
-          "college": "Arkansas",
-          "height": "74",
-          "weight": "225",
-          "years_exp": 4,
-          "status": "Active",
-          "injury_status": "Questionable",
-          "search_rank": 679
         },
         {
           "player_id": "9226",
@@ -16638,7 +16608,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 3,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 471
+          "search_rank": 473
         },
         {
           "player_id": "9756",
@@ -16779,7 +16749,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 0,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 199
+          "search_rank": 201
         },
         {
           "player_id": "13287",
@@ -16883,7 +16853,7 @@ window.__STATIC_DATA__ = {
           "weight": "200",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 86
         },
         {
@@ -16950,7 +16920,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 2,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 22
+          "search_rank": 20
         },
         {
           "player_id": "11834",
@@ -16995,7 +16965,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 11,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 104
+          "search_rank": 105
         },
         {
           "player_id": "4217",
@@ -17315,7 +17285,7 @@ window.__STATIC_DATA__ = {
           "weight": "223",
           "years_exp": 9,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "IR",
           "search_rank": 291
         },
         {
@@ -17442,7 +17412,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 3,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 127
+          "search_rank": 125
         },
         {
           "player_id": "11560",
@@ -17733,7 +17703,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 2,
           "status": "Active",
           "injury_status": "Out",
-          "search_rank": 176
+          "search_rank": 177
         },
         {
           "player_id": "12507",
@@ -17913,7 +17883,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 3,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 63
+          "search_rank": 65
         },
         {
           "player_id": "9758",
@@ -18678,6 +18648,50 @@ window.__STATIC_DATA__ = {
     {
       "season": "2026",
       "week": 12,
+      "created": "Dec 1, 2026 • 12:09 PM PT",
+      "transaction_id": "1433584766044639232",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "Pkizzle3000"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Treylon Burks",
+          "position": "WR",
+          "team": "WAS"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 12,
+      "created": "Dec 1, 2026 • 12:09 PM PT",
+      "transaction_id": "1433584745488347136",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "Pkizzle3000"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Bo Nix",
+          "position": "QB",
+          "team": "DEN"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 12,
       "created": "Nov 29, 2026 • 9:00 AM PT",
       "transaction_id": "1432812483034226688",
       "type": "free_agent",
@@ -19256,7 +19270,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": "MIN"
+          "team": null
         }
       ],
       "faab": 0,
@@ -19958,7 +19972,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": "MIN"
+          "team": null
         }
       ],
       "dropped": [
@@ -24906,7 +24920,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": "MIN"
+          "team": null
         }
       ],
       "faab": 0,
@@ -25357,7 +25371,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": "MIN"
+          "team": null
         }
       ],
       "dropped": [
@@ -28980,7 +28994,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": "MIN"
+          "team": null
         }
       ],
       "faab": 0,
@@ -29197,7 +29211,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": "MIN"
+          "team": null
         }
       ],
       "dropped": [],
@@ -29326,7 +29340,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": "MIN"
+          "team": null
         }
       ],
       "faab": 0,
@@ -29419,7 +29433,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": "MIN"
+          "team": null
         }
       ],
       "dropped": [
@@ -30888,7 +30902,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": "MIN"
+          "team": null
         }
       ],
       "faab": 0,
@@ -34135,7 +34149,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jauan Jennings",
           "position": "WR",
-          "team": "MIN"
+          "team": null
         }
       ],
       "dropped": [],
@@ -169011,100 +169025,100 @@ window.__STATIC_DATA__ = {
     ],
     "2026": [
       {
-        "name": "eikichii952",
-        "wins": 9,
-        "losses": 2,
-        "ties": 0,
-        "pf": 1259.9,
-        "pa": 1181.22
-      },
-      {
         "name": "Paul_Yoon",
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
         "ties": 0,
-        "pf": 1416.42,
-        "pa": 1142.54
+        "pf": 1592.66,
+        "pa": 1239.38
+      },
+      {
+        "name": "eikichii952",
+        "wins": 9,
+        "losses": 3,
+        "ties": 0,
+        "pf": 1367.34,
+        "pa": 1304.54
       },
       {
         "name": "edj11102024",
         "wins": 8,
-        "losses": 3,
+        "losses": 4,
         "ties": 0,
-        "pf": 1349.48,
-        "pa": 1247.52
+        "pf": 1466.58,
+        "pa": 1400.28
       },
       {
         "name": "ddhk",
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
         "ties": 0,
-        "pf": 1316.04,
-        "pa": 1229.34
+        "pf": 1439.36,
+        "pa": 1336.78
+      },
+      {
+        "name": "IconicJH",
+        "wins": 7,
+        "losses": 5,
+        "ties": 0,
+        "pf": 1457.14,
+        "pa": 1344.0
       },
       {
         "name": "andyxia124",
         "wins": 7,
-        "losses": 4,
-        "ties": 0,
-        "pf": 1261.26,
-        "pa": 1222.56
-      },
-      {
-        "name": "IconicJH",
-        "wins": 6,
         "losses": 5,
         "ties": 0,
-        "pf": 1304.38,
-        "pa": 1226.9
+        "pf": 1354.58,
+        "pa": 1353.38
       },
       {
         "name": "sallyyoon84",
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
         "ties": 0,
-        "pf": 1274.34,
-        "pa": 1242.58
+        "pf": 1405.16,
+        "pa": 1335.9
+      },
+      {
+        "name": "jonsung",
+        "wins": 5,
+        "losses": 7,
+        "ties": 0,
+        "pf": 1384.64,
+        "pa": 1429.82
       },
       {
         "name": "danseung",
         "wins": 5,
-        "losses": 6,
-        "ties": 0,
-        "pf": 1151.06,
-        "pa": 1192.44
-      },
-      {
-        "name": "jonsung",
-        "wins": 4,
         "losses": 7,
         "ties": 0,
-        "pf": 1238.34,
-        "pa": 1349.96
+        "pf": 1247.9,
+        "pa": 1368.68
       },
       {
         "name": "spiffster",
-        "wins": 3,
+        "wins": 4,
         "losses": 8,
         "ties": 0,
-        "pf": 1183.7,
-        "pa": 1209.84
+        "pf": 1297.1,
+        "pa": 1288.68
       },
       {
         "name": "sathwikn",
         "wins": 2,
-        "losses": 9,
+        "losses": 10,
         "ties": 0,
-        "pf": 1086.3,
-        "pa": 1291.62
+        "pf": 1165.14,
+        "pa": 1405.02
       },
       {
         "name": "Pkizzle3000",
         "wins": 2,
-        "losses": 9,
+        "losses": 10,
         "ties": 0,
-        "pf": 959.82,
-        "pa": 1264.52
+        "pf": 1039.68,
+        "pa": 1410.82
       }
     ]
   },
