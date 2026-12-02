@@ -1,6 +1,6 @@
 {
   "team": "Paul_Yoon",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -82,6 +82,27 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1129/a19627b5764649c9b19ed7c90049e6dc1068/a19627b5764649c9b19ed7c90049e6dc1068.jpg",
       "published": "2026-11-29T22:44:55Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/a19627b5-7646-49c9-b19e-d7c90049e6dc/a19627b5-7646-49c9-b19e-d7c90049e6dc.mp4"
+    },
+    {
+      "url": "https://x.com/Seahawks/status/2127162186879668266",
+      "player": "Sam Darnold",
+      "meta": "QB \u00b7 SEA",
+      "date": "2026-11-29",
+      "author": "Seahawks",
+      "text": "Kupp finds the end zone \ud83d\udd25 @CooperKupp\n\n\ud83d\udcfa: @NFLonFOX",
+      "verified": true,
+      "faves": 508,
+      "secs": 15,
+      "game_id": "401873091",
+      "game_time": "Q2 13:11",
+      "play_key": "401873091:401873091955",
+      "played_at": "2026-11-29T22:03:55Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127161916024078336/img/yN8Evh3hq_qbrnwv.jpg",
+      "published": "2026-11-29T22:06:00Z",
+      "video": "https://video.twimg.com/amplify_video/2127161916024078336/vid/avc1/1920x1080/Yn15DH9UVT14l0d-.mp4",
+      "author_name": "Seattle Seahawks",
+      "avatar": "",
+      "author_verified": true
     },
     {
       "url": "https://x.com/NFL/status/2127153399145939361",
