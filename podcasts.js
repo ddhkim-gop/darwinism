@@ -23,6 +23,15 @@
 export const PODCAST_EPISODES = {
     2026: [
         {
+            title: "Episode 12 — Paul Y Breaks His Own Record",
+            date: "2026-12-02",
+            duration: "6:22",
+            slug: "2026-12-paul-y-breaks-his-own-record",
+            audio: "assets/podcasts/2026/ep12-paul-y-breaks-his-own-record.mp3",
+            art: "assets/podcasts/art/2026-12-paul-y-breaks-his-own-record.png?v=202612021646",
+            description: "Week 12: Put It In Herbert's 176.24 beat its own season record behind Chuba Hubbard's three touchdowns, and it now leads the league at 9-3 with 126 more points than anyone. MickeyC's beat eikichi with 39 points on the bench, and Jahmyr Gibbs' 45.7 led the league.",
+        },
+        {
             title: "Episode 11 — Records Both Ways",
             date: "2026-11-19",
             duration: "6:27",
