@@ -1,6 +1,6 @@
 {
   "team": "danseung",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -140,6 +140,40 @@
       "video": "https://video.twimg.com/amplify_video/2127111496861728768/vid/avc1/1920x1080/Dei1h_GsnnHObzdo.mp4",
       "author_name": "New York Giants",
       "avatar": "https://pbs.twimg.com/profile_images/1948024945973272577/q2A09qic_normal.jpg",
+      "author_verified": true
+    },
+    {
+      "url": "https://x.com/NFL/status/2127164218000728405",
+      "player": "Tyler Allgeier",
+      "meta": "RB \u00b7 ARI",
+      "date": "2026-11-29",
+      "author": "NFL",
+      "text": "Josh Johnson loses the snap, falls down, gets back up and finds Tyler Allgeier who breaks multiple tackles for the TD!\n\nWASvsAZ on FOX/FOX One\nStream on @NFLPlus",
+      "verified": false,
+      "faves": 864,
+      "secs": 13,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2127164082868674560/img/fbhk4YkzGVjoqFr8.jpg",
+      "published": "2026-11-29T22:14:05Z",
+      "video": "https://video.twimg.com/amplify_video/2127164082868674560/vid/avc1/1920x1080/tznZhNfBU4qibS7B.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
+      "url": "https://www.youtube.com/shorts/E-tawy-lNSY",
+      "player": "Tyler Allgeier",
+      "meta": "RB \u00b7 ARI",
+      "date": "2026-11-29",
+      "author": "AZCardinals",
+      "text": "new fear unlocked: trying to tackle Tyler Allgeier #nfl #azcardinals #touchdown \ud83d\udcfa Fox",
+      "verified": false,
+      "faves": 42,
+      "secs": 6,
+      "poster": "https://i.ytimg.com/vi/E-tawy-lNSY/hqdefault.jpg",
+      "published": "2026-11-29T22:24:18Z",
+      "youtube": "E-tawy-lNSY",
+      "author_name": "Arizona Cardinals",
+      "avatar": "",
       "author_verified": true
     }
   ]
