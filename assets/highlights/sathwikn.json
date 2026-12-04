@@ -1,6 +1,6 @@
 {
   "team": "sathwikn",
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -40,25 +40,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/8d109b9e-4dfa-43ce-bb4b-2f7647f56745/8d109b9e-4dfa-43ce-bb4b-2f7647f56745.jpg",
       "published": "2026-11-29T18:49:15Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/8d109b9e-4dfa-43ce-bb4b-2f7647f56745/8d109b9e-4dfa-43ce-bb4b-2f7647f56745.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50605699/jared-goff-links-sam-laporta-lions-td",
-      "player": "Sam LaPorta",
-      "meta": "TE \u00b7 DET",
-      "date": "2026-11-26",
-      "author": "ESPN",
-      "text": "Jared Goff links up with Sam LaPorta for a Lions TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873081",
-      "game_id": "401873081",
-      "game_time": "Q2 0:06",
-      "play_key": "401873081:4018730812318",
-      "played_at": "2026-11-26T19:32:59Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1126/668723a37b1b4ff0a58fad4246c8b63c975/668723a37b1b4ff0a58fad4246c8b63c975.jpg",
-      "published": "2026-11-26T19:42:09Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1126/668723a3-7b1b-4ff0-a58f-ad4246c8b63c/668723a3-7b1b-4ff0-a58f-ad4246c8b63c.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50616923/falcons-play-familiar-face-kirk-cousins",

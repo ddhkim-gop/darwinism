@@ -4519,6 +4519,16 @@
   "published": "2026-11-29T20:58:31Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/263c6f86-f9f2-496b-a090-a0988e83cc41/263c6f86-f9f2-496b-a090-a0988e83cc41.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50637101/tyler-shough-finds-devaughn-vele-late-saints-td": {
+  "espn_game": "401873087",
+  "game_id": "401873087",
+  "game_time": "Q4 0:45",
+  "play_key": "401873087:4018730873955",
+  "played_at": "2026-11-29T20:57:22Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/4940617a-7778-4b08-81cb-96f1a77e7849/4940617a-7778-4b08-81cb-96f1a77e7849.jpg",
+  "published": "2026-11-29T21:07:39Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/4940617a-7778-4b08-81cb-96f1a77e7849/4940617a-7778-4b08-81cb-96f1a77e7849.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50637112/cam-ward-finds-elic-ayomanor-cut-jags-lead": {
   "espn_game": "401873090",
   "game_id": "401873090",
@@ -5521,6 +5531,11 @@
   "poster": "https://i.ytimg.com/vi/6uoe_12OFX4/hqdefault.jpg",
   "published": "2026-10-04T20:16:35Z",
   "youtube": "6uoe_12OFX4"
+ },
+ "https://www.youtube.com/shorts/6vSyoZ_lF8c": {
+  "poster": "https://i.ytimg.com/vi/6vSyoZ_lF8c/hqdefault.jpg",
+  "published": "2026-12-03T19:39:24Z",
+  "youtube": "6vSyoZ_lF8c"
  },
  "https://www.youtube.com/shorts/74Rlq87lqWE": {
   "poster": "https://i.ytimg.com/vi/74Rlq87lqWE/hqdefault.jpg",
@@ -10379,6 +10394,11 @@
   "poster": "https://i.ytimg.com/vi/tI0d1QAMh94/hqdefault.jpg",
   "published": "2026-10-02T00:19:48Z",
   "youtube": "tI0d1QAMh94"
+ },
+ "https://www.youtube.com/shorts/tNs0HCshxOk": {
+  "poster": "https://i.ytimg.com/vi/tNs0HCshxOk/hqdefault.jpg",
+  "published": "2026-12-03T22:09:53Z",
+  "youtube": "tNs0HCshxOk"
  },
  "https://www.youtube.com/shorts/tQGa4zq4o54": {
   "poster": "https://i.ytimg.com/vi/tQGa4zq4o54/hqdefault.jpg",
@@ -18441,6 +18461,16 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2127609046643744768/img/LresgGy5ZFT0IL_z.jpg",
   "published": "2026-12-01T03:41:58Z",
   "video": "https://video.twimg.com/amplify_video/2127609046643744768/vid/avc1/1920x1080/CVMFl-ipqd4n_L2v.mp4"
+ },
+ "https://x.com/NFL/status/2128625885108662757": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2128625486708494336/img/0_xa14FIeMnSffLl.jpg",
+  "published": "2026-12-03T23:02:13Z",
+  "video": "https://video.twimg.com/amplify_video/2128625486708494336/vid/avc1/2160x3840/i1fj6FjVk4CH0rAN.mp4"
+ },
+ "https://x.com/NFL/status/2128647177622917557": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2128646819865669632/img/RPCOeLhi8-TzK0Nm.jpg",
+  "published": "2026-12-04T00:26:50Z",
+  "video": "https://video.twimg.com/amplify_video/2128646819865669632/vid/avc1/2160x3840/u4wtcPSQ7CIm365o.mp4"
  },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
