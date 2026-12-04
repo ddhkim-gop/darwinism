@@ -15152,7 +15152,7 @@ window.__STATIC_DATA__ = {
           "weight": "225",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 385
         },
         {
@@ -15362,7 +15362,7 @@ window.__STATIC_DATA__ = {
           "weight": "190",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 5
         },
         {
@@ -15415,6 +15415,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 68
+        },
+        {
+          "player_id": "11603",
+          "espn_id": null,
+          "name": "AJ Barner",
+          "position": "TE",
+          "team": "SEA",
+          "birth_date": "2002-05-03",
+          "college": "Michigan",
+          "height": "78",
+          "weight": "251",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 126
         },
         {
           "player_id": "11783",
@@ -15610,21 +15625,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": "Questionable",
           "search_rank": 56
-        },
-        {
-          "player_id": "9754",
-          "espn_id": null,
-          "name": "Quentin Johnston",
-          "position": "WR",
-          "team": "LAC",
-          "birth_date": "2001-09-06",
-          "college": "TCU",
-          "height": "74",
-          "weight": "208",
-          "years_exp": 3,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 104
         },
         {
           "player_id": "NE",
@@ -17024,7 +17024,7 @@ window.__STATIC_DATA__ = {
           "weight": "235",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 73
         },
         {
@@ -17315,7 +17315,7 @@ window.__STATIC_DATA__ = {
           "weight": "205",
           "years_exp": 9,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 196
         },
         {
@@ -17546,7 +17546,7 @@ window.__STATIC_DATA__ = {
           "weight": "209",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 52
         },
         {
@@ -17997,21 +17997,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 38
         },
         {
-          "player_id": "13274",
-          "espn_id": null,
-          "name": "Germie Bernard",
-          "position": "WR",
-          "team": "PIT",
-          "birth_date": "2003-12-02",
-          "college": "Alabama",
-          "height": "73",
-          "weight": "206",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 194
-        },
-        {
           "player_id": "13394",
           "espn_id": null,
           "name": "Josh Cameron",
@@ -18083,7 +18068,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 15
         },
         {
@@ -18175,21 +18160,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": "Questionable",
           "search_rank": 68
-        },
-        {
-          "player_id": "9502",
-          "espn_id": null,
-          "name": "Tank Dell",
-          "position": "WR",
-          "team": "HOU",
-          "birth_date": "1999-10-29",
-          "college": "Houston",
-          "height": "70",
-          "weight": "165",
-          "years_exp": 3,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 187
         },
         {
           "player_id": "SEA",
@@ -18675,6 +18645,78 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 3, 2026 • 4:32 PM PT",
+      "transaction_id": "1434375846394609664",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "eikichii952"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Tank Dell",
+          "position": "WR",
+          "team": "HOU"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 3, 2026 • 4:30 PM PT",
+      "transaction_id": "1434375376427040768",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "eikichii952"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Germie Bernard",
+          "position": "WR",
+          "team": "PIT"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 3, 2026 • 2:46 PM PT",
+      "transaction_id": "1434349155618156544",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "sallyyoon84"
+      ],
+      "added": [
+        {
+          "name": "AJ Barner",
+          "position": "TE",
+          "team": "SEA"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Quentin Johnston",
+          "position": "WR",
+          "team": "LAC"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 13,
