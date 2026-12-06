@@ -15432,21 +15432,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 126
         },
         {
-          "player_id": "11783",
-          "espn_id": null,
-          "name": "Ryan Flournoy",
-          "position": "WR",
-          "team": "DAL",
-          "birth_date": "1999-10-27",
-          "college": "Southeast Missouri State",
-          "height": "73",
-          "weight": "205",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 199
-        },
-        {
           "player_id": "12518",
           "espn_id": null,
           "name": "Tyler Warren",
@@ -18690,6 +18675,28 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 6, 2026 • 12:05 AM PT",
+      "transaction_id": "1435214623396597760",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "sallyyoon84"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Ryan Flournoy",
+          "position": "WR",
+          "team": "DAL"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 13,
