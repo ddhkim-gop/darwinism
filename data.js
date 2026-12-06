@@ -15578,7 +15578,7 @@ window.__STATIC_DATA__ = {
           "weight": "210",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "IR",
+          "injury_status": "Questionable",
           "search_rank": 117
         },
         {
@@ -15623,7 +15623,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 56
         },
         {
@@ -16486,24 +16486,9 @@ window.__STATIC_DATA__ = {
           "height": "68",
           "weight": "205",
           "years_exp": 1,
-          "status": "Inactive",
-          "injury_status": "IR",
-          "search_rank": 56
-        },
-        {
-          "player_id": "13269",
-          "espn_id": null,
-          "name": "Fernando Mendoza",
-          "position": "QB",
-          "team": "LV",
-          "birth_date": "2003-10-01",
-          "college": "Indiana",
-          "height": "77",
-          "weight": "225",
-          "years_exp": 0,
           "status": "Active",
-          "injury_status": null,
-          "search_rank": 108
+          "injury_status": "Questionable",
+          "search_rank": 56
         },
         {
           "player_id": "13276",
@@ -16551,21 +16536,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 118
         },
         {
-          "player_id": "2505",
-          "espn_id": 2576925,
-          "name": "Darren Waller",
-          "position": "TE",
-          "team": "CAR",
-          "birth_date": "1992-09-13",
-          "college": "Georgia Tech",
-          "height": "78",
-          "weight": "238",
-          "years_exp": 11,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 355
-        },
-        {
           "player_id": "3198",
           "espn_id": 3043078,
           "name": "Derrick Henry",
@@ -16596,6 +16566,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 11
         },
         {
+          "player_id": "5001",
+          "espn_id": 3117256,
+          "name": "Dalton Schultz",
+          "position": "TE",
+          "team": "HOU",
+          "birth_date": "1996-07-11",
+          "college": "Stanford",
+          "height": "77",
+          "weight": "242",
+          "years_exp": 8,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 98
+        },
+        {
           "player_id": "7547",
           "espn_id": null,
           "name": "Amon-Ra St. Brown",
@@ -16624,6 +16609,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 53
+        },
+        {
+          "player_id": "9228",
+          "espn_id": null,
+          "name": "Bryce Young",
+          "position": "QB",
+          "team": "CAR",
+          "birth_date": "2001-07-25",
+          "college": "Alabama",
+          "height": "70",
+          "weight": "204",
+          "years_exp": 3,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 130
         },
         {
           "player_id": "9229",
@@ -16707,6 +16707,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 58
         },
         {
+          "player_id": "11435",
+          "espn_id": null,
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
+          "birth_date": "1999-05-08",
+          "college": "Fort Valley State",
+          "height": "70",
+          "weight": "226",
+          "years_exp": 3,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 161
+        },
+        {
           "player_id": "1166",
           "espn_id": 14880,
           "name": "Kirk Cousins",
@@ -16762,8 +16777,8 @@ window.__STATIC_DATA__ = {
           "height": "73",
           "weight": "196",
           "years_exp": 1,
-          "status": "Active",
-          "injury_status": "Out",
+          "status": "Inactive",
+          "injury_status": "IR",
           "search_rank": 175
         },
         {
@@ -16795,21 +16810,6 @@ window.__STATIC_DATA__ = {
           "status": "Inactive",
           "injury_status": "IR",
           "search_rank": 15
-        },
-        {
-          "player_id": "13293",
-          "espn_id": null,
-          "name": "Ja'Kobi Lane",
-          "position": "WR",
-          "team": "BAL",
-          "birth_date": "2004-05-05",
-          "college": "USC",
-          "height": "76",
-          "weight": "205",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 147
         },
         {
           "player_id": "4147",
@@ -17315,7 +17315,7 @@ window.__STATIC_DATA__ = {
           "weight": "205",
           "years_exp": 9,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 196
         },
         {
@@ -17561,7 +17561,7 @@ window.__STATIC_DATA__ = {
           "weight": "209",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 52
         },
         {
@@ -18690,6 +18690,90 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 5, 2026 • 1:31 PM PT",
+      "transaction_id": "1435055063021142016",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "andyxia124"
+      ],
+      "added": [
+        {
+          "name": "Dalton Schultz",
+          "position": "TE",
+          "team": "HOU"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Darren Waller",
+          "position": "TE",
+          "team": "CAR"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 5, 2026 • 1:30 PM PT",
+      "transaction_id": "1435054727724269568",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "andyxia124"
+      ],
+      "added": [
+        {
+          "name": "Bryce Young",
+          "position": "QB",
+          "team": "CAR"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 5, 2026 • 12:27 PM PT",
+      "transaction_id": "1435038862932975616",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "sathwikn"
+      ],
+      "added": [
+        {
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Ja'Kobi Lane",
+          "position": "WR",
+          "team": "BAL"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 13,
