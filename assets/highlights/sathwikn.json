@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.youtube.com/shorts/hqkJlYfx5pk",
+      "player": "Kirk Cousins",
+      "meta": "QB \u00b7 MIN",
+      "date": "2026-12-06",
+      "author": "Vikings",
+      "text": "JUSTIN JEFFERSON 64-YARD TOUCHDOWN\ud83d\udd25 | \ud83d\udcfa: NFL on CBS",
+      "verified": true,
+      "faves": 476,
+      "secs": 37,
+      "game_id": "401873106",
+      "game_time": "Q1 2:38",
+      "play_key": "401873106:401873106670",
+      "played_at": "2026-12-06T21:48:56Z",
+      "poster": "https://i.ytimg.com/vi/hqkJlYfx5pk/hqdefault.jpg",
+      "published": "2026-12-06T21:58:01Z",
+      "youtube": "hqkJlYfx5pk",
+      "author_name": "Minnesota Vikings",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50704500/samaje-perine-plows-goal-line-bengals-td",
       "player": "Samaje Perine",
       "meta": "RB \u00b7 CIN",
