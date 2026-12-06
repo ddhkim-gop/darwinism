@@ -145,7 +145,7 @@
   "verified": false
  },
  "Eagles": {
-  "avatar": "",
+  "avatar": "https://pbs.twimg.com/profile_images/2120199899241140224/51P-5yqj_normal.jpg",
   "name": "Philadelphia Eagles",
   "verified": true
  },
@@ -335,7 +335,7 @@
   "verified": true
  },
  "Titans": {
-  "avatar": "https://pbs.twimg.com/profile_images/2123076662069792768/JIoLPoQh_normal.png",
+  "avatar": "",
   "name": "Tennessee Titans",
   "verified": true
  },
