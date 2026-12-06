@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/NFL/status/2129658838815211605",
+      "player": "Rome Odunze",
+      "meta": "WR \u00b7 CHI",
+      "date": "2026-12-06",
+      "author": "NFL",
+      "text": "CALEB SCRAMBLES AND FINDS ODUNZE FOR 6\n\nJAXvsCHI on FOX/FOX One\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 1863,
+      "secs": 16,
+      "game_id": "401873100",
+      "game_time": "Q2 0:34",
+      "play_key": "401873100:4018731002159",
+      "played_at": "2026-12-06T19:25:55Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129658768908787712/img/Y6g9u0aOSoEhM7Gt.jpg",
+      "published": "2026-12-06T19:26:48Z",
+      "video": "https://video.twimg.com/amplify_video/2129658768908787712/vid/avc1/1920x1080/Cpsh9vPmhkMs6cv5.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2129638327884349939",
       "player": "Cam Ward",
       "meta": "QB \u00b7 TEN",
@@ -65,25 +86,6 @@
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/93df5b83-5291-44d0-9a55-82083ee9854c/93df5b83-5291-44d0-9a55-82083ee9854c.mp4"
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50637112/cam-ward-finds-elic-ayomanor-cut-jags-lead",
-      "player": "Cam Ward",
-      "meta": "QB \u00b7 TEN",
-      "date": "2026-11-29",
-      "author": "ESPN",
-      "text": "Cam Ward finds Elic Ayomanor to cut into the Jags lead. Cam Ward finds Elic Ayomanor to cut into the Jags lead ",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873090",
-      "game_id": "401873090",
-      "game_time": "Q4 0:36",
-      "play_key": "401873090:4018730904350",
-      "played_at": "2026-11-29T21:02:52Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/dbd6fb73-f97c-4abf-9ffb-ab597e5dbfa2/dbd6fb73-f97c-4abf-9ffb-ab597e5dbfa2.jpg",
-      "published": "2026-11-29T21:09:57Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/dbd6fb73-f97c-4abf-9ffb-ab597e5dbfa2/dbd6fb73-f97c-4abf-9ffb-ab597e5dbfa2.mp4"
-    },
-    {
       "url": "https://www.youtube.com/shorts/gcHyUfxfurM",
       "player": "Cam Ward",
       "meta": "QB \u00b7 TEN",
@@ -101,7 +103,7 @@
       "published": "2026-11-29T20:05:47Z",
       "youtube": "gcHyUfxfurM",
       "author_name": "Tennessee Titans",
-      "avatar": "https://pbs.twimg.com/profile_images/2123076662069792768/JIoLPoQh_normal.png",
+      "avatar": "",
       "author_verified": true
     },
     {
