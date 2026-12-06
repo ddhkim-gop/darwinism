@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Titans/status/2129677552394317988",
+      "player": "Elic Ayomanor",
+      "meta": "WR \u00b7 TEN",
+      "date": "2026-12-06",
+      "author": "Titans",
+      "text": "AYOOOOOOOO\n\n\ud83d\udcfa: @NFLonCBS",
+      "verified": true,
+      "faves": 304,
+      "secs": 44,
+      "game_id": "401873102",
+      "game_time": "Q4 3:34",
+      "play_key": "401873102:4018731023696",
+      "played_at": "2026-12-06T20:38:47Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129677197744971777/img/8DdeNXHNbKH24pL-.jpg",
+      "published": "2026-12-06T20:41:10Z",
+      "video": "https://video.twimg.com/amplify_video/2129677197744971777/vid/avc1/1920x1080/4gIH5KLKn201DjRB.mp4",
+      "author_name": "Tennessee Titans",
+      "avatar": "https://pbs.twimg.com/profile_images/2123076662069792768/JIoLPoQh_normal.png",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFLonFOX/status/2127185864531022133",
       "player": "Mike Evans",
       "meta": "WR \u00b7 SF",
@@ -101,7 +122,7 @@
       "published": "2026-11-29T20:05:47Z",
       "youtube": "gcHyUfxfurM",
       "author_name": "Tennessee Titans",
-      "avatar": "",
+      "avatar": "https://pbs.twimg.com/profile_images/2123076662069792768/JIoLPoQh_normal.png",
       "author_verified": true
     },
     {
