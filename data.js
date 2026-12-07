@@ -15593,7 +15593,7 @@ window.__STATIC_DATA__ = {
           "weight": "207",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 13
         },
         {
@@ -21440,7 +21440,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "J.K. Dobbins",
           "position": "RB",
-          "team": null
+          "team": "JAX"
         }
       ],
       "faab": 0,
