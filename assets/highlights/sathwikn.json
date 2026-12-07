@@ -1,8 +1,29 @@
 {
   "team": "sathwikn",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://x.com/NFL/status/2129721420301361591",
+      "player": "Kirk Cousins",
+      "meta": "QB \u00b7 MIN",
+      "date": "2026-12-06",
+      "author": "NFL",
+      "text": "Kirk Cousins \u27a1\ufe0f Aaron Jones for the TD!\n\nCARvsMIN on CBS/Paramount+\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 843,
+      "secs": 15,
+      "game_id": "401873106",
+      "game_time": "Q3 2:38",
+      "play_key": "401873106:4018731062831",
+      "played_at": "2026-12-06T23:34:00Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129721236460863488/img/YdcP2ob-C5T3_bLH.jpg",
+      "published": "2026-12-06T23:35:29Z",
+      "video": "https://video.twimg.com/amplify_video/2129721236460863488/vid/avc1/1920x1080/igeLVVFBdZGqW__l.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
     {
       "url": "https://www.youtube.com/shorts/hqkJlYfx5pk",
       "player": "Kirk Cousins",
@@ -61,44 +82,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/c49b9850-6859-4818-957a-137a942864a5/c49b9850-6859-4818-957a-137a942864a5.jpg",
       "published": "2026-12-06T18:15:04Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/c49b9850-6859-4818-957a-137a942864a5/c49b9850-6859-4818-957a-137a942864a5.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50635307/giants-convert-4th-2-malachi-fields-td-grab",
-      "player": "Malachi Fields",
-      "meta": "WR \u00b7 NYG",
-      "date": "2026-11-29",
-      "author": "ESPN",
-      "text": "Giants convert on 4th-and-2 with Malachi Fields' TD grab",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873088",
-      "game_id": "401873088",
-      "game_time": "Q2 14:15",
-      "play_key": "401873088:401873088958",
-      "played_at": "2026-11-29T18:43:33Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/217c1d1e-8f8a-4e8b-a408-f2154a45e207/217c1d1e-8f8a-4e8b-a408-f2154a45e207.jpg",
-      "published": "2026-11-29T18:56:00Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/217c1d1e-8f8a-4e8b-a408-f2154a45e207/217c1d1e-8f8a-4e8b-a408-f2154a45e207.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50635174/kirk-cousins-connects-tj-hockenson-vikings-td",
-      "player": "Kirk Cousins",
-      "meta": "QB \u00b7 MIN",
-      "date": "2026-11-29",
-      "author": "ESPN",
-      "text": "Kirk Cousins connects with T.J. Hockenson for a Vikings TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873084",
-      "game_id": "401873084",
-      "game_time": "Q1 4:47",
-      "play_key": "401873084:401873084628",
-      "played_at": "2026-11-29T18:23:01Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1129/8d109b9e-4dfa-43ce-bb4b-2f7647f56745/8d109b9e-4dfa-43ce-bb4b-2f7647f56745.jpg",
-      "published": "2026-11-29T18:49:15Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/8d109b9e-4dfa-43ce-bb4b-2f7647f56745/8d109b9e-4dfa-43ce-bb4b-2f7647f56745.mp4"
     }
   ]
 }
