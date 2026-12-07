@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50709146/bryce-young-connects-tetairoa-mcmillan-td",
+      "player": "Tetairoa McMillan",
+      "meta": "WR \u00b7 CAR",
+      "date": "2026-12-07",
+      "author": "ESPN",
+      "text": "Bryce Young connects with Tetairoa McMillan for a TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873106",
+      "game_id": "401873106",
+      "game_time": "Q4 6:34",
+      "play_key": "401873106:4018731063752",
+      "played_at": "2026-12-07T00:08:16Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/02cd6c1d-4a65-49db-8f8c-99d95c110c83/02cd6c1d-4a65-49db-8f8c-99d95c110c83.jpg",
+      "published": "2026-12-07T00:22:22Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/02cd6c1d-4a65-49db-8f8c-99d95c110c83/02cd6c1d-4a65-49db-8f8c-99d95c110c83.mp4"
+    },
+    {
       "url": "https://x.com/NFL/status/2129724978513981721",
       "player": "Tetairoa McMillan",
       "meta": "WR \u00b7 CAR",
@@ -46,12 +65,12 @@
       "author_verified": true
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50707324/khalil-shakir-races-endzone-61-yard-bills-td",
-      "player": "Khalil Shakir",
-      "meta": "WR \u00b7 BUF",
-      "date": "2026-12-06",
+      "url": "https://www.espn.com/video/clip/_/id/50709252/bills-fourth-gamble-backfires-pats-deny-josh-allen-goal-line",
+      "player": "Josh Allen",
+      "meta": "QB \u00b7 BUF",
+      "date": "2026-12-07",
       "author": "ESPN",
-      "text": "Khalil Shakir races into the endzone for a 61-yard Bills TD",
+      "text": "Bills' fourth-down gamble backfires as Pats deny Josh Allen at goal line",
       "verified": true,
       "faves": 0,
       "secs": 0,
@@ -60,9 +79,9 @@
       "game_time": "Q1 10:25",
       "play_key": "401873105:401873105412",
       "played_at": "2026-12-06T21:38:39Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/e857d01f-7667-4b2b-a4b9-51b912f91b87/e857d01f-7667-4b2b-a4b9-51b912f91b87.jpg",
-      "published": "2026-12-06T22:03:29Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/e857d01f-7667-4b2b-a4b9-51b912f91b87/e857d01f-7667-4b2b-a4b9-51b912f91b87.mp4"
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1206/e60ce9f3c0e84792928b60ea34c0dc211188/e60ce9f3c0e84792928b60ea34c0dc211188.jpg",
+      "published": "2026-12-07T00:34:52Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/e60ce9f3-c0e8-4792-928b-60ea34c0dc21/e60ce9f3-c0e8-4792-928b-60ea34c0dc21.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50707258/joe-milton-zips-devonta-smith-eagles-td",
