@@ -4,25 +4,23 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
-      "url": "https://x.com/Patriots/status/2129700240282341841",
+      "url": "https://www.espn.com/video/clip/_/id/50707708/tommy-devito-finds-hunter-henry-restore-patriots-lead-td",
       "player": "Hunter Henry",
       "meta": "TE \u00b7 NE",
       "date": "2026-12-06",
-      "author": "Patriots",
-      "text": "HUNT DAWG TD @Hunter_Henry84 \n\n\ud83d\udcfa CBS",
+      "author": "ESPN",
+      "text": "Tommy DeVito finds Hunter Henry to restore Patriots' lead with TD",
       "verified": true,
-      "faves": 1142,
-      "secs": 11,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873105",
       "game_id": "401873105",
       "game_time": "Q2 13:19",
       "play_key": "401873105:4018731051144",
       "played_at": "2026-12-06T22:10:35Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2129700163132248064/img/fSLgeSQoBxO_OJ_q.jpg",
-      "published": "2026-12-06T22:11:19Z",
-      "video": "https://video.twimg.com/amplify_video/2129700163132248064/vid/avc1/1920x1080/FieDoG9ikN2MmppW.mp4",
-      "author_name": "New England Patriots",
-      "avatar": "https://pbs.twimg.com/profile_images/2128187055658217472/qU2hFTD9_normal.jpg",
-      "author_verified": true
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/45f65b86-78a7-4f78-a9e1-9b3c5a6e0e95/45f65b86-78a7-4f78-a9e1-9b3c5a6e0e95.jpg",
+      "published": "2026-12-06T22:36:19Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/45f65b86-78a7-4f78-a9e1-9b3c5a6e0e95/45f65b86-78a7-4f78-a9e1-9b3c5a6e0e95.mp4"
     },
     {
       "url": "https://x.com/Eagles/status/2129698653472465293",
@@ -32,7 +30,7 @@
       "author": "Eagles",
       "text": "SAQUON HOUSE CALLLLLLL",
       "verified": true,
-      "faves": 2559,
+      "faves": 2743,
       "secs": 16,
       "game_id": "401873104",
       "game_time": "Q2 7:18",
@@ -42,7 +40,7 @@
       "published": "2026-12-06T22:05:01Z",
       "video": "https://video.twimg.com/amplify_video/2129698595334950912/vid/avc1/1920x1080/4Fa45o_BwNfp-HUM.mp4",
       "author_name": "Philadelphia Eagles",
-      "avatar": "https://pbs.twimg.com/profile_images/2120199899241140224/51P-5yqj_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -53,7 +51,7 @@
       "author": "Eagles",
       "text": "SAQUON PUNCHING IT IN",
       "verified": true,
-      "faves": 1122,
+      "faves": 1154,
       "secs": 8,
       "game_id": "401873104",
       "game_time": "Q2 10:45",
@@ -63,7 +61,7 @@
       "published": "2026-12-06T21:53:31Z",
       "video": "https://video.twimg.com/amplify_video/2129695682139144193/vid/avc1/1920x1080/MjzkBJ_zBDWXabOB.mp4",
       "author_name": "Philadelphia Eagles",
-      "avatar": "https://pbs.twimg.com/profile_images/2120199899241140224/51P-5yqj_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
