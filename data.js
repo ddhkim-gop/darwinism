@@ -34517,7 +34517,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaydon Blue",
           "position": "RB",
-          "team": "PHI"
+          "team": null
         }
       ],
       "faab": 0,
