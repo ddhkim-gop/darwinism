@@ -16637,7 +16637,7 @@ window.__STATIC_DATA__ = {
           "weight": "179",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 99
         },
         {
@@ -169840,100 +169840,100 @@ window.__STATIC_DATA__ = {
     ],
     "2026": [
       {
+        "name": "eikichii952",
+        "wins": 10,
+        "losses": 3,
+        "ties": 0,
+        "pf": 1491.82,
+        "pa": 1382.74
+      },
+      {
         "name": "Paul_Yoon",
         "wins": 9,
-        "losses": 3,
-        "ties": 0,
-        "pf": 1592.66,
-        "pa": 1239.38
-      },
-      {
-        "name": "eikichii952",
-        "wins": 9,
-        "losses": 3,
-        "ties": 0,
-        "pf": 1367.34,
-        "pa": 1304.54
-      },
-      {
-        "name": "edj11102024",
-        "wins": 8,
         "losses": 4,
         "ties": 0,
-        "pf": 1466.58,
-        "pa": 1400.28
+        "pf": 1677.64,
+        "pa": 1376.74
       },
       {
         "name": "ddhk",
-        "wins": 8,
+        "wins": 9,
         "losses": 4,
         "ties": 0,
-        "pf": 1439.36,
-        "pa": 1336.78
+        "pf": 1576.72,
+        "pa": 1421.76
+      },
+      {
+        "name": "edj11102024",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pf": 1575.84,
+        "pa": 1471.86
       },
       {
         "name": "IconicJH",
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "pf": 1457.14,
-        "pa": 1344.0
+        "pf": 1566.04,
+        "pa": 1477.72
+      },
+      {
+        "name": "sallyyoon84",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pf": 1538.88,
+        "pa": 1444.8
       },
       {
         "name": "andyxia124",
         "wins": 7,
-        "losses": 5,
-        "ties": 0,
-        "pf": 1354.58,
-        "pa": 1353.38
-      },
-      {
-        "name": "sallyyoon84",
-        "wins": 6,
         "losses": 6,
         "ties": 0,
-        "pf": 1405.16,
-        "pa": 1335.9
+        "pf": 1431.78,
+        "pa": 1440.9
+      },
+      {
+        "name": "danseung",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pf": 1335.42,
+        "pa": 1445.88
       },
       {
         "name": "jonsung",
         "wins": 5,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "pf": 1384.64,
-        "pa": 1429.82
-      },
-      {
-        "name": "danseung",
-        "wins": 5,
-        "losses": 7,
-        "ties": 0,
-        "pf": 1247.9,
-        "pa": 1368.68
+        "pf": 1462.84,
+        "pa": 1554.3
       },
       {
         "name": "spiffster",
         "wins": 4,
-        "losses": 8,
+        "losses": 9,
         "ties": 0,
-        "pf": 1297.1,
-        "pa": 1288.68
+        "pf": 1368.2,
+        "pa": 1435.78
+      },
+      {
+        "name": "Pkizzle3000",
+        "wins": 3,
+        "losses": 10,
+        "ties": 0,
+        "pf": 1186.78,
+        "pa": 1481.92
       },
       {
         "name": "sathwikn",
         "wins": 2,
-        "losses": 10,
+        "losses": 11,
         "ties": 0,
-        "pf": 1165.14,
-        "pa": 1405.02
-      },
-      {
-        "name": "Pkizzle3000",
-        "wins": 2,
-        "losses": 10,
-        "ties": 0,
-        "pf": 1039.68,
-        "pa": 1410.82
+        "pf": 1236.72,
+        "pa": 1514.28
       }
     ]
   },
