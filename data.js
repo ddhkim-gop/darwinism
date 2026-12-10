@@ -15257,7 +15257,7 @@ window.__STATIC_DATA__ = {
           "weight": "223",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 20
         },
         {
@@ -15302,7 +15302,7 @@ window.__STATIC_DATA__ = {
           "weight": "250",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 67
         },
         {
@@ -15473,7 +15473,7 @@ window.__STATIC_DATA__ = {
           "weight": "190",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 111
         },
         {
@@ -15674,7 +15674,7 @@ window.__STATIC_DATA__ = {
           "weight": "200",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 27
         },
         {
@@ -16487,7 +16487,7 @@ window.__STATIC_DATA__ = {
           "weight": "199",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 151
         },
         {
@@ -16703,7 +16703,7 @@ window.__STATIC_DATA__ = {
           "weight": "226",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 161
         },
         {
@@ -16968,21 +16968,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 227
         },
         {
-          "player_id": "1433",
-          "espn_id": 16339,
-          "name": "Brandon McManus",
-          "position": "K",
-          "team": "LAR",
-          "birth_date": "1991-07-25",
-          "college": "Temple",
-          "height": "75",
-          "weight": "201",
-          "years_exp": 13,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 674
-        },
-        {
           "player_id": "2449",
           "espn_id": 2976212,
           "name": "Stefon Diggs",
@@ -16996,6 +16981,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 105
+        },
+        {
+          "player_id": "4195",
+          "espn_id": 3050478,
+          "name": "Jake Elliott",
+          "position": "K",
+          "team": "PHI",
+          "birth_date": "1995-01-21",
+          "college": "Memphis",
+          "height": "69",
+          "weight": "167",
+          "years_exp": 9,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 214
         },
         {
           "player_id": "4217",
@@ -17073,21 +17073,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 220
         },
         {
-          "player_id": "6130",
-          "espn_id": 4040761,
-          "name": "Devin Singletary",
-          "position": "RB",
-          "team": "NYG",
-          "birth_date": "1997-09-03",
-          "college": "Florida Atlantic",
-          "height": "67",
-          "weight": "203",
-          "years_exp": 7,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 660
-        },
-        {
           "player_id": "6790",
           "espn_id": 4259545,
           "name": "D'Andre Swift",
@@ -17099,7 +17084,7 @@ window.__STATIC_DATA__ = {
           "weight": "204",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 46
         },
         {
@@ -17285,7 +17270,7 @@ window.__STATIC_DATA__ = {
           "weight": "231",
           "years_exp": 12,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 60
         },
         {
@@ -17456,7 +17441,7 @@ window.__STATIC_DATA__ = {
           "weight": "226",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 22
         },
         {
@@ -17651,7 +17636,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 64
         },
         {
@@ -17690,36 +17675,6 @@ window.__STATIC_DATA__ = {
       "owner": "danseung",
       "roster_id": 11,
       "players": [
-        {
-          "player_id": "10222",
-          "espn_id": null,
-          "name": "Jayden Reed",
-          "position": "WR",
-          "team": "GB",
-          "birth_date": "2000-04-28",
-          "college": "Michigan State",
-          "height": "71",
-          "weight": "187",
-          "years_exp": 3,
-          "status": "Inactive",
-          "injury_status": "IR",
-          "search_rank": 99
-        },
-        {
-          "player_id": "11565",
-          "espn_id": null,
-          "name": "J.J. McCarthy",
-          "position": "QB",
-          "team": "NYG",
-          "birth_date": "2003-01-20",
-          "college": "Michigan",
-          "height": "75",
-          "weight": "219",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 224
-        },
         {
           "player_id": "11579",
           "espn_id": null,
@@ -17781,6 +17736,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 45
         },
         {
+          "player_id": "13269",
+          "espn_id": null,
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV",
+          "birth_date": "2003-10-01",
+          "college": "Indiana",
+          "height": "77",
+          "weight": "225",
+          "years_exp": 0,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 108
+        },
+        {
           "player_id": "13346",
           "espn_id": null,
           "name": "Denzel Boston",
@@ -17809,21 +17779,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 128
-        },
-        {
-          "player_id": "4137",
-          "espn_id": 3045147,
-          "name": "James Conner",
-          "position": "RB",
-          "team": "ARI",
-          "birth_date": "1995-05-05",
-          "college": "Pittsburgh",
-          "height": "73",
-          "weight": "233",
-          "years_exp": 9,
-          "status": "Inactive",
-          "injury_status": "IR",
-          "search_rank": 92
         },
         {
           "player_id": "5947",
@@ -17869,6 +17824,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 89
+        },
+        {
+          "player_id": "8135",
+          "espn_id": null,
+          "name": "Treylon Burks",
+          "position": "WR",
+          "team": "WAS",
+          "birth_date": "2000-03-23",
+          "college": "Arkansas",
+          "height": "74",
+          "weight": "225",
+          "years_exp": 4,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 679
         },
         {
           "player_id": "8146",
@@ -17931,11 +17901,11 @@ window.__STATIC_DATA__ = {
           "search_rank": 102
         },
         {
-          "player_id": "DET",
+          "player_id": "CAR",
           "espn_id": null,
-          "name": "Detroit Lions",
+          "name": "Carolina Panthers",
           "position": "DEF",
-          "team": "DET",
+          "team": "CAR",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -18068,7 +18038,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 15
         },
         {
@@ -18083,7 +18053,7 @@ window.__STATIC_DATA__ = {
           "weight": "170",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 33
         },
         {
@@ -18173,7 +18143,7 @@ window.__STATIC_DATA__ = {
           "weight": "165",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 187
         },
         {
@@ -18675,6 +18645,200 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 9:28 PM PT",
+      "transaction_id": "1436624673382084608",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "jonsung"
+      ],
+      "added": [
+        {
+          "name": "Jake Elliott",
+          "position": "K",
+          "team": "PHI"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Brandon McManus",
+          "position": "K",
+          "team": "LAR"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 9:23 PM PT",
+      "transaction_id": "1436623392559087616",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "jonsung"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Devin Singletary",
+          "position": "RB",
+          "team": "NYG"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 8:43 PM PT",
+      "transaction_id": "1436613382642868224",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "danseung"
+      ],
+      "added": [
+        {
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 8:39 PM PT",
+      "transaction_id": "1436612297601613824",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "danseung"
+      ],
+      "added": [
+        {
+          "name": "Treylon Burks",
+          "position": "WR",
+          "team": "WAS"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "J.J. McCarthy",
+          "position": "QB",
+          "team": "NYG"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 8:38 PM PT",
+      "transaction_id": "1436611968726233088",
+      "type": "waiver",
+      "status": "failed",
+      "teams": [
+        "danseung"
+      ],
+      "added": [
+        {
+          "name": "Mack Hollins",
+          "position": "WR",
+          "team": "NE"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": "Unfortunately, your roster will have too many players after this transaction."
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 8:37 PM PT",
+      "transaction_id": "1436611823972401152",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "danseung"
+      ],
+      "added": [
+        {
+          "name": "Carolina Panthers",
+          "position": "DEF",
+          "team": "CAR"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Detroit Lions",
+          "position": "DEF",
+          "team": "DET"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 8:34 PM PT",
+      "transaction_id": "1436611123209056256",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "danseung"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Jayden Reed",
+          "position": "WR",
+          "team": "GB"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 8:34 PM PT",
+      "transaction_id": "1436610965297725440",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "danseung"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "James Conner",
+          "position": "RB",
+          "team": "ARI"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 14,
