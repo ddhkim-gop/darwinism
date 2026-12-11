@@ -5301,6 +5301,18 @@
   "published": "2026-12-10T01:45:21Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1209/dm_261209_bengals_show_ia/dm_261209_bengals_show_ia.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50742317/what-louis-riddick-takes-away-josh-allen-recent-comments": {
+  "espn_game": "401873122",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/ss_20261210_104245580_3784564650/ss_20261210_104245580_3784564650.jpg",
+  "published": "2026-12-10T15:42:44Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1210/ss_20261210_104245580_3784564/ss_20261210_104245580_3784564.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50746468/jets-excited-wrs-healthy-again": {
+  "espn_game": "401873112",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1210/dm_261210_jets_ia/dm_261210_jets_ia.jpg",
+  "published": "2026-12-11T00:27:00Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1210/dm_261210_jets_ia/dm_261210_jets_ia.mp4"
+ },
  "https://www.youtube.com/shorts/-150A9vaDV0": {
   "poster": "https://i.ytimg.com/vi/-150A9vaDV0/hqdefault.jpg",
   "published": "2026-10-14T17:00:35Z",
@@ -5802,6 +5814,11 @@
   "poster": "https://i.ytimg.com/vi/3cBN8HBkuM4/hqdefault.jpg",
   "published": "2026-10-15T19:28:52Z",
   "youtube": "3cBN8HBkuM4"
+ },
+ "https://www.youtube.com/shorts/3cXC8c9N5nw": {
+  "poster": "https://i.ytimg.com/vi/3cXC8c9N5nw/hqdefault.jpg",
+  "published": "2026-12-10T15:00:09Z",
+  "youtube": "3cXC8c9N5nw"
  },
  "https://www.youtube.com/shorts/3ft0ceIu3e4": {
   "poster": "https://i.ytimg.com/vi/3ft0ceIu3e4/hqdefault.jpg",
@@ -6467,6 +6484,11 @@
   "poster": "https://i.ytimg.com/vi/9WYP05W50Tk/hqdefault.jpg",
   "published": "2026-10-18T22:33:39Z",
   "youtube": "9WYP05W50Tk"
+ },
+ "https://www.youtube.com/shorts/9WwL8bn7xG0": {
+  "poster": "https://i.ytimg.com/vi/9WwL8bn7xG0/hqdefault.jpg",
+  "published": "2026-12-10T15:11:35Z",
+  "youtube": "9WwL8bn7xG0"
  },
  "https://www.youtube.com/shorts/9Xkiu2mRbW4": {
   "poster": "https://i.ytimg.com/vi/9Xkiu2mRbW4/hqdefault.jpg",
@@ -9417,6 +9439,11 @@
   "published": "2026-11-23T03:06:02Z",
   "youtube": "a74jeor4bV0"
  },
+ "https://www.youtube.com/shorts/a8Xgp7VouCI": {
+  "poster": "https://i.ytimg.com/vi/a8Xgp7VouCI/hqdefault.jpg",
+  "published": "2026-12-10T21:34:10Z",
+  "youtube": "a8Xgp7VouCI"
+ },
  "https://www.youtube.com/shorts/a8gFCGyg1y8": {
   "poster": "https://i.ytimg.com/vi/a8gFCGyg1y8/hqdefault.jpg",
   "published": "2026-11-15T17:01:06Z",
@@ -11779,6 +11806,11 @@
   "poster": "https://i.ytimg.com/vi/w926t8EIb44/hqdefault.jpg",
   "published": "2026-10-14T02:00:25Z",
   "youtube": "w926t8EIb44"
+ },
+ "https://www.youtube.com/shorts/wB7YZKjjLf0": {
+  "poster": "https://i.ytimg.com/vi/wB7YZKjjLf0/hqdefault.jpg",
+  "published": "2026-12-10T22:41:17Z",
+  "youtube": "wB7YZKjjLf0"
  },
  "https://www.youtube.com/shorts/wBseLtzAXxI": {
   "game_id": "401873075",
@@ -20386,6 +20418,15 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2130129533802311680/img/XDeXc8pyWOr98xuA.jpg",
   "published": "2026-12-08T02:37:44Z",
   "video": "https://video.twimg.com/amplify_video/2130129533802311680/vid/avc1/1920x1080/kYl2z7cxSIq14IbI.mp4"
+ },
+ "https://x.com/NFL/status/2131197885345886246": {
+  "game_id": "401873109",
+  "game_time": "Q1 12:14",
+  "play_key": "401873109:401873109190",
+  "played_at": "2026-12-11T01:20:25Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2131197760041111552/img/hr8RBZR21UMQnHDJ.jpg",
+  "published": "2026-12-11T01:22:26Z",
+  "video": "https://video.twimg.com/amplify_video/2131197760041111552/vid/avc1/1920x1080/x0ph1Qlf4sdxRLs0.mp4"
  },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
