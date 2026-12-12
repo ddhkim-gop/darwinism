@@ -15473,7 +15473,7 @@ window.__STATIC_DATA__ = {
           "weight": "190",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 111
         },
         {
@@ -15608,7 +15608,7 @@ window.__STATIC_DATA__ = {
           "weight": "207",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 13
         },
         {
@@ -15674,7 +15674,7 @@ window.__STATIC_DATA__ = {
           "weight": "200",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 27
         },
         {
@@ -15749,7 +15749,7 @@ window.__STATIC_DATA__ = {
           "weight": "241",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 63
         },
         {
@@ -16703,7 +16703,7 @@ window.__STATIC_DATA__ = {
           "weight": "226",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 161
         },
         {
@@ -16923,19 +16923,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 20
         },
         {
-          "player_id": "11834",
+          "player_id": "11643",
           "espn_id": null,
-          "name": "Devaughn Vele",
-          "position": "WR",
-          "team": "NO",
-          "birth_date": "1997-12-12",
-          "college": "Utah",
-          "height": "77",
-          "weight": "210",
+          "name": "Jaylen Wright",
+          "position": "RB",
+          "team": "MIA",
+          "birth_date": "2003-04-01",
+          "college": "Tennessee",
+          "height": "70",
+          "weight": "205",
           "years_exp": 2,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 209
+          "search_rank": 174
         },
         {
           "player_id": "12492",
@@ -17486,7 +17486,7 @@ window.__STATIC_DATA__ = {
           "weight": "191",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 118
         },
         {
@@ -17550,36 +17550,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 91
         },
         {
-          "player_id": "13424",
-          "espn_id": null,
-          "name": "Seth McGowan",
-          "position": "RB",
-          "team": "IND",
-          "birth_date": "2001-10-23",
-          "college": "Kentucky",
-          "height": "72",
-          "weight": "223",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": "Questionable",
-          "search_rank": 375
-        },
-        {
-          "player_id": "1945",
-          "espn_id": 17372,
-          "name": "Chris Boswell",
-          "position": "K",
-          "team": "PIT",
-          "birth_date": "1991-03-16",
-          "college": "Rice",
-          "height": "74",
-          "weight": "185",
-          "years_exp": 12,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 151
-        },
-        {
           "player_id": "3163",
           "espn_id": 3046779,
           "name": "Jared Goff",
@@ -17593,6 +17563,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 62
+        },
+        {
+          "player_id": "5119",
+          "espn_id": 3124679,
+          "name": "Jason Sanders",
+          "position": "K",
+          "team": "NYJ",
+          "birth_date": "1995-11-16",
+          "college": "New Mexico",
+          "height": "71",
+          "weight": "186",
+          "years_exp": 8,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 582
         },
         {
           "player_id": "6801",
@@ -17636,7 +17621,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 64
         },
         {
@@ -17653,6 +17638,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 104
+        },
+        {
+          "player_id": "GB",
+          "espn_id": null,
+          "name": "Green Bay Packers",
+          "position": "DEF",
+          "team": "GB",
+          "birth_date": null,
+          "college": null,
+          "height": null,
+          "weight": null,
+          "years_exp": null,
+          "status": null,
+          "injury_status": null,
+          "search_rank": null
         },
         {
           "player_id": "LV",
@@ -17732,7 +17732,7 @@ window.__STATIC_DATA__ = {
           "weight": "221",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 45
         },
         {
@@ -17762,7 +17762,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 153
         },
         {
@@ -17948,7 +17948,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 37
         },
         {
@@ -18053,7 +18053,7 @@ window.__STATIC_DATA__ = {
           "weight": "170",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 33
         },
         {
@@ -18645,6 +18645,90 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 11, 2026 • 12:41 PM PT",
+      "transaction_id": "1437216887447490560",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "edj11102024"
+      ],
+      "added": [
+        {
+          "name": "Green Bay Packers",
+          "position": "DEF",
+          "team": "GB"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Chris Boswell",
+          "position": "K",
+          "team": "PIT"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 11, 2026 • 12:39 PM PT",
+      "transaction_id": "1437216315914874880",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "edj11102024"
+      ],
+      "added": [
+        {
+          "name": "Jason Sanders",
+          "position": "K",
+          "team": "NYJ"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Seth McGowan",
+          "position": "RB",
+          "team": "IND"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 11, 2026 • 10:54 AM PT",
+      "transaction_id": "1437189842348838912",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "jonsung"
+      ],
+      "added": [
+        {
+          "name": "Jaylen Wright",
+          "position": "RB",
+          "team": "MIA"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Devaughn Vele",
+          "position": "WR",
+          "team": "NO"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 14,
