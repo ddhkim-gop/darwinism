@@ -1,6 +1,6 @@
 {
   "team": "jonsung",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -42,25 +42,6 @@
       "author_name": "Denver Broncos",
       "avatar": "",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50706616/spencer-rattler-finds-devaughn-vele-end-zone-saints-td",
-      "player": "Devaughn Vele",
-      "meta": "WR \u00b7 NO",
-      "date": "2026-12-06",
-      "author": "ESPN",
-      "text": "Spencer Rattler finds Devaughn Vele in the end zone for Saints TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873099",
-      "game_id": "401873099",
-      "game_time": "Q4 12:59",
-      "play_key": "401873099:4018730993263",
-      "played_at": "2026-12-06T20:26:17Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/62bc22d6-87e2-48a9-b817-c2f1e557bf5d/62bc22d6-87e2-48a9-b817-c2f1e557bf5d.jpg",
-      "published": "2026-12-06T21:05:18Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/62bc22d6-87e2-48a9-b817-c2f1e557bf5d/62bc22d6-87e2-48a9-b817-c2f1e557bf5d.mp4"
     },
     {
       "url": "https://www.youtube.com/shorts/NcjeyExMSqA",
@@ -205,21 +186,6 @@
       "author_name": "Cleveland Browns",
       "avatar": "",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50681349/walker-iii-leaps-td-kelce-gets-2-point-conversion-delight-t-swift",
-      "player": "D'Andre Swift",
-      "meta": "RB \u00b7 CHI",
-      "date": "2026-12-04",
-      "author": "ESPN",
-      "text": "Walker III leaps in for TD and Kelce gets 2-point conversion to delight of T-Swift",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873096",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1204/cf98211c-d059-4b75-b5d9-0a7528d02ba1/cf98211c-d059-4b75-b5d9-0a7528d02ba1.jpg",
-      "published": "2026-12-04T03:50:33Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/cf98211c-d059-4b75-b5d9-0a7528d02ba1/cf98211c-d059-4b75-b5d9-0a7528d02ba1.mp4"
     }
   ]
 }
