@@ -14906,6 +14906,16 @@
   "published": "2026-12-06T17:36:04Z",
   "video": "https://video.twimg.com/amplify_video/2129630555213893632/vid/avc1/2160x3840/VngoA2Rgxj6kzpCg.mp4"
  },
+ "https://x.com/Giants/status/2132224893328433306": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132219984243830784/img/Ms83XFHJiku5ng7J.jpg",
+  "published": "2026-12-13T21:23:24Z",
+  "video": "https://video.twimg.com/amplify_video/2132219984243830784/vid/avc1/1080x1920/hniQUbu4w2SKNvKw.mp4"
+ },
+ "https://x.com/Giants/status/2132224993605890413": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132215096126353408/img/lv-emHSNn8RhSmth.jpg",
+  "published": "2026-12-13T21:23:47Z",
+  "video": "https://video.twimg.com/amplify_video/2132215096126353408/vid/avc1/1080x1920/JZT8kklSaqmATcMa.mp4"
+ },
  "https://x.com/GlennMariniWANE/status/2095690941180907962": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2095690121387622401/img/a_sulFXxwsJLlZRi.jpg?name=orig",
   "video": "https://video.twimg.com/amplify_video/2095690121387622401/vid/avc1/1920x1080/6BTGmZ_ZkGnHmiVl.mp4?tag=29"
@@ -21469,6 +21479,56 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2132224518890369024/img/92_wWSKS2GzKXNJJ.jpg",
   "published": "2026-12-13T21:24:37Z",
   "video": "https://video.twimg.com/amplify_video/2132224518890369024/vid/avc1/1920x1080/7w53VQLDFFGk0NRP.mp4"
+ },
+ "https://x.com/NFL/status/2132226959661007178": {
+  "game_id": "401873118",
+  "game_time": "Q1 2:34",
+  "play_key": "401873118:401873118765",
+  "played_at": "2026-12-13T21:29:57Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132226749186662400/img/81pw7IaukIdtft9C.jpg",
+  "published": "2026-12-13T21:31:36Z",
+  "video": "https://video.twimg.com/amplify_video/2132226749186662400/vid/avc1/1920x1080/e1XaBwj6gswM3Vi_.mp4"
+ },
+ "https://x.com/NFL/status/2132228491638968642": {
+  "game_id": "401873120",
+  "game_time": "Q1 11:17",
+  "play_key": "401873120:401873120242",
+  "played_at": "2026-12-13T21:35:07Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132228200935854080/img/ObrLt9M5I7Vwrkfk.jpg",
+  "published": "2026-12-13T21:37:41Z",
+  "video": "https://video.twimg.com/amplify_video/2132228200935854080/vid/avc1/1920x1080/IpvNpGoP7axmDcJN.mp4"
+ },
+ "https://x.com/NFL/status/2132228727555928105": {
+  "game_id": "401873121",
+  "game_time": "Q1 8:12",
+  "play_key": "401873121:401873121368",
+  "played_at": "2026-12-13T21:36:05Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132228535272210432/img/PlodqrDDHfhtHpiK.jpg",
+  "published": "2026-12-13T21:38:38Z",
+  "video": "https://video.twimg.com/amplify_video/2132228535272210432/vid/avc1/1920x1080/mWoaq_HMHV2sbfuh.mp4"
+ },
+ "https://x.com/NFL/status/2132231655440191700": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132231585810522112/img/N7BfmSs8PGj6wwt1.jpg",
+  "published": "2026-12-13T21:50:16Z",
+  "video": "https://video.twimg.com/amplify_video/2132231585810522112/vid/avc1/1920x1080/coyRorW82H7pg3WB.mp4"
+ },
+ "https://x.com/NFL/status/2132231865675489386": {
+  "game_id": "401873120",
+  "game_time": "Q1 4:15",
+  "play_key": "401873120:401873120646",
+  "played_at": "2026-12-13T21:49:24Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132231716299538432/img/KVXkfCNC7yhEb0BI.jpg",
+  "published": "2026-12-13T21:51:06Z",
+  "video": "https://video.twimg.com/amplify_video/2132231716299538432/vid/avc1/1920x1080/Lt2000UQYeo3pMm5.mp4"
+ },
+ "https://x.com/NFL/status/2132232672814788896": {
+  "game_id": "401873121",
+  "game_time": "Q1 1:36",
+  "play_key": "401873121:401873121821",
+  "played_at": "2026-12-13T21:53:16Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2132232592099586048/img/7N0IMHUPx6Lgz_3b.jpg",
+  "published": "2026-12-13T21:54:18Z",
+  "video": "https://video.twimg.com/amplify_video/2132232592099586048/vid/avc1/1920x1080/K_P7LIc4hbuiN7wb.mp4"
  },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
