@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.youtube.com/shorts/aMr4iWA57qA",
+      "player": "Xavier Hutchinson",
+      "meta": "WR \u00b7 HOU",
+      "date": "2026-12-13",
+      "author": "HoustonTexans",
+      "text": "C.J. connects with Hutch for the touchdown",
+      "verified": true,
+      "faves": 137,
+      "secs": 18,
+      "game_id": "401873113",
+      "game_time": "Q1 8:40",
+      "play_key": "401873113:401873113298",
+      "played_at": "2026-12-13T18:09:50Z",
+      "poster": "https://i.ytimg.com/vi/aMr4iWA57qA/hqdefault.jpg",
+      "published": "2026-12-13T18:16:42Z",
+      "youtube": "aMr4iWA57qA",
+      "author_name": "Houston Texans",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/Vikings/status/2131224492341141978",
       "player": "Kirk Cousins",
       "meta": "QB \u00b7 MIN",
