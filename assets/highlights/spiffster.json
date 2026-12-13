@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/Seahawks/status/2132244932853432568",
+      "player": "Cooper Kupp",
+      "meta": "WR \u00b7 SEA",
+      "date": "2026-12-13",
+      "author": "Seahawks",
+      "text": "COOP THERE IT IS \ud83d\ude0f\n\n#ProBowlVote + @CooperKupp\n\n\ud83d\udcfa: @NFLonFOX",
+      "verified": true,
+      "faves": 694,
+      "secs": 17,
+      "game_id": "401873121",
+      "game_time": "Q2 0:57",
+      "play_key": "401873121:4018731211814",
+      "played_at": "2026-12-13T22:39:42Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132244540593725440/img/oGxsQLVOnKBND5g2.jpg",
+      "published": "2026-12-13T22:43:01Z",
+      "video": "https://video.twimg.com/amplify_video/2132244540593725440/vid/avc1/1920x1080/sbkll8qcSnXqWDR-.mp4",
+      "author_name": "Seattle Seahawks",
+      "avatar": "https://pbs.twimg.com/profile_images/2131087879531331585/ufW8DJGR_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50770941/nico-collins-makes-spectacular-catch-traffic-texans",
       "player": "Nico Collins",
       "meta": "WR \u00b7 HOU",
