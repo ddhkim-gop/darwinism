@@ -107,6 +107,25 @@
       "author_name": "NFL",
       "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
       "author_verified": true
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50771148/kyle-monangai-pads-bears-lead-td-run",
+      "player": "Kyle Monangai",
+      "meta": "RB \u00b7 CHI",
+      "date": "2026-12-13",
+      "author": "ESPN",
+      "text": "Kyle Monangai pads Bears' lead with a TD run",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873111",
+      "game_id": "401873111",
+      "game_time": "Q2 12:30",
+      "play_key": "401873111:4018731111165",
+      "played_at": "2026-12-13T18:46:37Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/c74116ac-6fc6-4cce-845e-f081c715ef54/c74116ac-6fc6-4cce-845e-f081c715ef54.jpg",
+      "published": "2026-12-13T19:07:24Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/c74116ac-6fc6-4cce-845e-f081c715ef54/c74116ac-6fc6-4cce-845e-f081c715ef54.mp4"
     }
   ]
 }
