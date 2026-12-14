@@ -1,8 +1,29 @@
 {
   "team": "danseung",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://x.com/NFL/status/2132260738039415145",
+      "player": "Omarion Hampton",
+      "meta": "RB \u00b7 LAC",
+      "date": "2026-12-13",
+      "author": "NFL",
+      "text": "Omarion Hampton spins into the end zone!\n\nLACvsLV on CBS/Paramount+\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 270,
+      "secs": 8,
+      "game_id": "401873118",
+      "game_time": "Q4 5:33",
+      "play_key": "401873118:4018731183790",
+      "played_at": "2026-12-13T23:44:35Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132260554664472577/img/0GnXzv1SlecrOgTZ.jpg",
+      "published": "2026-12-13T23:45:50Z",
+      "video": "https://video.twimg.com/amplify_video/2132260554664472577/vid/avc1/1920x1080/9ndNm-sSG4Jp7i1p.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
     {
       "url": "https://www.youtube.com/shorts/gw6vvvaB0t0",
       "player": "Chase Brown",
@@ -86,25 +107,6 @@
       "author_verified": true
     },
     {
-      "url": "https://www.espn.com/video/clip/_/id/50707256/tyler-allgeier-breaks-tackles-cards-td",
-      "player": "Tyler Allgeier",
-      "meta": "RB \u00b7 ARI",
-      "date": "2026-12-06",
-      "author": "ESPN",
-      "text": "Tyler Allgeier breaks tackles for a Cards TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873104",
-      "game_id": "401873104",
-      "game_time": "Q1 8:05",
-      "play_key": "401873104:401873104358",
-      "played_at": "2026-12-06T21:13:35Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/50d681a5-a9d5-42b3-bc62-b08646c98e2d/50d681a5-a9d5-42b3-bc62-b08646c98e2d.jpg",
-      "published": "2026-12-06T21:53:26Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/50d681a5-a9d5-42b3-bc62-b08646c98e2d/50d681a5-a9d5-42b3-bc62-b08646c98e2d.mp4"
-    },
-    {
       "url": "https://x.com/NFL/status/2132213114041151835",
       "player": "Fernando Mendoza",
       "meta": "QB \u00b7 LV",
@@ -135,6 +137,21 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/7b81083b-e4e4-4a54-959a-ced67e099bbd/7b81083b-e4e4-4a54-959a-ced67e099bbd.jpg",
       "published": "2026-12-13T20:32:26Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/7b81083b-e4e4-4a54-959a-ced67e099bbd/7b81083b-e4e4-4a54-959a-ced67e099bbd.mp4"
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50775078/omarion-hampton-extends-lead-chargers",
+      "player": "Omarion Hampton",
+      "meta": "RB \u00b7 LAC",
+      "date": "2026-12-13",
+      "author": "ESPN",
+      "text": "Live on CBS: Omarion Hampton extends the lead for the Chargers",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873118",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/c4a035a7-93bd-4fb8-9925-3e056019b0e0/c4a035a7-93bd-4fb8-9925-3e056019b0e0.jpg",
+      "published": "2026-12-13T23:53:42Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/c4a035a7-93bd-4fb8-9925-3e056019b0e0/c4a035a7-93bd-4fb8-9925-3e056019b0e0.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50746468/jets-excited-wrs-healthy-again",
