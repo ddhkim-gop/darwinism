@@ -47,6 +47,7 @@ EPISODES = [
     ("2026-10-nobodys-perfect",          "10", "#667eea", "Puka Nacua",    "leaping Puka Nacua"),
     ("2026-11-records-both-ways",        "11", "#d69e2e", "Christian McCaffrey", "takes it to the house again"),
     ("2026-12-paul-y-breaks-his-own-record", "12", "#48bb78", "Chuba Hubbard", "finds pay dirt"),
+    ("2026-13-alone-at-the-top",          "13", "#ed64a6", "Tetairoa McMillan", "connects with Tetairoa McMillan"),
 ]
 
 
