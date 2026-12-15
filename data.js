@@ -15152,7 +15152,7 @@ window.__STATIC_DATA__ = {
           "weight": "225",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 385
         },
         {
@@ -15171,19 +15171,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 40
         },
         {
-          "player_id": "12529",
-          "espn_id": null,
-          "name": "TreVeyon Henderson",
-          "position": "RB",
-          "team": "NE",
-          "birth_date": "2002-10-22",
-          "college": "Ohio State",
-          "height": "70",
-          "weight": "202",
-          "years_exp": 1,
-          "status": "Inactive",
-          "injury_status": "IR",
-          "search_rank": 39
+          "player_id": "1264",
+          "espn_id": 15683,
+          "name": "Justin Tucker",
+          "position": "K",
+          "team": "KC",
+          "birth_date": "1989-11-21",
+          "college": "Texas",
+          "height": "72",
+          "weight": "191",
+          "years_exp": 14,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 660
         },
         {
           "player_id": "13281",
@@ -15231,21 +15231,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 161
         },
         {
-          "player_id": "13968",
-          "espn_id": null,
-          "name": "Drew Stevens",
-          "position": "K",
-          "team": "WAS",
-          "birth_date": "2003-12-09",
-          "college": "Iowa",
-          "height": "73",
-          "weight": "213",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 630
-        },
-        {
           "player_id": "4034",
           "espn_id": 3117251,
           "name": "Christian McCaffrey",
@@ -15287,7 +15272,7 @@ window.__STATIC_DATA__ = {
           "weight": "198",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 10
         },
         {
@@ -15347,7 +15332,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 19
         },
         {
@@ -15366,19 +15351,34 @@ window.__STATIC_DATA__ = {
           "search_rank": 5
         },
         {
-          "player_id": "8210",
+          "player_id": "8205",
           "espn_id": null,
-          "name": "Chig Okonkwo",
-          "position": "TE",
-          "team": "WAS",
-          "birth_date": "1999-09-08",
-          "college": "Maryland",
-          "height": "75",
-          "weight": "238",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET",
+          "birth_date": "1999-03-02",
+          "college": "Rutgers",
+          "height": "70",
+          "weight": "210",
           "years_exp": 4,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 137
+          "search_rank": 151
+        },
+        {
+          "player_id": "9225",
+          "espn_id": null,
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI",
+          "birth_date": "2002-08-30",
+          "college": "Auburn",
+          "height": "71",
+          "weight": "215",
+          "years_exp": 3,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 147
         },
         {
           "player_id": "DEN",
@@ -15401,6 +15401,21 @@ window.__STATIC_DATA__ = {
       "owner": "sallyyoon84",
       "roster_id": 2,
       "players": [
+        {
+          "player_id": "10213",
+          "espn_id": null,
+          "name": "Tre Tucker",
+          "position": "WR",
+          "team": "LV",
+          "birth_date": "2001-03-08",
+          "college": "Cincinnati",
+          "height": "68",
+          "weight": "182",
+          "years_exp": 3,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 184
+        },
         {
           "player_id": "11586",
           "espn_id": null,
@@ -15518,7 +15533,7 @@ window.__STATIC_DATA__ = {
           "weight": "218",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "search_rank": 65
         },
         {
@@ -15593,7 +15608,7 @@ window.__STATIC_DATA__ = {
           "weight": "207",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 13
         },
         {
@@ -15610,21 +15625,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 56
-        },
-        {
-          "player_id": "NE",
-          "espn_id": null,
-          "name": "New England Patriots",
-          "position": "DEF",
-          "team": "NE",
-          "birth_date": null,
-          "college": null,
-          "height": null,
-          "weight": null,
-          "years_exp": null,
-          "status": null,
-          "injury_status": null,
-          "search_rank": null
         },
         {
           "player_id": "SF",
@@ -15663,6 +15663,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 30
         },
         {
+          "player_id": "11563",
+          "espn_id": null,
+          "name": "Bo Nix",
+          "position": "QB",
+          "team": "DEN",
+          "birth_date": "2000-02-25",
+          "college": "Oregon",
+          "height": "74",
+          "weight": "217",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 45
+        },
+        {
           "player_id": "11632",
           "espn_id": null,
           "name": "Malik Nabers",
@@ -15691,6 +15706,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 35
+        },
+        {
+          "player_id": "11729",
+          "espn_id": null,
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "birth_date": "2001-07-30",
+          "college": "Utah",
+          "height": "71",
+          "weight": "216",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": "Out",
+          "search_rank": 527
         },
         {
           "player_id": "11786",
@@ -15768,21 +15798,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 37
         },
         {
-          "player_id": "4943",
-          "espn_id": 3912547,
-          "name": "Sam Darnold",
-          "position": "QB",
-          "team": "SEA",
-          "birth_date": "1997-06-05",
-          "college": "USC",
-          "height": "75",
-          "weight": "225",
-          "years_exp": 8,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 92
-        },
-        {
           "player_id": "7588",
           "espn_id": null,
           "name": "Javonte Williams",
@@ -15794,7 +15809,7 @@ window.__STATIC_DATA__ = {
           "weight": "222",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 30
         },
         {
@@ -15856,21 +15871,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 111
-        },
-        {
-          "player_id": "LAR",
-          "espn_id": null,
-          "name": "Los Angeles Rams",
-          "position": "DEF",
-          "team": "LAR",
-          "birth_date": null,
-          "college": null,
-          "height": null,
-          "weight": null,
-          "years_exp": null,
-          "status": null,
-          "injury_status": null,
-          "search_rank": null
         },
         {
           "player_id": "TB",
@@ -16055,7 +16055,7 @@ window.__STATIC_DATA__ = {
           "weight": "211",
           "years_exp": 13,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 180
         },
         {
@@ -16134,11 +16134,11 @@ window.__STATIC_DATA__ = {
           "search_rank": 8
         },
         {
-          "player_id": "WAS",
+          "player_id": "NYJ",
           "espn_id": null,
-          "name": "Washington Commanders",
+          "name": "New York Jets",
           "position": "DEF",
-          "team": "WAS",
+          "team": "NYJ",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -16241,23 +16241,8 @@ window.__STATIC_DATA__ = {
           "weight": "208",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 199
-        },
-        {
-          "player_id": "13322",
-          "espn_id": null,
-          "name": "Sam Roush",
-          "position": "TE",
-          "team": "CHI",
-          "birth_date": "2003-09-06",
-          "college": "Stanford",
-          "height": "77",
-          "weight": "267",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 630
         },
         {
           "player_id": "4046",
@@ -16271,7 +16256,7 @@ window.__STATIC_DATA__ = {
           "weight": "225",
           "years_exp": 9,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 39
         },
         {
@@ -16288,6 +16273,21 @@ window.__STATIC_DATA__ = {
           "status": "Inactive",
           "injury_status": "IR",
           "search_rank": 17
+        },
+        {
+          "player_id": "8111",
+          "espn_id": null,
+          "name": "Cade Otton",
+          "position": "TE",
+          "team": "TB",
+          "birth_date": "1999-04-15",
+          "college": "Washington",
+          "height": "77",
+          "weight": "247",
+          "years_exp": 4,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 148
         },
         {
           "player_id": "8130",
@@ -16346,7 +16346,7 @@ window.__STATIC_DATA__ = {
           "weight": "202",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 1
         },
         {
@@ -16365,11 +16365,26 @@ window.__STATIC_DATA__ = {
           "search_rank": 101
         },
         {
-          "player_id": "BUF",
+          "player_id": "9754",
           "espn_id": null,
-          "name": "Buffalo Bills",
+          "name": "Quentin Johnston",
+          "position": "WR",
+          "team": "LAC",
+          "birth_date": "2001-09-06",
+          "college": "TCU",
+          "height": "74",
+          "weight": "208",
+          "years_exp": 3,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 104
+        },
+        {
+          "player_id": "JAX",
+          "espn_id": null,
+          "name": "Jacksonville Jaguars",
           "position": "DEF",
-          "team": "BUF",
+          "team": "JAX",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -16442,23 +16457,8 @@ window.__STATIC_DATA__ = {
           "weight": "235",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Out",
-          "search_rank": 19
-        },
-        {
-          "player_id": "11631",
-          "espn_id": null,
-          "name": "Brian Thomas Jr.",
-          "position": "WR",
-          "team": "JAX",
-          "birth_date": "2002-10-08",
-          "college": "LSU",
-          "height": "74",
-          "weight": "209",
-          "years_exp": 2,
-          "status": "Active",
           "injury_status": null,
-          "search_rank": 75
+          "search_rank": 19
         },
         {
           "player_id": "12489",
@@ -16476,6 +16476,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 56
         },
         {
+          "player_id": "12520",
+          "espn_id": null,
+          "name": "Xavier Restrepo",
+          "position": "WR",
+          "team": "TEN",
+          "birth_date": "2002-04-12",
+          "college": "Miami (FL)",
+          "height": "70",
+          "weight": "202",
+          "years_exp": 1,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 633
+        },
+        {
           "player_id": "13276",
           "espn_id": null,
           "name": "Omar Cooper Jr.",
@@ -16487,7 +16502,7 @@ window.__STATIC_DATA__ = {
           "weight": "199",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "search_rank": 151
         },
         {
@@ -16551,19 +16566,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 11
         },
         {
-          "player_id": "5001",
-          "espn_id": 3117256,
-          "name": "Dalton Schultz",
-          "position": "TE",
-          "team": "HOU",
-          "birth_date": "1996-07-11",
-          "college": "Stanford",
-          "height": "77",
-          "weight": "242",
-          "years_exp": 8,
+          "player_id": "6083",
+          "espn_id": 4249087,
+          "name": "Matt Gay",
+          "position": "K",
+          "team": "LV",
+          "birth_date": "1994-03-15",
+          "college": "Utah",
+          "height": "72",
+          "weight": "232",
+          "years_exp": 7,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 98
+          "search_rank": 239
         },
         {
           "player_id": "7547",
@@ -16592,7 +16607,7 @@ window.__STATIC_DATA__ = {
           "weight": "184",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 53
         },
         {
@@ -16919,38 +16934,53 @@ window.__STATIC_DATA__ = {
           "weight": "210",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "search_rank": 20
         },
         {
-          "player_id": "11834",
+          "player_id": "11643",
           "espn_id": null,
-          "name": "Devaughn Vele",
-          "position": "WR",
-          "team": "NO",
-          "birth_date": "1997-12-12",
-          "college": "Utah",
-          "height": "77",
-          "weight": "210",
+          "name": "Jaylen Wright",
+          "position": "RB",
+          "team": "MIA",
+          "birth_date": "2003-04-01",
+          "college": "Tennessee",
+          "height": "70",
+          "weight": "205",
           "years_exp": 2,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 209
+          "search_rank": 174
         },
         {
-          "player_id": "1433",
-          "espn_id": 16339,
-          "name": "Brandon McManus",
-          "position": "K",
-          "team": "LAR",
-          "birth_date": "1991-07-25",
-          "college": "Temple",
-          "height": "75",
-          "weight": "201",
-          "years_exp": 13,
+          "player_id": "12492",
+          "espn_id": null,
+          "name": "Pat Bryant",
+          "position": "WR",
+          "team": "DEN",
+          "birth_date": "2002-12-10",
+          "college": "Illinois",
+          "height": "74",
+          "weight": "204",
+          "years_exp": 1,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 674
+          "search_rank": 172
+        },
+        {
+          "player_id": "12524",
+          "espn_id": null,
+          "name": "Shedeur Sanders",
+          "position": "QB",
+          "team": "CLE",
+          "birth_date": "2002-02-07",
+          "college": "Colorado",
+          "height": "74",
+          "weight": "212",
+          "years_exp": 1,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 227
         },
         {
           "player_id": "2449",
@@ -16966,6 +16996,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 105
+        },
+        {
+          "player_id": "4195",
+          "espn_id": 3050478,
+          "name": "Jake Elliott",
+          "position": "K",
+          "team": "PHI",
+          "birth_date": "1995-01-21",
+          "college": "Memphis",
+          "height": "69",
+          "weight": "167",
+          "years_exp": 9,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 214
         },
         {
           "player_id": "4217",
@@ -17009,7 +17054,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "search_rank": 130
         },
         {
@@ -17023,8 +17068,8 @@ window.__STATIC_DATA__ = {
           "height": "71",
           "weight": "230",
           "years_exp": 7,
-          "status": "Active",
-          "injury_status": null,
+          "status": "Inactive",
+          "injury_status": "IR",
           "search_rank": 42
         },
         {
@@ -17043,36 +17088,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 220
         },
         {
-          "player_id": "6130",
-          "espn_id": 4040761,
-          "name": "Devin Singletary",
-          "position": "RB",
-          "team": "NYG",
-          "birth_date": "1997-09-03",
-          "college": "Florida Atlantic",
-          "height": "67",
-          "weight": "203",
-          "years_exp": 7,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 660
-        },
-        {
-          "player_id": "6783",
-          "espn_id": 4241463,
-          "name": "Jerry Jeudy",
-          "position": "WR",
-          "team": "CLE",
-          "birth_date": "1999-04-24",
-          "college": "Alabama",
-          "height": "73",
-          "weight": "195",
-          "years_exp": 6,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 160
-        },
-        {
           "player_id": "6790",
           "espn_id": 4259545,
           "name": "D'Andre Swift",
@@ -17084,7 +17099,7 @@ window.__STATIC_DATA__ = {
           "weight": "204",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 46
         },
         {
@@ -17270,7 +17285,7 @@ window.__STATIC_DATA__ = {
           "weight": "231",
           "years_exp": 12,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 60
         },
         {
@@ -17441,7 +17456,7 @@ window.__STATIC_DATA__ = {
           "weight": "226",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 22
         },
         {
@@ -17471,7 +17486,7 @@ window.__STATIC_DATA__ = {
           "weight": "209",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": "Questionable",
           "search_rank": 44
         },
         {
@@ -17486,7 +17501,7 @@ window.__STATIC_DATA__ = {
           "weight": "191",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 118
         },
         {
@@ -17530,54 +17545,9 @@ window.__STATIC_DATA__ = {
           "height": "71",
           "weight": "209",
           "years_exp": 0,
-          "status": "Active",
-          "injury_status": "Out",
+          "status": "Inactive",
+          "injury_status": "IR",
           "search_rank": 52
-        },
-        {
-          "player_id": "13294",
-          "espn_id": null,
-          "name": "Makai Lemon",
-          "position": "WR",
-          "team": "PHI",
-          "birth_date": "2004-06-02",
-          "college": "USC",
-          "height": "71",
-          "weight": "192",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 91
-        },
-        {
-          "player_id": "13424",
-          "espn_id": null,
-          "name": "Seth McGowan",
-          "position": "RB",
-          "team": "IND",
-          "birth_date": "2001-10-23",
-          "college": "Kentucky",
-          "height": "72",
-          "weight": "223",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": "Out",
-          "search_rank": 375
-        },
-        {
-          "player_id": "1945",
-          "espn_id": 17372,
-          "name": "Chris Boswell",
-          "position": "K",
-          "team": "PIT",
-          "birth_date": "1991-03-16",
-          "college": "Rice",
-          "height": "74",
-          "weight": "185",
-          "years_exp": 12,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 151
         },
         {
           "player_id": "3163",
@@ -17595,6 +17565,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 62
         },
         {
+          "player_id": "5119",
+          "espn_id": 3124679,
+          "name": "Jason Sanders",
+          "position": "K",
+          "team": "NYJ",
+          "birth_date": "1995-11-16",
+          "college": "New Mexico",
+          "height": "71",
+          "weight": "186",
+          "years_exp": 8,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 582
+        },
+        {
           "player_id": "6801",
           "espn_id": 4239993,
           "name": "Tee Higgins",
@@ -17606,8 +17591,23 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "search_rank": 36
+        },
+        {
+          "player_id": "6806",
+          "espn_id": 4241985,
+          "name": "J.K. Dobbins",
+          "position": "RB",
+          "team": "JAX",
+          "birth_date": "1998-12-17",
+          "college": "Ohio State",
+          "height": "70",
+          "weight": "212",
+          "years_exp": 6,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 68
         },
         {
           "player_id": "8131",
@@ -17651,15 +17651,30 @@ window.__STATIC_DATA__ = {
           "weight": "253",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "search_rank": 104
         },
         {
-          "player_id": "CIN",
+          "player_id": "GB",
           "espn_id": null,
-          "name": "Cincinnati Bengals",
+          "name": "Green Bay Packers",
           "position": "DEF",
-          "team": "CIN",
+          "team": "GB",
+          "birth_date": null,
+          "college": null,
+          "height": null,
+          "weight": null,
+          "years_exp": null,
+          "status": null,
+          "injury_status": null,
+          "search_rank": null
+        },
+        {
+          "player_id": "LV",
+          "espn_id": null,
+          "name": "Las Vegas Raiders",
+          "position": "DEF",
+          "team": "LV",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -17676,34 +17691,19 @@ window.__STATIC_DATA__ = {
       "roster_id": 11,
       "players": [
         {
-          "player_id": "10222",
+          "player_id": "11579",
           "espn_id": null,
-          "name": "Jayden Reed",
-          "position": "WR",
-          "team": "GB",
-          "birth_date": "2000-04-28",
-          "college": "Michigan State",
+          "name": "Audric Estime",
+          "position": "RB",
+          "team": "NO",
+          "birth_date": "2003-09-06",
+          "college": "Notre Dame",
           "height": "71",
-          "weight": "187",
-          "years_exp": 3,
-          "status": "Inactive",
-          "injury_status": "IR",
-          "search_rank": 99
-        },
-        {
-          "player_id": "11565",
-          "espn_id": null,
-          "name": "J.J. McCarthy",
-          "position": "QB",
-          "team": "NYG",
-          "birth_date": "2003-01-20",
-          "college": "Michigan",
-          "height": "75",
-          "weight": "219",
+          "weight": "227",
           "years_exp": 2,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 224
+          "search_rank": 190
         },
         {
           "player_id": "11610",
@@ -17747,8 +17747,23 @@ window.__STATIC_DATA__ = {
           "weight": "221",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Out",
           "search_rank": 45
+        },
+        {
+          "player_id": "13269",
+          "espn_id": null,
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV",
+          "birth_date": "2003-10-01",
+          "college": "Indiana",
+          "height": "77",
+          "weight": "225",
+          "years_exp": 0,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 108
         },
         {
           "player_id": "13346",
@@ -17762,7 +17777,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 0,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 153
         },
         {
@@ -17779,36 +17794,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 128
-        },
-        {
-          "player_id": "4137",
-          "espn_id": 3045147,
-          "name": "James Conner",
-          "position": "RB",
-          "team": "ARI",
-          "birth_date": "1995-05-05",
-          "college": "Pittsburgh",
-          "height": "73",
-          "weight": "233",
-          "years_exp": 9,
-          "status": "Inactive",
-          "injury_status": "IR",
-          "search_rank": 92
-        },
-        {
-          "player_id": "4177",
-          "espn_id": 2991662,
-          "name": "Mack Hollins",
-          "position": "WR",
-          "team": "NE",
-          "birth_date": "1993-09-16",
-          "college": "North Carolina",
-          "height": "76",
-          "weight": "221",
-          "years_exp": 9,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 697
         },
         {
           "player_id": "5947",
@@ -17856,6 +17841,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 89
         },
         {
+          "player_id": "8135",
+          "espn_id": null,
+          "name": "Treylon Burks",
+          "position": "WR",
+          "team": "WAS",
+          "birth_date": "2000-03-23",
+          "college": "Arkansas",
+          "height": "74",
+          "weight": "225",
+          "years_exp": 4,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 679
+        },
+        {
           "player_id": "8146",
           "espn_id": null,
           "name": "Garrett Wilson",
@@ -17897,7 +17897,7 @@ window.__STATIC_DATA__ = {
           "weight": "259",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 65
         },
         {
@@ -17916,11 +17916,11 @@ window.__STATIC_DATA__ = {
           "search_rank": 102
         },
         {
-          "player_id": "DET",
+          "player_id": "CAR",
           "espn_id": null,
-          "name": "Detroit Lions",
+          "name": "Carolina Panthers",
           "position": "DEF",
-          "team": "DET",
+          "team": "CAR",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -17963,7 +17963,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Out",
+          "injury_status": null,
           "search_rank": 37
         },
         {
@@ -18158,7 +18158,7 @@ window.__STATIC_DATA__ = {
           "weight": "165",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 187
         },
         {
@@ -18660,6 +18660,1038 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 13, 2026 • 10:03 AM PT",
+      "transaction_id": "1437901872542253056",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "IconicJH"
+      ],
+      "added": [
+        {
+          "name": "Quentin Johnston",
+          "position": "WR",
+          "team": "LAC"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 13, 2026 • 9:59 AM PT",
+      "transaction_id": "1437900705556865024",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "edj11102024"
+      ],
+      "added": [
+        {
+          "name": "J.K. Dobbins",
+          "position": "RB",
+          "team": "JAX"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Makai Lemon",
+          "position": "WR",
+          "team": "PHI"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 13, 2026 • 7:18 AM PT",
+      "transaction_id": "1437860170418900992",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "Paul_Yoon"
+      ],
+      "added": [
+        {
+          "name": "Bo Nix",
+          "position": "QB",
+          "team": "DEN"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Sam Darnold",
+          "position": "QB",
+          "team": "SEA"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 11, 2026 • 12:41 PM PT",
+      "transaction_id": "1437216887447490560",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "edj11102024"
+      ],
+      "added": [
+        {
+          "name": "Green Bay Packers",
+          "position": "DEF",
+          "team": "GB"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Chris Boswell",
+          "position": "K",
+          "team": "PIT"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 11, 2026 • 12:39 PM PT",
+      "transaction_id": "1437216315914874880",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "edj11102024"
+      ],
+      "added": [
+        {
+          "name": "Jason Sanders",
+          "position": "K",
+          "team": "NYJ"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Seth McGowan",
+          "position": "RB",
+          "team": "IND"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 11, 2026 • 10:54 AM PT",
+      "transaction_id": "1437189842348838912",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "jonsung"
+      ],
+      "added": [
+        {
+          "name": "Jaylen Wright",
+          "position": "RB",
+          "team": "MIA"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Devaughn Vele",
+          "position": "WR",
+          "team": "NO"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 10, 2026 • 3:33 PM PT",
+      "transaction_id": "1436897587234877440",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "Pkizzle3000"
+      ],
+      "added": [
+        {
+          "name": "New York Jets",
+          "position": "DEF",
+          "team": "NYJ"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Washington Commanders",
+          "position": "DEF",
+          "team": "WAS"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 10, 2026 • 3:08 PM PT",
+      "transaction_id": "1436891296240238592",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "edj11102024"
+      ],
+      "added": [
+        {
+          "name": "Las Vegas Raiders",
+          "position": "DEF",
+          "team": "LV"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 10, 2026 • 3:08 PM PT",
+      "transaction_id": "1436891279978926080",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "edj11102024"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Cincinnati Bengals",
+          "position": "DEF",
+          "team": "CIN"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 9:28 PM PT",
+      "transaction_id": "1436624673382084608",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "jonsung"
+      ],
+      "added": [
+        {
+          "name": "Jake Elliott",
+          "position": "K",
+          "team": "PHI"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Brandon McManus",
+          "position": "K",
+          "team": "LAR"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 9:23 PM PT",
+      "transaction_id": "1436623392559087616",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "jonsung"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Devin Singletary",
+          "position": "RB",
+          "team": "NYG"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 8:43 PM PT",
+      "transaction_id": "1436613382642868224",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "danseung"
+      ],
+      "added": [
+        {
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 8:39 PM PT",
+      "transaction_id": "1436612297601613824",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "danseung"
+      ],
+      "added": [
+        {
+          "name": "Treylon Burks",
+          "position": "WR",
+          "team": "WAS"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "J.J. McCarthy",
+          "position": "QB",
+          "team": "NYG"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 8:38 PM PT",
+      "transaction_id": "1436611968726233088",
+      "type": "waiver",
+      "status": "failed",
+      "teams": [
+        "danseung"
+      ],
+      "added": [
+        {
+          "name": "Mack Hollins",
+          "position": "WR",
+          "team": "NE"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": "Unfortunately, your roster will have too many players after this transaction."
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 8:37 PM PT",
+      "transaction_id": "1436611823972401152",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "danseung"
+      ],
+      "added": [
+        {
+          "name": "Carolina Panthers",
+          "position": "DEF",
+          "team": "CAR"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Detroit Lions",
+          "position": "DEF",
+          "team": "DET"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 8:34 PM PT",
+      "transaction_id": "1436611123209056256",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "danseung"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Jayden Reed",
+          "position": "WR",
+          "team": "GB"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 8:34 PM PT",
+      "transaction_id": "1436610965297725440",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "danseung"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "James Conner",
+          "position": "RB",
+          "team": "ARI"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 8:15 AM PT",
+      "transaction_id": "1436425108813017088",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "sallyyoon84"
+      ],
+      "added": [
+        {
+          "name": "Tre Tucker",
+          "position": "WR",
+          "team": "LV"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "New England Patriots",
+          "position": "DEF",
+          "team": "NE"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 8:07 AM PT",
+      "transaction_id": "1436423036986200064",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "andyxia124"
+      ],
+      "added": [
+        {
+          "name": "Matt Gay",
+          "position": "K",
+          "team": "LV"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Kansas City Chiefs",
+          "position": "DEF",
+          "team": "KC"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 8:06 AM PT",
+      "transaction_id": "1436422911589105664",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "andyxia124"
+      ],
+      "added": [
+        {
+          "name": "Xavier Restrepo",
+          "position": "WR",
+          "team": "TEN"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 8:04 AM PT",
+      "transaction_id": "1436422336168329216",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "andyxia124"
+      ],
+      "added": [
+        {
+          "name": "Kansas City Chiefs",
+          "position": "DEF",
+          "team": "KC"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 12:10 AM PT",
+      "transaction_id": "1436303106223669248",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Justin Tucker",
+          "position": "K",
+          "team": "KC"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "TreVeyon Henderson",
+          "position": "RB",
+          "team": "NE"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 12:09 AM PT",
+      "transaction_id": "1436302764949934081",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 12:08 AM PT",
+      "transaction_id": "1436302446862278656",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Drew Stevens",
+          "position": "K",
+          "team": "WAS"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 9, 2026 • 12:07 AM PT",
+      "transaction_id": "1436302298681704448",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Chig Okonkwo",
+          "position": "TE",
+          "team": "WAS"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 11:51 PM PT",
+      "transaction_id": "1436298220224409600",
+      "type": "waiver",
+      "status": "failed",
+      "teams": [
+        "sathwikn"
+      ],
+      "added": [
+        {
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 8,
+      "notes": "This player was claimed by another owner."
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 11:51 PM PT",
+      "transaction_id": "1436298174590361600",
+      "type": "waiver",
+      "status": "failed",
+      "teams": [
+        "sathwikn"
+      ],
+      "added": [
+        {
+          "name": "Audric Estime",
+          "position": "RB",
+          "team": "NO"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 3,
+      "notes": "This player was claimed by another owner."
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 11:36 PM PT",
+      "transaction_id": "1436294392917807104",
+      "type": "waiver",
+      "status": "failed",
+      "teams": [
+        "sallyyoon84"
+      ],
+      "added": [
+        {
+          "name": "Pat Bryant",
+          "position": "WR",
+          "team": "DEN"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 11,
+      "notes": "This player was claimed by another owner."
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 11:33 PM PT",
+      "transaction_id": "1436293747364093952",
+      "type": "waiver",
+      "status": "failed",
+      "teams": [
+        "sallyyoon84"
+      ],
+      "added": [
+        {
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 20,
+      "notes": "This player was claimed by another owner."
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 10:25 PM PT",
+      "transaction_id": "1436276656770650112",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "jonsung"
+      ],
+      "added": [
+        {
+          "name": "Pat Bryant",
+          "position": "WR",
+          "team": "DEN"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Jerry Jeudy",
+          "position": "WR",
+          "team": "CLE"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 15,
+      "notes": "Your waiver claim was processed successfully!"
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 10:25 PM PT",
+      "transaction_id": "1436276615058292736",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "jonsung"
+      ],
+      "added": [
+        {
+          "name": "Shedeur Sanders",
+          "position": "QB",
+          "team": "CLE"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 5,
+      "notes": "Your waiver claim was processed successfully!"
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 10:24 PM PT",
+      "transaction_id": "1436276391166353408",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "Paul_Yoon"
+      ],
+      "added": [
+        {
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Los Angeles Rams",
+          "position": "DEF",
+          "team": "LAR"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 47,
+      "notes": "Your waiver claim was processed successfully!"
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 9:20 PM PT",
+      "transaction_id": "1436260171113316352",
+      "type": "waiver",
+      "status": "failed",
+      "teams": [
+        "andyxia124"
+      ],
+      "added": [
+        {
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": "This player was claimed by another owner."
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 9:20 PM PT",
+      "transaction_id": "1436260160019365888",
+      "type": "waiver",
+      "status": "failed",
+      "teams": [
+        "andyxia124"
+      ],
+      "added": [
+        {
+          "name": "Pat Bryant",
+          "position": "WR",
+          "team": "DEN"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": "This player was claimed by another owner."
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 9:19 PM PT",
+      "transaction_id": "1436259921086644224",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "andyxia124"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Dalton Schultz",
+          "position": "TE",
+          "team": "HOU"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 9:19 PM PT",
+      "transaction_id": "1436259885451837440",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "andyxia124"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Brian Thomas Jr.",
+          "position": "WR",
+          "team": "JAX"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 8:06 PM PT",
+      "transaction_id": "1436241716632907776",
+      "type": "waiver",
+      "status": "failed",
+      "teams": [
+        "danseung"
+      ],
+      "added": [
+        {
+          "name": "Jacksonville Jaguars",
+          "position": "DEF",
+          "team": "JAX"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 1,
+      "notes": "This player was claimed by another owner."
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 8:06 PM PT",
+      "transaction_id": "1436241710471467008",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "danseung"
+      ],
+      "added": [
+        {
+          "name": "Audric Estime",
+          "position": "RB",
+          "team": "NO"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Mack Hollins",
+          "position": "WR",
+          "team": "NE"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 5,
+      "notes": "Your waiver claim was processed successfully!"
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 8:06 PM PT",
+      "transaction_id": "1436241686547173376",
+      "type": "waiver",
+      "status": "failed",
+      "teams": [
+        "danseung"
+      ],
+      "added": [
+        {
+          "name": "Pat Bryant",
+          "position": "WR",
+          "team": "DEN"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 10,
+      "notes": "This player was claimed by another owner."
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 8:00 AM PT",
+      "transaction_id": "1436058879132733440",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "IconicJH"
+      ],
+      "added": [
+        {
+          "name": "Jacksonville Jaguars",
+          "position": "DEF",
+          "team": "JAX"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Buffalo Bills",
+          "position": "DEF",
+          "team": "BUF"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 4,
+      "notes": "Your waiver claim was processed successfully!"
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 6:58 AM PT",
+      "transaction_id": "1436043239823011840",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "IconicJH"
+      ],
+      "added": [
+        {
+          "name": "Cade Otton",
+          "position": "TE",
+          "team": "TB"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Sam Roush",
+          "position": "TE",
+          "team": "CHI"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 3,
+      "notes": "Your waiver claim was processed successfully!"
+    },
+    {
+      "season": "2026",
+      "week": 13,
+      "created": "Dec 8, 2026 • 6:57 AM PT",
+      "transaction_id": "1436043125561753600",
+      "type": "waiver",
+      "status": "failed",
+      "teams": [
+        "IconicJH"
+      ],
+      "added": [
+        {
+          "name": "Mark Andrews",
+          "position": "TE",
+          "team": "BAL"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 2,
+      "notes": "Unfortunately, your roster will have too many players after this transaction."
+    },
     {
       "season": "2026",
       "week": 13,
@@ -29037,7 +30069,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Joe Mixon",
           "position": "RB",
-          "team": null
+          "team": "SEA"
         }
       ],
       "faab": 0,
@@ -29802,7 +30834,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Joe Mixon",
           "position": "RB",
-          "team": null
+          "team": "SEA"
         }
       ],
       "dropped": [
@@ -34517,7 +35549,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Jaydon Blue",
           "position": "RB",
-          "team": "PHI"
+          "team": null
         }
       ],
       "faab": 0,
@@ -169840,100 +170872,100 @@ window.__STATIC_DATA__ = {
     ],
     "2026": [
       {
+        "name": "eikichii952",
+        "wins": 10,
+        "losses": 3,
+        "ties": 0,
+        "pf": 1491.82,
+        "pa": 1382.74
+      },
+      {
         "name": "Paul_Yoon",
         "wins": 9,
-        "losses": 3,
-        "ties": 0,
-        "pf": 1592.66,
-        "pa": 1239.38
-      },
-      {
-        "name": "eikichii952",
-        "wins": 9,
-        "losses": 3,
-        "ties": 0,
-        "pf": 1367.34,
-        "pa": 1304.54
-      },
-      {
-        "name": "edj11102024",
-        "wins": 8,
         "losses": 4,
         "ties": 0,
-        "pf": 1466.58,
-        "pa": 1400.28
+        "pf": 1677.64,
+        "pa": 1376.74
       },
       {
         "name": "ddhk",
-        "wins": 8,
+        "wins": 9,
         "losses": 4,
         "ties": 0,
-        "pf": 1439.36,
-        "pa": 1336.78
+        "pf": 1576.72,
+        "pa": 1421.76
+      },
+      {
+        "name": "edj11102024",
+        "wins": 9,
+        "losses": 4,
+        "ties": 0,
+        "pf": 1575.84,
+        "pa": 1471.86
       },
       {
         "name": "IconicJH",
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "pf": 1457.14,
-        "pa": 1344.0
+        "pf": 1566.04,
+        "pa": 1477.72
+      },
+      {
+        "name": "sallyyoon84",
+        "wins": 7,
+        "losses": 6,
+        "ties": 0,
+        "pf": 1538.88,
+        "pa": 1444.8
       },
       {
         "name": "andyxia124",
         "wins": 7,
-        "losses": 5,
-        "ties": 0,
-        "pf": 1354.58,
-        "pa": 1353.38
-      },
-      {
-        "name": "sallyyoon84",
-        "wins": 6,
         "losses": 6,
         "ties": 0,
-        "pf": 1405.16,
-        "pa": 1335.9
+        "pf": 1431.78,
+        "pa": 1440.9
+      },
+      {
+        "name": "danseung",
+        "wins": 6,
+        "losses": 7,
+        "ties": 0,
+        "pf": 1335.42,
+        "pa": 1445.88
       },
       {
         "name": "jonsung",
         "wins": 5,
-        "losses": 7,
+        "losses": 8,
         "ties": 0,
-        "pf": 1384.64,
-        "pa": 1429.82
-      },
-      {
-        "name": "danseung",
-        "wins": 5,
-        "losses": 7,
-        "ties": 0,
-        "pf": 1247.9,
-        "pa": 1368.68
+        "pf": 1462.84,
+        "pa": 1554.3
       },
       {
         "name": "spiffster",
         "wins": 4,
-        "losses": 8,
+        "losses": 9,
         "ties": 0,
-        "pf": 1297.1,
-        "pa": 1288.68
+        "pf": 1368.2,
+        "pa": 1435.78
+      },
+      {
+        "name": "Pkizzle3000",
+        "wins": 3,
+        "losses": 10,
+        "ties": 0,
+        "pf": 1186.78,
+        "pa": 1481.92
       },
       {
         "name": "sathwikn",
         "wins": 2,
-        "losses": 10,
+        "losses": 11,
         "ties": 0,
-        "pf": 1165.14,
-        "pa": 1405.02
-      },
-      {
-        "name": "Pkizzle3000",
-        "wins": 2,
-        "losses": 10,
-        "ties": 0,
-        "pf": 1039.68,
-        "pa": 1410.82
+        "pf": 1236.72,
+        "pa": 1514.28
       }
     ]
   },
