@@ -15366,21 +15366,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 151
         },
         {
-          "player_id": "9225",
-          "espn_id": null,
-          "name": "Tank Bigsby",
-          "position": "RB",
-          "team": "PHI",
-          "birth_date": "2002-08-30",
-          "college": "Auburn",
-          "height": "71",
-          "weight": "215",
-          "years_exp": 3,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 147
-        },
-        {
           "player_id": "DEN",
           "espn_id": null,
           "name": "Denver Broncos",
@@ -15533,7 +15518,7 @@ window.__STATIC_DATA__ = {
           "weight": "218",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 65
         },
         {
@@ -15563,7 +15548,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 42
         },
         {
@@ -17441,7 +17426,7 @@ window.__STATIC_DATA__ = {
           "weight": "224",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 125
         },
         {
@@ -17486,7 +17471,7 @@ window.__STATIC_DATA__ = {
           "weight": "209",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 44
         },
         {
@@ -18660,6 +18645,28 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 14,
+      "created": "Dec 15, 2026 • 8:41 AM PT",
+      "transaction_id": "1438606032652730368",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 14,
@@ -170872,100 +170879,100 @@ window.__STATIC_DATA__ = {
     ],
     "2026": [
       {
-        "name": "eikichii952",
-        "wins": 10,
-        "losses": 3,
-        "ties": 0,
-        "pf": 1491.82,
-        "pa": 1382.74
-      },
-      {
         "name": "Paul_Yoon",
-        "wins": 9,
+        "wins": 10,
         "losses": 4,
         "ties": 0,
-        "pf": 1677.64,
-        "pa": 1376.74
+        "pf": 1852.6,
+        "pa": 1496.98
       },
       {
         "name": "ddhk",
-        "wins": 9,
+        "wins": 10,
         "losses": 4,
         "ties": 0,
-        "pf": 1576.72,
-        "pa": 1421.76
+        "pf": 1720.5,
+        "pa": 1558.56
       },
       {
         "name": "edj11102024",
-        "wins": 9,
+        "wins": 10,
         "losses": 4,
         "ties": 0,
-        "pf": 1575.84,
-        "pa": 1471.86
+        "pf": 1700.02,
+        "pa": 1557.3
+      },
+      {
+        "name": "eikichii952",
+        "wins": 10,
+        "losses": 4,
+        "ties": 0,
+        "pf": 1612.06,
+        "pa": 1557.7
       },
       {
         "name": "IconicJH",
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
         "ties": 0,
-        "pf": 1566.04,
-        "pa": 1477.72
+        "pf": 1700.36,
+        "pa": 1568.68
       },
       {
         "name": "sallyyoon84",
-        "wins": 7,
+        "wins": 8,
         "losses": 6,
         "ties": 0,
-        "pf": 1538.88,
-        "pa": 1444.8
+        "pf": 1654.06,
+        "pa": 1500.54
       },
       {
         "name": "andyxia124",
         "wins": 7,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "pf": 1431.78,
-        "pa": 1440.9
+        "pf": 1568.58,
+        "pa": 1584.68
+      },
+      {
+        "name": "jonsung",
+        "wins": 6,
+        "losses": 8,
+        "ties": 0,
+        "pf": 1577.64,
+        "pa": 1647.26
       },
       {
         "name": "danseung",
         "wins": 6,
-        "losses": 7,
-        "ties": 0,
-        "pf": 1335.42,
-        "pa": 1445.88
-      },
-      {
-        "name": "jonsung",
-        "wins": 5,
         "losses": 8,
         "ties": 0,
-        "pf": 1462.84,
-        "pa": 1554.3
+        "pf": 1426.38,
+        "pa": 1580.2
       },
       {
         "name": "spiffster",
         "wins": 4,
-        "losses": 9,
+        "losses": 10,
         "ties": 0,
-        "pf": 1368.2,
-        "pa": 1435.78
+        "pf": 1461.16,
+        "pa": 1550.58
       },
       {
         "name": "Pkizzle3000",
         "wins": 3,
-        "losses": 10,
+        "losses": 11,
         "ties": 0,
-        "pf": 1186.78,
-        "pa": 1481.92
+        "pf": 1272.22,
+        "pa": 1606.1
       },
       {
         "name": "sathwikn",
         "wins": 2,
-        "losses": 11,
+        "losses": 12,
         "ties": 0,
-        "pf": 1236.72,
-        "pa": 1514.28
+        "pf": 1292.46,
+        "pa": 1629.46
       }
     ]
   },
