@@ -1,6 +1,6 @@
-import { renderNav } from "./components/nav.js?v=202612151702";
+import { renderNav } from "./components/nav.js?v=202612160801";
 import { trackEvent, fetchCount } from "./components/analytics.js";
-import { PODCAST_EPISODES } from "./podcasts.js?v=202612151702";
+import { PODCAST_EPISODES } from "./podcasts.js?v=202612160801";
 
 const audio = new Audio();
 let playingId = null;   // "<year>-<index>" of the row currently loaded
