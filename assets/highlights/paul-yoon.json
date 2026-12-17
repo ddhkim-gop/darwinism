@@ -1,6 +1,6 @@
 {
   "team": "Paul_Yoon",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -187,6 +187,27 @@
       "author_verified": true
     },
     {
+      "url": "https://x.com/Browns/status/2132188172796756077",
+      "player": "Raheim Sanders",
+      "meta": "RB \u00b7 CLE",
+      "date": "2026-12-13",
+      "author": "Browns",
+      "text": "twice as nice on TDs for Rocket!\n\n#ATLvsCLE on CBS",
+      "verified": true,
+      "faves": 622,
+      "secs": 12,
+      "game_id": "401873110",
+      "game_time": "Q2 2:45",
+      "play_key": "401873110:4018731101507",
+      "played_at": "2026-12-13T18:55:51Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2132188032220454912/img/PDvrgHIz5BW2_g0Z.jpg",
+      "published": "2026-12-13T18:57:29Z",
+      "video": "https://video.twimg.com/amplify_video/2132188032220454912/vid/avc1/1920x1080/gSvMtTVbJeQZDDGS.mp4",
+      "author_name": "Cleveland Browns",
+      "avatar": "",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50771012/bo-nix-fires-strike-pat-bryant-broncos-td",
       "player": "Bo Nix",
       "meta": "QB \u00b7 DEN",
@@ -223,6 +244,27 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/8563d16e-6764-4c7e-9581-629ae256ddaf/8563d16e-6764-4c7e-9581-629ae256ddaf.jpg",
       "published": "2026-12-13T18:40:52Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/8563d16e-6764-4c7e-9581-629ae256ddaf/8563d16e-6764-4c7e-9581-629ae256ddaf.mp4"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/tUcbbkx6-tg",
+      "player": "Raheim Sanders",
+      "meta": "RB \u00b7 CLE",
+      "date": "2026-12-13",
+      "author": "Browns",
+      "text": "Rocket Sanders TD!! \ud83d\ude80",
+      "verified": true,
+      "faves": 715,
+      "secs": 21,
+      "game_id": "401873110",
+      "game_time": "Q1 8:41",
+      "play_key": "401873110:401873110317",
+      "played_at": "2026-12-13T18:10:41Z",
+      "poster": "https://i.ytimg.com/vi/tUcbbkx6-tg/hqdefault.jpg",
+      "published": "2026-12-13T18:15:16Z",
+      "youtube": "tUcbbkx6-tg",
+      "author_name": "Cleveland Browns",
+      "avatar": "",
+      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50748126/vikings-deploy-trickery-set-jordan-mason-td",
