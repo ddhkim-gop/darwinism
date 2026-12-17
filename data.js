@@ -15648,21 +15648,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 30
         },
         {
-          "player_id": "11563",
-          "espn_id": null,
-          "name": "Bo Nix",
-          "position": "QB",
-          "team": "DEN",
-          "birth_date": "2000-02-25",
-          "college": "Oregon",
-          "height": "74",
-          "weight": "217",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 45
-        },
-        {
           "player_id": "11632",
           "espn_id": null,
           "name": "Malik Nabers",
@@ -15826,6 +15811,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 91
+        },
+        {
+          "player_id": "9480",
+          "espn_id": null,
+          "name": "Brenton Strange",
+          "position": "TE",
+          "team": "JAX",
+          "birth_date": "2000-12-27",
+          "college": "Penn State",
+          "height": "76",
+          "weight": "253",
+          "years_exp": 3,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 104
         },
         {
           "player_id": "9488",
@@ -16014,19 +16014,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 61
         },
         {
-          "player_id": "13545",
+          "player_id": "13297",
           "espn_id": null,
-          "name": "Trey Smack",
-          "position": "K",
-          "team": "GB",
-          "birth_date": "2003-06-12",
-          "college": "Florida",
-          "height": "73",
-          "weight": "188",
+          "name": "Reggie Virgil",
+          "position": "WR",
+          "team": "ARI",
+          "birth_date": "2004-05-14",
+          "college": "Texas Tech",
+          "height": "75",
+          "weight": "187",
           "years_exp": 0,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 194
+          "search_rank": 699
         },
         {
           "player_id": "1479",
@@ -17169,21 +17169,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 81
         },
         {
-          "player_id": "11557",
-          "espn_id": null,
-          "name": "Joe Milton",
-          "position": "QB",
-          "team": "PHI",
-          "birth_date": "2000-03-06",
-          "college": "Tennessee",
-          "height": "77",
-          "weight": "246",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 503
-        },
-        {
           "player_id": "12499",
           "espn_id": null,
           "name": "Elic Ayomanor",
@@ -17212,21 +17197,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 12
-        },
-        {
-          "player_id": "13305",
-          "espn_id": null,
-          "name": "Mike Washington Jr.",
-          "position": "RB",
-          "team": "LV",
-          "birth_date": "2003-07-03",
-          "college": "Arkansas",
-          "height": "74",
-          "weight": "228",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 124
         },
         {
           "player_id": "13417",
@@ -17304,6 +17274,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 85
         },
         {
+          "player_id": "421",
+          "espn_id": 12483,
+          "name": "Matthew Stafford",
+          "position": "QB",
+          "team": "LAR",
+          "birth_date": "1988-02-07",
+          "college": "Georgia",
+          "height": "75",
+          "weight": "214",
+          "years_exp": 17,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 65
+        },
+        {
           "player_id": "4983",
           "espn_id": 3915416,
           "name": "DJ Moore",
@@ -17332,6 +17317,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 396
+        },
+        {
+          "player_id": "7562",
+          "espn_id": null,
+          "name": "Tutu Atwell",
+          "position": "WR",
+          "team": "LAR",
+          "birth_date": "1999-10-07",
+          "college": "Louisville",
+          "height": "69",
+          "weight": "165",
+          "years_exp": 5,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 691
         },
         {
           "player_id": "7569",
@@ -17621,7 +17621,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 64
         },
         {
@@ -18600,6 +18600,118 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 17, 2026 • 9:32 AM PT",
+      "transaction_id": "1439343559453982720",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "Paul_Yoon"
+      ],
+      "added": [
+        {
+          "name": "Brenton Strange",
+          "position": "TE",
+          "team": "JAX"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Bo Nix",
+          "position": "QB",
+          "team": "DEN"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 17, 2026 • 8:02 AM PT",
+      "transaction_id": "1439320975362490368",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "spiffster"
+      ],
+      "added": [
+        {
+          "name": "Tutu Atwell",
+          "position": "WR",
+          "team": "LAR"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Mike Washington Jr.",
+          "position": "RB",
+          "team": "LV"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 17, 2026 • 8:01 AM PT",
+      "transaction_id": "1439320601125748736",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "spiffster"
+      ],
+      "added": [
+        {
+          "name": "Matthew Stafford",
+          "position": "QB",
+          "team": "LAR"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Joe Milton",
+          "position": "QB",
+          "team": "PHI"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 17, 2026 • 7:44 AM PT",
+      "transaction_id": "1439316276353695744",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "Pkizzle3000"
+      ],
+      "added": [
+        {
+          "name": "Reggie Virgil",
+          "position": "WR",
+          "team": "ARI"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Trey Smack",
+          "position": "K",
+          "team": "GB"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 15,
@@ -23852,7 +23964,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Pierre Strong Jr.",
           "position": "RB",
-          "team": null
+          "team": "PIT"
         }
       ],
       "faab": 0,
@@ -24139,7 +24251,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Pierre Strong Jr.",
           "position": "RB",
-          "team": null
+          "team": "PIT"
         }
       ],
       "dropped": [
@@ -26969,7 +27081,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Pierre Strong Jr.",
           "position": "RB",
-          "team": null
+          "team": "PIT"
         }
       ],
       "faab": 0,
@@ -27392,7 +27504,7 @@ window.__STATIC_DATA__ = {
         {
           "name": "Pierre Strong Jr.",
           "position": "RB",
-          "team": null
+          "team": "PIT"
         }
       ],
       "dropped": [
