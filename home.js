@@ -1,5 +1,5 @@
-import { api } from "./dataService.js?v=202612170714";
-import { renderNav } from "./components/nav.js?v=202612170714";
+import { api } from "./dataService.js?v=202612171437";
+import { renderNav } from "./components/nav.js?v=202612171437";
 
 const YEARS = ["2020", "2021", "2022", "2023", "2024", "2025", "2026"];
 let standingsData = null;
