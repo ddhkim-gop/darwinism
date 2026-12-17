@@ -17706,21 +17706,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 45
         },
         {
-          "player_id": "13269",
-          "espn_id": null,
-          "name": "Fernando Mendoza",
-          "position": "QB",
-          "team": "LV",
-          "birth_date": "2003-10-01",
-          "college": "Indiana",
-          "height": "77",
-          "weight": "225",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 108
-        },
-        {
           "player_id": "13317",
           "espn_id": null,
           "name": "Ted Hurst III",
@@ -17764,6 +17749,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 128
+        },
+        {
+          "player_id": "4892",
+          "espn_id": 3052587,
+          "name": "Baker Mayfield",
+          "position": "QB",
+          "team": "TB",
+          "birth_date": "1995-04-14",
+          "college": "Oklahoma",
+          "height": "73",
+          "weight": "215",
+          "years_exp": 8,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 77
         },
         {
           "player_id": "5947",
@@ -18600,6 +18600,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 16, 2026 • 8:00 PM PT",
+      "transaction_id": "1439139271733706752",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "danseung"
+      ],
+      "added": [
+        {
+          "name": "Baker Mayfield",
+          "position": "QB",
+          "team": "TB"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 15,
