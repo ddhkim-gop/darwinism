@@ -17415,21 +17415,6 @@ window.__STATIC_DATA__ = {
       "roster_id": 10,
       "players": [
         {
-          "player_id": "10219",
-          "espn_id": null,
-          "name": "Chris Rodriguez Jr.",
-          "position": "RB",
-          "team": "JAX",
-          "birth_date": "1999-09-26",
-          "college": "Kentucky",
-          "height": "71",
-          "weight": "224",
-          "years_exp": 3,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 125
-        },
-        {
           "player_id": "11560",
           "espn_id": null,
           "name": "Caleb Williams",
@@ -17638,6 +17623,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 64
+        },
+        {
+          "player_id": "8205",
+          "espn_id": null,
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET",
+          "birth_date": "1999-03-02",
+          "college": "Rutgers",
+          "height": "70",
+          "weight": "210",
+          "years_exp": 4,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 151
         },
         {
           "player_id": "GB",
@@ -18627,6 +18627,34 @@ window.__STATIC_DATA__ = {
       "faab": 0,
       "waiver_bid": 0,
       "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 16, 2026 • 2:54 PM PT",
+      "transaction_id": "1439062281886375936",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "edj11102024"
+      ],
+      "added": [
+        {
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Chris Rodriguez Jr.",
+          "position": "RB",
+          "team": "JAX"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 1,
+      "notes": "Your waiver claim was processed successfully!"
     },
     {
       "season": "2026",
