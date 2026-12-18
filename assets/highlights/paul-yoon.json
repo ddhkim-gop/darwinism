@@ -1,6 +1,6 @@
 {
   "team": "Paul_Yoon",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -206,25 +206,6 @@
       "author_name": "Cleveland Browns",
       "avatar": "",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50771012/bo-nix-fires-strike-pat-bryant-broncos-td",
-      "player": "Bo Nix",
-      "meta": "QB \u00b7 DEN",
-      "date": "2026-12-13",
-      "author": "ESPN",
-      "text": "Bo Nix fires a strike to Pat Bryant for a Broncos TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873112",
-      "game_id": "401873112",
-      "game_time": "Q1 2:13",
-      "play_key": "401873112:401873112791",
-      "played_at": "2026-12-13T18:35:47Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1213/066139f0-3acb-4242-83f0-9e43f8ff26f8/066139f0-3acb-4242-83f0-9e43f8ff26f8.jpg",
-      "published": "2026-12-13T18:47:15Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/066139f0-3acb-4242-83f0-9e43f8ff26f8/066139f0-3acb-4242-83f0-9e43f8ff26f8.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50770956/chuba-hubbard-powers-panthers-2nd-td",
