@@ -15593,7 +15593,7 @@ window.__STATIC_DATA__ = {
           "weight": "207",
           "years_exp": 4,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 13
         },
         {
@@ -17039,7 +17039,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 7,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 130
         },
         {
@@ -17240,7 +17240,7 @@ window.__STATIC_DATA__ = {
           "weight": "231",
           "years_exp": 12,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 60
         },
         {
@@ -17486,7 +17486,7 @@ window.__STATIC_DATA__ = {
           "weight": "188",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 678
         },
         {
@@ -17518,6 +17518,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 197
+        },
+        {
+          "player_id": "13405",
+          "espn_id": null,
+          "name": "Kaytron Allen",
+          "position": "RB",
+          "team": "MIA",
+          "birth_date": "2003-01-08",
+          "college": "Penn State",
+          "height": "71",
+          "weight": "217",
+          "years_exp": 0,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 157
         },
         {
           "player_id": "13670",
@@ -17623,21 +17638,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 64
-        },
-        {
-          "player_id": "8205",
-          "espn_id": null,
-          "name": "Isiah Pacheco",
-          "position": "RB",
-          "team": "DET",
-          "birth_date": "1999-03-02",
-          "college": "Rutgers",
-          "height": "70",
-          "weight": "210",
-          "years_exp": 4,
-          "status": "Active",
-          "injury_status": "Questionable",
-          "search_rank": 151
         },
         {
           "player_id": "GB",
@@ -18600,6 +18600,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 17, 2026 • 3:55 PM PT",
+      "transaction_id": "1439440007617081344",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "edj11102024"
+      ],
+      "added": [
+        {
+          "name": "Kaytron Allen",
+          "position": "RB",
+          "team": "MIA"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 15,
