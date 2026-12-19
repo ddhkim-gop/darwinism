@@ -15186,21 +15186,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 40
         },
         {
-          "player_id": "12787",
-          "espn_id": null,
-          "name": "Josh Williams",
-          "position": "RB",
-          "team": "TB",
-          "birth_date": "2001-06-09",
-          "college": "LSU",
-          "height": "69",
-          "weight": "210",
-          "years_exp": 1,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 655
-        },
-        {
           "player_id": "13281",
           "espn_id": null,
           "name": "Jordyn Tyson",
@@ -17550,19 +17535,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 615
         },
         {
-          "player_id": "3163",
-          "espn_id": 3046779,
-          "name": "Jared Goff",
-          "position": "QB",
-          "team": "DET",
-          "birth_date": "1994-10-14",
-          "college": "California",
-          "height": "76",
-          "weight": "217",
-          "years_exp": 10,
+          "player_id": "4663",
+          "espn_id": 3068267,
+          "name": "Austin Ekeler",
+          "position": "RB",
+          "team": "WAS",
+          "birth_date": "1995-05-17",
+          "college": "Western Colorado",
+          "height": "70",
+          "weight": "200",
+          "years_exp": 9,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 62
+          "search_rank": 632
         },
         {
           "player_id": "5119",
@@ -18600,6 +18585,56 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 18, 2026 • 5:47 PM PT",
+      "transaction_id": "1439830388141735936",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Josh Williams",
+          "position": "RB",
+          "team": "TB"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 18, 2026 • 5:25 PM PT",
+      "transaction_id": "1439825000621174784",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "edj11102024"
+      ],
+      "added": [
+        {
+          "name": "Austin Ekeler",
+          "position": "RB",
+          "team": "WAS"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Jared Goff",
+          "position": "QB",
+          "team": "DET"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 15,
