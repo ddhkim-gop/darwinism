@@ -1,6 +1,6 @@
 {
   "team": "spiffster",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -101,25 +101,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/60240134fea640ebacd0aaa5793e6a5b822/60240134fea640ebacd0aaa5793e6a5b822.jpg",
       "published": "2026-12-13T18:36:29Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/60240134-fea6-40eb-acd0-aaa5793e6a5b/60240134-fea6-40eb-acd0-aaa5793e6a5b.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50748334/aaron-jones-sr-loses-ball-patriots-defense-recovers-it",
-      "player": "Aaron Jones Sr.",
-      "meta": "RB \u00b7 MIN",
-      "date": "2026-12-11",
-      "author": "ESPN",
-      "text": "Aaron Jones Sr. loses the ball and the Patriots' defense recovers it",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873109",
-      "game_id": "401873109",
-      "game_time": "Q4 13:26",
-      "play_key": "401873109:4018731093246",
-      "played_at": "2026-12-11T03:38:46Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1211/3189038f-31c4-4444-8d15-1e582bc1b82b/3189038f-31c4-4444-8d15-1e582bc1b82b.jpg",
-      "published": "2026-12-11T03:43:00Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1211/3189038f-31c4-4444-8d15-1e582bc1b82b/3189038f-31c4-4444-8d15-1e582bc1b82b.mp4"
     }
   ]
 }
