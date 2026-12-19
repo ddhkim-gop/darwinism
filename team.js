@@ -1,6 +1,6 @@
-import { api } from "./dataService.js?v=202612190503";
-import { renderNav } from "./components/nav.js?v=202612190503";
-import { ensurePlayerCardPopover, openPlayerCard } from "./playerCard.js?v=202612190503";
+import { api } from "./dataService.js?v=202612192259";
+import { renderNav } from "./components/nav.js?v=202612192259";
+import { ensurePlayerCardPopover, openPlayerCard } from "./playerCard.js?v=202612192259";
 
 renderNav();
 
