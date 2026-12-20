@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/NFL/status/2134460473131298947",
+      "player": "Kyle Monangai",
+      "meta": "RB \u00b7 CHI",
+      "date": "2026-12-20",
+      "author": "NFL",
+      "text": "Kyle Monangai gets the scoring started early!\n\nCHIvsBUF on CBS/Paramount+\u2028Stream on @NFLPlus",
+      "verified": false,
+      "faves": 924,
+      "secs": 9,
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134460321175908352/img/PZCPtts1NDjNXYC6.jpg",
+      "published": "2026-12-20T01:26:47Z",
+      "video": "https://video.twimg.com/amplify_video/2134460321175908352/vid/avc1/1920x1080/IU-qfNhznBkWqQXX.mp4",
+      "played_at": "2026-12-20T01:25:33Z",
+      "game_time": "Q1 11:20",
+      "play_key": "401873126:401873126215",
+      "game_id": "401873126",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/NFL/status/2132218847273058640",
       "player": "Cam Ward",
       "meta": "QB \u00b7 TEN",
