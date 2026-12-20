@@ -15141,21 +15141,6 @@ window.__STATIC_DATA__ = {
       "roster_id": 1,
       "players": [
         {
-          "player_id": "11588",
-          "espn_id": null,
-          "name": "Jawhar Jordan",
-          "position": "RB",
-          "team": "HOU",
-          "birth_date": "1999-08-18",
-          "college": "Louisville",
-          "height": "70",
-          "weight": "185",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 643
-        },
-        {
           "player_id": "12495",
           "espn_id": null,
           "name": "Ollie Gordon II",
@@ -15229,6 +15214,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 161
+        },
+        {
+          "player_id": "3163",
+          "espn_id": 3046779,
+          "name": "Jared Goff",
+          "position": "QB",
+          "team": "DET",
+          "birth_date": "1994-10-14",
+          "college": "California",
+          "height": "76",
+          "weight": "217",
+          "years_exp": 10,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 62
         },
         {
           "player_id": "4034",
@@ -16040,7 +16040,7 @@ window.__STATIC_DATA__ = {
           "weight": "233",
           "years_exp": 8,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 10
         },
         {
@@ -16200,6 +16200,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 95
         },
         {
+          "player_id": "12787",
+          "espn_id": null,
+          "name": "Josh Williams",
+          "position": "RB",
+          "team": "TB",
+          "birth_date": "2001-06-09",
+          "college": "LSU",
+          "height": "69",
+          "weight": "210",
+          "years_exp": 1,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 655
+        },
+        {
           "player_id": "13296",
           "espn_id": null,
           "name": "Caleb Douglas",
@@ -16275,21 +16290,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 22
         },
         {
-          "player_id": "8136",
-          "espn_id": null,
-          "name": "Rachaad White",
-          "position": "RB",
-          "team": "WAS",
-          "birth_date": "1999-01-12",
-          "college": "Arizona State",
-          "height": "72",
-          "weight": "214",
-          "years_exp": 4,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 125
-        },
-        {
           "player_id": "8144",
           "espn_id": null,
           "name": "Chris Olave",
@@ -16331,7 +16331,7 @@ window.__STATIC_DATA__ = {
           "weight": "220",
           "years_exp": 3,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Out",
           "search_rank": 101
         },
         {
@@ -18023,7 +18023,7 @@ window.__STATIC_DATA__ = {
           "weight": "170",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 33
         },
         {
@@ -18585,6 +18585,84 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 19, 2026 • 11:14 AM PT",
+      "transaction_id": "1440094046566518784",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "IconicJH"
+      ],
+      "added": [
+        {
+          "name": "Josh Williams",
+          "position": "RB",
+          "team": "TB"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Rachaad White",
+          "position": "RB",
+          "team": "WAS"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 2,
+      "notes": "Your waiver claim was processed successfully!"
+    },
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 19, 2026 • 9:14 AM PT",
+      "transaction_id": "1440063697220292608",
+      "type": "waiver",
+      "status": "failed",
+      "teams": [
+        "edj11102024"
+      ],
+      "added": [
+        {
+          "name": "Josh Williams",
+          "position": "RB",
+          "team": "TB"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": "This player was claimed by another owner."
+    },
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 18, 2026 • 5:47 PM PT",
+      "transaction_id": "1439830520933412864",
+      "type": "waiver",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Jared Goff",
+          "position": "QB",
+          "team": "DET"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Jawhar Jordan",
+          "position": "RB",
+          "team": "HOU"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 18,
+      "notes": "Your waiver claim was processed successfully!"
+    },
     {
       "season": "2026",
       "week": 15,
