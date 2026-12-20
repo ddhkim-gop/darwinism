@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/nyjets/status/2134761001031725281",
+      "player": "Breece Hall",
+      "meta": "RB \u00b7 NYJ",
+      "date": "2026-12-20",
+      "author": "nyjets",
+      "text": "Breece Hall puts us in plus territory",
+      "verified": true,
+      "faves": 55,
+      "secs": 8,
+      "game_id": "401873135",
+      "game_time": "Q1 9:13",
+      "play_key": "401873135:401873135411",
+      "played_at": "2026-12-20T21:20:53Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134760947793227776/img/JFVVS85WGUo86wgx.jpg",
+      "published": "2026-12-20T21:20:59Z",
+      "video": "https://video.twimg.com/amplify_video/2134760947793227776/vid/avc1/1080x1080/tJDklTm5zM_iVlpn.mp4",
+      "author_name": "New York Jets",
+      "avatar": "https://pbs.twimg.com/profile_images/2114726710214103040/pVXiph6H_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50770907/cj-stroud-finds-xavier-hutchinson-score-first-texans",
       "player": "Xavier Hutchinson",
       "meta": "WR \u00b7 HOU",
