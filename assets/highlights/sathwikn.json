@@ -1,6 +1,6 @@
 {
   "team": "sathwikn",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -23,25 +23,6 @@
       "author_name": "New York Jets",
       "avatar": "https://pbs.twimg.com/profile_images/2114726710214103040/pVXiph6H_normal.jpg",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50770907/cj-stroud-finds-xavier-hutchinson-score-first-texans",
-      "player": "Xavier Hutchinson",
-      "meta": "WR \u00b7 HOU",
-      "date": "2026-12-13",
-      "author": "ESPN",
-      "text": "C.J. Stroud finds Xavier Hutchinson to score first for Texans",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873113",
-      "game_id": "401873113",
-      "game_time": "Q1 8:40",
-      "play_key": "401873113:401873113298",
-      "played_at": "2026-12-13T18:09:50Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1213/bd6f69039dc64ab4963cfe81c1151bbf808/bd6f69039dc64ab4963cfe81c1151bbf808.jpg",
-      "published": "2026-12-13T18:25:26Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1213/bd6f6903-9dc6-4ab4-963c-fe81c1151bbf/bd6f6903-9dc6-4ab4-963c-fe81c1151bbf.mp4"
     }
   ]
 }
