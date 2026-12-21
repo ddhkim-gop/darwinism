@@ -24184,7 +24184,7 @@ window.__STATIC_DATA__ = {
       "added": [],
       "dropped": [
         {
-          "name": "Pierre Strong Jr.",
+          "name": "Pierre Strong",
           "position": "RB",
           "team": "PIT"
         }
@@ -24471,7 +24471,7 @@ window.__STATIC_DATA__ = {
       ],
       "added": [
         {
-          "name": "Pierre Strong Jr.",
+          "name": "Pierre Strong",
           "position": "RB",
           "team": "PIT"
         }
@@ -27301,7 +27301,7 @@ window.__STATIC_DATA__ = {
       ],
       "dropped": [
         {
-          "name": "Pierre Strong Jr.",
+          "name": "Pierre Strong",
           "position": "RB",
           "team": "PIT"
         }
@@ -27724,7 +27724,7 @@ window.__STATIC_DATA__ = {
       ],
       "added": [
         {
-          "name": "Pierre Strong Jr.",
+          "name": "Pierre Strong",
           "position": "RB",
           "team": "PIT"
         }
