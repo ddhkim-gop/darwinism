@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50842994/matthew-stafford-finds-konata-mumpfield-2nd-passing-td",
+      "player": "Konata Mumpfield",
+      "meta": "WR \u00b7 LAR",
+      "date": "2026-12-21",
+      "author": "ESPN",
+      "text": "Matthew Stafford finds Konata Mumpfield for his 2nd passing TD. Matthew Stafford finds Konata Mumpfield for his 2nd passing TD ",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873136",
+      "game_id": "401873136",
+      "game_time": "Q4 5:13",
+      "play_key": "401873136:4018731363248",
+      "played_at": "2026-12-20T23:55:57Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1221/95eb9d54-57d0-4e3c-9ff7-60031c7bde14/95eb9d54-57d0-4e3c-9ff7-60031c7bde14.jpg",
+      "published": "2026-12-21T00:11:11Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/95eb9d54-57d0-4e3c-9ff7-60031c7bde14/95eb9d54-57d0-4e3c-9ff7-60031c7bde14.mp4"
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50842678/harrison-wallace-iii-gets-cardinals-board-42-yard-td",
       "player": "Harrison Wallace III",
       "meta": "WR \u00b7 ARI",
