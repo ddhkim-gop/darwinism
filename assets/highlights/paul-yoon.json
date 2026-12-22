@@ -1,6 +1,6 @@
 {
   "team": "Paul_Yoon",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -47,7 +47,7 @@
       "meta": "QB \u00b7 DAL",
       "date": "2026-12-20",
       "author": "ESPN",
-      "text": "Live on CBS: Dak Prescott keeps it himself for a Cowboys TD",
+      "text": "Dak Prescott keeps it himself for a Cowboys TD",
       "verified": true,
       "faves": 0,
       "secs": 0,
@@ -97,7 +97,7 @@
       "published": "2026-12-20T20:24:52Z",
       "video": "https://video.twimg.com/amplify_video/2134746727366221824/vid/avc1/1920x1080/nCOO5K_Nc5-gpUF5.mp4",
       "author_name": "Cleveland Browns",
-      "avatar": "https://pbs.twimg.com/profile_images/2127497964771807232/1YfTTRXL_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -217,7 +217,7 @@
       "published": "2026-12-20T18:06:36Z",
       "video": "https://video.twimg.com/amplify_video/2134711965645783040/vid/avc1/1920x1080/omT_fIVmnNG6q6_W.mp4",
       "author_name": "Cleveland Browns",
-      "avatar": "https://pbs.twimg.com/profile_images/2127497964771807232/1YfTTRXL_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -238,6 +238,23 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1219/4a688fb1be57457b95d01319d06cdbc81202/4a688fb1be57457b95d01319d06cdbc81202.jpg",
       "published": "2026-12-20T00:14:59Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/4a688fb1-be57-457b-95d0-1319d06cdbc8/4a688fb1-be57-457b-95d0-1319d06cdbc8.mp4"
+    },
+    {
+      "url": "https://www.youtube.com/shorts/kNz5yZe04ME",
+      "player": "Harold Fannin Jr.",
+      "meta": "TE \u00b7 CLE",
+      "date": "2026-12-21",
+      "author": "Browns",
+      "text": "an absolute DAWG\ud83d\ude24 #ProBowlVote x Harold Fannin Jr watch more highlights on clevelandbrowns.com",
+      "verified": false,
+      "faves": 370,
+      "secs": 124,
+      "poster": "https://i.ytimg.com/vi/kNz5yZe04ME/hqdefault.jpg",
+      "published": "2026-12-21T19:30:01Z",
+      "youtube": "kNz5yZe04ME",
+      "author_name": "Cleveland Browns",
+      "avatar": "",
+      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50839108/carnell-tate-exits-game-1st-quarter",

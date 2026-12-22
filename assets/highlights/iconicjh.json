@@ -1,6 +1,6 @@
 {
   "team": "IconicJH",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -23,6 +23,25 @@
       "author_name": "Detroit Lions",
       "avatar": "https://pbs.twimg.com/profile_images/2124918223527170048/75olEatQ_normal.jpg",
       "author_verified": true
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50844323/jahmyr-gibbs-finds-seam-end-zone-detroit",
+      "player": "Jahmyr Gibbs",
+      "meta": "RB \u00b7 DET",
+      "date": "2026-12-21",
+      "author": "ESPN",
+      "text": "Jahmyr Gibbs finds a seam into the end zone for Detroit. Jahmyr Gibbs finds a seam into the end zone for Detroit ",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873138",
+      "game_id": "401873138",
+      "game_time": "Q2 13:36",
+      "play_key": "401873138:401873138892",
+      "played_at": "2026-12-21T01:54:30Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1220/54e7941429de490d9073eb08ae64315f1278/54e7941429de490d9073eb08ae64315f1278.jpg",
+      "published": "2026-12-21T02:06:00Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/54e79414-29de-490d-9073-eb08ae64315f/54e79414-29de-490d-9073-eb08ae64315f.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50840158/cj-stroud-finds-marvin-harrison-jr-27-yard-td",
