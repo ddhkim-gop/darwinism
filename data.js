@@ -16596,21 +16596,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 130
         },
         {
-          "player_id": "9229",
-          "espn_id": null,
-          "name": "Anthony Richardson Sr.",
-          "position": "QB",
-          "team": "IND",
-          "birth_date": "2002-05-22",
-          "college": "Florida",
-          "height": "76",
-          "weight": "244",
-          "years_exp": 3,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 473
-        },
-        {
           "player_id": "9756",
           "espn_id": null,
           "name": "Jordan Addison",
@@ -18023,7 +18008,7 @@ window.__STATIC_DATA__ = {
           "weight": "215",
           "years_exp": 6,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 15
         },
         {
@@ -18600,6 +18585,28 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 15,
+      "created": "Dec 22, 2026 • 10:52 AM PT",
+      "transaction_id": "1441175720909893632",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "andyxia124"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Anthony Richardson Sr.",
+          "position": "QB",
+          "team": "IND"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 15,
