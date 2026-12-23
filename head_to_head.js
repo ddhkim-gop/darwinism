@@ -1,5 +1,5 @@
-import { api } from "./dataService.js?v=202612230622";
-import { renderNav } from "./components/nav.js?v=202612230622";
+import { api } from "./dataService.js?v=202612231545";
+import { renderNav } from "./components/nav.js?v=202612231545";
 
 let data = null;
 let currentView = "all_time";
