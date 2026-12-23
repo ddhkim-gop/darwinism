@@ -1,5 +1,5 @@
-import { api } from "./dataService.js?v=202612222050";
-import { renderNav } from "./components/nav.js?v=202612222050";
+import { api } from "./dataService.js?v=202612230120";
+import { renderNav } from "./components/nav.js?v=202612230120";
 
 let standings = null;
 let transactions = null;
