@@ -15287,7 +15287,7 @@ window.__STATIC_DATA__ = {
           "weight": "250",
           "years_exp": 5,
           "status": "Active",
-          "injury_status": null,
+          "injury_status": "Questionable",
           "search_rank": 67
         },
         {
@@ -15965,7 +15965,7 @@ window.__STATIC_DATA__ = {
           "weight": "241",
           "years_exp": 1,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "search_rank": 37
         },
         {
@@ -16040,7 +16040,7 @@ window.__STATIC_DATA__ = {
           "weight": "233",
           "years_exp": 8,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "IR",
           "search_rank": 10
         },
         {
@@ -17396,7 +17396,7 @@ window.__STATIC_DATA__ = {
           "weight": "195",
           "years_exp": 2,
           "status": "Active",
-          "injury_status": "Questionable",
+          "injury_status": "Doubtful",
           "search_rank": 32
         },
         {
@@ -17922,21 +17922,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 38
         },
         {
-          "player_id": "13394",
-          "espn_id": null,
-          "name": "Josh Cameron",
-          "position": "WR",
-          "team": "JAX",
-          "birth_date": "2003-03-18",
-          "college": "Baylor",
-          "height": "73",
-          "weight": "224",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 656
-        },
-        {
           "player_id": "1466",
           "espn_id": 15847,
           "name": "Travis Kelce",
@@ -18085,6 +18070,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 68
+        },
+        {
+          "player_id": "BAL",
+          "espn_id": null,
+          "name": "Baltimore Ravens",
+          "position": "DEF",
+          "team": "BAL",
+          "birth_date": null,
+          "college": null,
+          "height": null,
+          "weight": null,
+          "years_exp": null,
+          "status": null,
+          "injury_status": null,
+          "search_rank": null
         },
         {
           "player_id": "SEA",
@@ -18570,6 +18570,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 23, 2026 • 10:08 AM PT",
+      "transaction_id": "1441527011410444289",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "eikichii952"
+      ],
+      "added": [
+        {
+          "name": "Baltimore Ravens",
+          "position": "DEF",
+          "team": "BAL"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
