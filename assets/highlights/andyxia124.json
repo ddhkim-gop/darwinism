@@ -1,6 +1,6 @@
 {
   "team": "andyxia124",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -120,25 +120,6 @@
       "author_name": "NFL",
       "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50840153/anthony-richardson-sr-jukes-way-colts-td",
-      "player": "Anthony Richardson Sr.",
-      "meta": "QB \u00b7 IND",
-      "date": "2026-12-20",
-      "author": "ESPN",
-      "text": "Anthony Richardson Sr. jukes his way to a Colts TD. Anthony Richardson Sr. jukes his way to a Colts TD ",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873131",
-      "game_id": "401873131",
-      "game_time": "Q2 1:03",
-      "play_key": "401873131:4018731312273",
-      "played_at": "2026-12-20T19:31:04Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1220/1218125d-938f-4e48-b654-56851ba44345/1218125d-938f-4e48-b654-56851ba44345.jpg",
-      "published": "2026-12-20T20:37:33Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/1218125d-938f-4e48-b654-56851ba44345/1218125d-938f-4e48-b654-56851ba44345.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50839264/derrick-henry-walks-a-ravens-td",

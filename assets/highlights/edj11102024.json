@@ -1,6 +1,6 @@
 {
   "team": "edj11102024",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -135,7 +135,7 @@
       "published": "2026-12-20T03:58:28Z",
       "video": "https://video.twimg.com/amplify_video/2134498396090023936/vid/avc1/1920x1080/dGsz-ReBQusAfxun.mp4",
       "author_name": "Chicago Bears",
-      "avatar": "https://pbs.twimg.com/profile_images/2095215291395665920/hTWEqaly_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
@@ -198,44 +198,6 @@
       "author_name": "NFL",
       "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50785412/bhayshul-tuten-takes-direct-snap-end-zone-jags",
-      "player": "Bhayshul Tuten",
-      "meta": "RB \u00b7 JAX",
-      "date": "2026-12-15",
-      "author": "ESPN",
-      "text": "Bhayshul Tuten takes direct snap into the end zone for the Jags",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873123",
-      "game_id": "401873123",
-      "game_time": "Q2 1:07",
-      "play_key": "401873123:4018731231956",
-      "played_at": "2026-12-15T02:34:54Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/bf74e4a8009148a3a7d6655b447f2cc61345/bf74e4a8009148a3a7d6655b447f2cc61345.jpg",
-      "published": "2026-12-15T02:45:15Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/bf74e4a8-0091-48a3-a7d6-655b447f2cc6/bf74e4a8-0091-48a3-a7d6-655b447f2cc6.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50785254/jk-dobbins-scores-8-yard-rushing-touchdown-jaguars",
-      "player": "J.K. Dobbins",
-      "meta": "RB \u00b7 JAX",
-      "date": "2026-12-15",
-      "author": "ESPN",
-      "text": "J.K. Dobbins scores 8-yard rushing touchdown for Jaguars",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873123",
-      "game_id": "401873123",
-      "game_time": "Q2 6:53",
-      "play_key": "401873123:4018731231539",
-      "played_at": "2026-12-15T02:14:15Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1214/9d652e6d679144e6a1e98b59be4dda7c1347/9d652e6d679144e6a1e98b59be4dda7c1347.jpg",
-      "published": "2026-12-15T02:24:47Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/9d652e6d-6791-44e6-a1e9-8b59be4dda7c/9d652e6d-6791-44e6-a1e9-8b59be4dda7c.mp4"
     }
   ]
 }
