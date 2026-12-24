@@ -17646,6 +17646,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 190
         },
         {
+          "player_id": "11588",
+          "espn_id": null,
+          "name": "Jawhar Jordan",
+          "position": "RB",
+          "team": "HOU",
+          "birth_date": "1999-08-18",
+          "college": "Louisville",
+          "height": "70",
+          "weight": "185",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 643
+        },
+        {
           "player_id": "11610",
           "espn_id": null,
           "name": "Malik Washington",
@@ -17734,21 +17749,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 128
-        },
-        {
-          "player_id": "4892",
-          "espn_id": 3052587,
-          "name": "Baker Mayfield",
-          "position": "QB",
-          "team": "TB",
-          "birth_date": "1995-04-14",
-          "college": "Oklahoma",
-          "height": "73",
-          "weight": "215",
-          "years_exp": 8,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 77
         },
         {
           "player_id": "5947",
@@ -18570,6 +18570,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 23, 2026 • 8:01 PM PT",
+      "transaction_id": "1441676094179663872",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "danseung"
+      ],
+      "added": [
+        {
+          "name": "Jawhar Jordan",
+          "position": "RB",
+          "team": "HOU"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Baker Mayfield",
+          "position": "QB",
+          "team": "TB"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
