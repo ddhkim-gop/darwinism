@@ -15,9 +15,11 @@ write-up cites match the badges on screen. Runs entirely off data.js — no netw
 import json, os, sys, re
 from collections import defaultdict
 
+from season import leagues
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-YEAR = sys.argv[1] if len(sys.argv) > 1 else "2026"
+YEAR = sys.argv[1] if len(sys.argv) > 1 else max(leagues())
 
 STARTER_SLOTS = {"QB": 1, "RB": 2, "WR": 3, "TE": 1, "K": 1, "DEF": 1}
 FLEX_POS = {"RB", "WR", "TE"}
@@ -41,7 +43,7 @@ def age_from(birth):
         return None
     y, m, d = map(int, birth.split("-"))
     # Fixed reference (season kickoff) — no Date.now() so results are stable.
-    ry, rm, rd = 2026, 9, 1
+    ry, rm, rd = int(YEAR), 9, 1
     return round(ry - y - ((rm, rd) < (m, d)), 1)
 
 

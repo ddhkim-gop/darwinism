@@ -14,18 +14,12 @@ from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 from urllib.request import urlopen, Request
 
+import season
+
 # ── League IDs (year -> Sleeper league id) ───────────────────────────────────
-LEAGUES = {
-    "2020": "602387144169824256",
-    "2021": "650181653674713088",
-    "2022": "784560135044521984",
-    "2023": "917123881956356096",
-    "2024": "1048511717807980544",
-    "2025": "1257481893981474816",
-    "2026": "1373230564454191104",
-}
+LEAGUES = season.leagues()
 YEARS = sorted(LEAGUES.keys())
-CURRENT_YEAR = "2026"
+CURRENT_YEAR = max(LEAGUES)
 CURRENT_LEAGUE = LEAGUES[CURRENT_YEAR]
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

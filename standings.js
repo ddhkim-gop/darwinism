@@ -1,5 +1,5 @@
-import { api } from "./dataService.js?v=202612240824";
-import { renderNav } from "./components/nav.js?v=202612240824";
+import { api, SEASONS_DESC, COMPLETED, CURRENT, yearOptions } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
 let standings = null;
 let transactions = null;
@@ -13,8 +13,8 @@ let currentView = "all_time";
 let currentPage = location.hash === "#report_card" ? "report_card" : "standings";
 
 const FAAB_BUDGET = 100;
-const YEARS = ["2026", "2025", "2024", "2023", "2022", "2021", "2020"];
-const STAT_YEARS = ["2020", "2021", "2022", "2023", "2024", "2025"]; // completed seasons with full stats
+const YEARS = SEASONS_DESC;
+const STAT_YEARS = COMPLETED; // completed seasons with full stats
 
 function computeFaabRemaining(year) {
     const spent = {};
@@ -529,9 +529,9 @@ function renderReportCard() {
     });
 
     // Active = in current year's standings
-    const active2026 = new Set(((standings || {})["2026"] || []).map(r => r.name));
-    const active   = computed.filter(m =>  active2026.has(m.name)).sort((a, b) => b.composite - a.composite);
-    const inactive = computed.filter(m => !active2026.has(m.name)).sort((a, b) => b.composite - a.composite);
+    const activeNow = new Set(((standings || {})[CURRENT] || []).map(r => r.name));
+    const active   = computed.filter(m =>  activeNow.has(m.name)).sort((a, b) => b.composite - a.composite);
+    const inactive = computed.filter(m => !activeNow.has(m.name)).sort((a, b) => b.composite - a.composite);
     const allSorted = [...active, ...inactive];
 
     // Rank-based grading by roster value: top → A+, bottom → F
@@ -539,7 +539,7 @@ function renderReportCard() {
     allSorted.forEach((m, i) => {
         const pct = allSorted.length > 1 ? i / (allSorted.length - 1) : 0;
         m.grade    = GRADE_SCALE[Math.round(pct * (GRADE_SCALE.length - 1))];
-        m.isActive = active2026.has(m.name);
+        m.isActive = activeNow.has(m.name);
     });
 
     let html = `<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;">`;
@@ -988,13 +988,7 @@ async function init() {
             <div id="year-select-bar" class="filter-bar" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;">
                 <select id="s-select">
                     <option value="all_time">All Years</option>
-                    <option value="2026">2026</option>
-                    <option value="2025">2025</option>
-                    <option value="2024">2024</option>
-                    <option value="2023">2023</option>
-                    <option value="2022">2022</option>
-                    <option value="2021">2021</option>
-                    <option value="2020">2020</option>
+                    ${yearOptions()}
                 </select>
             </div>
         `;

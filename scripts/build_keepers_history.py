@@ -8,7 +8,7 @@ keeperless and understates rosters. Seasons with no off-board keepers that year
 (2020 startup, and 2025) correctly resolve to {}. Companion to
 build_player_values_history.py; keeps the current-year block untouched.
 
-    python3 scripts/build_keepers_history.py            # 2021-2025 (2020 has no prior)
+    python3 scripts/build_keepers_history.py            # every past season (2020 has no prior)
     python3 scripts/build_keepers_history.py 2022 2023   # specific years
 
 Reuses build_keepers() + inject_section() so the logic and file surgery match the
@@ -23,8 +23,9 @@ sys.path.insert(0, HERE)
 
 import build_data as B                               # noqa: E402
 from refresh_transactions import inject_section       # noqa: E402
+from season import leagues                            # noqa: E402
 
-ALL_YEARS = ["2020", "2021", "2022", "2023", "2024", "2025", "2026"]
+ALL_YEARS = sorted(leagues())
 
 
 def light_load(year):
@@ -45,7 +46,7 @@ def light_load(year):
 
 
 def main():
-    years = sys.argv[1:] or ["2021", "2022", "2023", "2024", "2025"]
+    years = sys.argv[1:] or ALL_YEARS[1:-1]
     players = B.load_players()
 
     path = os.path.join(ROOT, "data.js")

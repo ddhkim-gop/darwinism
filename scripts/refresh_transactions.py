@@ -3,7 +3,7 @@
 Auto-refresh script for Game of Phones fantasy site.
 Fetches current transactions and rosters from Sleeper API,
 updates data.js if anything changed.
-Exit code 0 = changes written; exit code 1 = no changes.
+Exit code 0 = changes written; exit code 3 = no changes.
 """
 
 import json, os, re, sys, time
@@ -12,17 +12,10 @@ from zoneinfo import ZoneInfo
 from urllib.request import urlopen, Request
 from urllib.error import URLError
 
-# ── League IDs ────────────────────────────────────────────────────────────────
-LEAGUES = {
-    "2020": "602387144169824256",
-    "2021": "650181653674713088",
-    "2022": "784560135044521984",
-    "2023": "917123881956356096",
-    "2024": "1048511717807980544",
-    "2025": "1257481893981474816",
-    "2026": "1373230564454191104",
-}
-CURRENT_YEAR = "2026"
+import season
+
+LEAGUES = season.leagues()
+CURRENT_YEAR = max(LEAGUES)
 CURRENT_LEAGUE = LEAGUES[CURRENT_YEAR]
 
 DATA_JS = "data.js"          # relative to repo root (script runs from there)
@@ -110,8 +103,8 @@ def fetch_transactions(league_id, season, rid_to_name, players):
     txns = []
     for week in range(0, 19):
         raw = fetch(f"https://api.sleeper.app/v1/league/{league_id}/transactions/{week}")
-        if not raw:
-            continue
+        if raw is None:     # stop here: carrying on would drop that week's moves from the site
+            raise RuntimeError(f"week {week} transactions unavailable")
         for t in raw:
             if t.get("status") not in ("complete", "failed"):
                 continue
@@ -335,6 +328,8 @@ def update_current_standings(data, rosters_raw, rid_to_name):
     for r in rosters_raw:
         s = r.get('settings') or {}
         required = ('wins', 'losses', 'fpts', 'fpts_against')
+        if not s.get('wins') and not s.get('losses'):
+            s = {**dict.fromkeys(required, 0), **s}     # before week 1 Sleeper leaves some out
         if any(k not in s for k in required):
             raise ValueError('Incomplete standings record; standings left unchanged')
         rows.append({'name': rid_to_name[r['roster_id']],
@@ -345,7 +340,20 @@ def update_current_standings(data, rosters_raw, rid_to_name):
     data.setdefault('standings', {})[CURRENT_YEAR] = rows
     return rows
 
-def main():
+def add_keepers(data, players):
+    """Once the draft is held: who each team kept, and the projections it was graded on."""
+    import build_data
+    last_year = str(int(CURRENT_YEAR) - 1)
+    cur = build_data.load_league(CURRENT_YEAR, CURRENT_LEAGUE)
+    prev = build_data.load_league(last_year, season.leagues()[last_year])
+    # Someone who renamed over the summer is still the same manager.
+    prev["rid_name"] = {r["roster_id"]: cur["uid_name"].get(r.get("owner_id"), prev["rid_name"][r["roster_id"]])
+                        for r in prev["rosters"]}
+    data["keepers"] = {CURRENT_YEAR: build_data.build_keepers(cur, prev, players), **data["keepers"]}
+    data["player_values"] = {CURRENT_YEAR: build_data.build_player_values(CURRENT_YEAR), **data["player_values"]}
+
+def refresh():
+    """Refresh the current season; True if anything on the site changed."""
     print("Loading players...")
     players = load_players()
     if not players:
@@ -357,7 +365,7 @@ def main():
     print(f"  {len(rid_to_name)} rosters, {len(uid_to_name)} users")
 
     print("Fetching transactions...")
-    txns_2026 = fetch_transactions(CURRENT_LEAGUE, CURRENT_YEAR, rid_to_name, players)
+    txns_now = fetch_transactions(CURRENT_LEAGUE, CURRENT_YEAR, rid_to_name, players)
 
     # Read + parse the full data object. We rewrite the WHOLE file with the same
     # formatting build_data.py uses (indent=2), so when nothing actually changed the
@@ -368,9 +376,9 @@ def main():
 
     # Keep prior years' transactions as-is; refresh only the current year.
     old_txns = [t for t in data.get("transactions", []) if t.get("season") != CURRENT_YEAR]
-    all_txns = txns_2026 + old_txns
+    all_txns = txns_now + old_txns
     all_txns.sort(key=lambda x: int(x["transaction_id"]), reverse=True)  # match build_data ordering
-    print(f"  {len(txns_2026)} {CURRENT_YEAR} transactions, {len(old_txns)} prior")
+    print(f"  {len(txns_now)} {CURRENT_YEAR} transactions, {len(old_txns)} prior")
 
     print("Building enriched rosters...")
     rosters = build_rosters(rosters_raw, rid_to_name, players)
@@ -379,9 +387,9 @@ def main():
     mu_changed = refresh_matchups(CURRENT_LEAGUE, rid_to_name, players)
 
     print("Fetching traded picks...")
-    traded_picks_raw = fetch(f"https://api.sleeper.app/v1/league/{CURRENT_LEAGUE}/traded_picks") or []
+    traded_picks_raw = fetch(f"https://api.sleeper.app/v1/league/{CURRENT_LEAGUE}/traded_picks")
     traded_picks = []
-    for p in traded_picks_raw:
+    for p in traded_picks_raw or []:
         owner_name    = rid_to_name.get(p.get("owner_id"),          "Unknown")
         orig_name     = rid_to_name.get(p.get("roster_id"),         "Unknown")
         prev_name     = rid_to_name.get(p.get("previous_owner_id"), "Unknown")
@@ -401,15 +409,17 @@ def main():
     update_current_standings(data, rosters_raw, rid_to_name)
     data["transactions"] = all_txns
     data["rosters"]      = rosters
-    data["traded_picks"] = traded_picks
+    if traded_picks_raw is not None:
+        data["traded_picks"] = traded_picks
+    files_changed = season.update(data, fetch, CURRENT_LEAGUE, CURRENT_YEAR, rosters_raw, rid_to_name, players)
+    files_changed |= season.write_json(CURRENT_YEAR, "rosters.json", rosters)
+    if CURRENT_YEAR in data["draft"] and CURRENT_YEAR not in data["keepers"]:
+        add_keepers(data, players)
     new_content = "window.__STATIC_DATA__ = " + json.dumps(data, indent=2, ensure_ascii=False) + ";\n"
 
     if new_content == content:
-        if mu_changed:
-            print("Updated: matchups")
-            sys.exit(0)   # signal to workflow: commit needed
-        print("No changes detected.")
-        sys.exit(3)   # nothing to commit; not 1, which is what a crash exits with
+        print("Updated: season files" if mu_changed or files_changed else "No changes detected.")
+        return mu_changed or files_changed
 
     with open(DATA_JS, "w") as f:
         f.write(new_content)
@@ -419,8 +429,20 @@ def main():
     import subprocess
     subprocess.run([sys.executable, os.path.join("scripts", "bump_assets.py")], check=True)
 
-    print(f"Updated: {len(txns_2026)} {CURRENT_YEAR} transactions, rosters, {len(traded_picks)} traded picks")
-    sys.exit(0)   # signal to workflow: commit needed
+    print(f"Updated: {len(txns_now)} {CURRENT_YEAR} transactions, rosters, {len(traded_picks)} traded picks")
+    return True
+
+
+def main():
+    global CURRENT_YEAR, CURRENT_LEAGUE
+    changed = refresh()
+    new_year = season.roll(fetch)
+    if new_year:
+        print(f"Moving on to {new_year}")
+        CURRENT_YEAR, CURRENT_LEAGUE = new_year, season.leagues()[new_year]
+        refresh()
+        changed = True
+    sys.exit(0 if changed else 3)   # 3 = nothing to commit; not 1, which is what a crash exits with
 
 if __name__ == "__main__":
     main()

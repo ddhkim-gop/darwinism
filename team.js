@@ -1,10 +1,10 @@
-import { api } from "./dataService.js?v=202612240824";
-import { renderNav } from "./components/nav.js?v=202612240824";
-import { ensurePlayerCardPopover, openPlayerCard } from "./playerCard.js?v=202612240824";
+import { api, SEASONS, SEASONS_DESC, COMPLETED, CURRENT, FUTURE } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
+import { ensurePlayerCardPopover, openPlayerCard } from "./playerCard.js?v=202612240122";
 
 renderNav();
 
-const PC_YEARS = ["2018","2019","2020","2021","2022","2023","2024","2025","2026"];
+const PC_YEARS = SEASONS;
 const pcStatsCache = {};
 const pcPidMap = {};          // player_id → player object (populated as rosters render)
 let pcPlayerValues = {};
@@ -30,7 +30,7 @@ function pcPvLookup(name) {
 }
 function pcPosRankStr(p) {
     const pid = p.player_id;
-    for (const yr of ["2025","2024","2023"]) {
+    for (const yr of SEASONS_DESC) {
         const s = pcStatsCache[yr]?.[pid];
         if (s?.rank > 0) return `${s.position || p.position}${s.rank}`;
     }
@@ -51,7 +51,7 @@ function wireRosterClicks(container) {
 }
 
 const INACTIVE_USERS = new Set(['ClickToWiniPad', 'aaaaaronoraaaaa', 'youngli', 'HoosierDan15']);
-const FUTURE_YEARS = ["2027", "2028", "2029"];
+const FUTURE_YEARS = FUTURE;
 const ROUNDS = [1, 2, 3];
 const PAUL_YOON_AVATAR = "https://sleepercdn.com/images/v4/avatars/avatar_default_blue.webp";
 const AVATAR_COLORS = ["#5a5be6","#e74c82","#3ecf8e","#f6ad55","#4299e1","#9f7aea","#ed64a6","#38b2ac"];
@@ -112,10 +112,10 @@ async function init() {
     container.innerHTML = `<p style="color:#5a6070;padding:20px;">Loading...</p>`;
 
     try {
-        const DRAFT_YEARS = ["2020","2021","2022","2023","2024","2025","2026"];
+        const DRAFT_YEARS = SEASONS;
         const [rosters, leagueUsers, tradedPicks, allTransactions, seasonHistory,
                playerValues, ...draftsByYearArr] = await Promise.all([
-            api.getRosters("2026"),
+            api.getRosters(CURRENT),
             api.getLeagueUsers(),
             api.getTradedPicks(),
             api.getTransactions(),
@@ -140,7 +140,7 @@ async function init() {
         const accent = accentFor(teamName);
 
         // ── Compute cross-season stats ────────────────────────────────────────
-        const HIST_YEARS = ["2020","2021","2022","2023","2024","2025"];
+        const HIST_YEARS = COMPLETED;
         let totalRegWins = 0, totalRegLosses = 0;
         let playoffApps = 0, championships = 0, firstRdByes = 0;
         let playoffWins = 0, playoffLosses = 0;
@@ -174,7 +174,7 @@ async function init() {
         }
 
         // Trades by season
-        ["2020","2021","2022","2023","2024","2025","2026"].forEach(yr => {
+        SEASONS.forEach(yr => {
             tradesBySeason[yr] = allTransactions.filter(tx =>
                 tx.type === "trade" && tx.season === yr &&
                 (tx.teams || []).includes(teamName)
@@ -184,7 +184,7 @@ async function init() {
 
         // Transactions (non-trade: waiver + FA) by season
         const txBySeason = {};
-        ["2020","2021","2022","2023","2024","2025","2026"].forEach(yr => {
+        SEASONS.forEach(yr => {
             txBySeason[yr] = allTransactions.filter(tx =>
                 (tx.type === "waiver" || tx.type === "free_agent") &&
                 tx.season === yr && tx.status === "complete" &&
@@ -195,7 +195,7 @@ async function init() {
 
         // Transaction rank per season
         const txRankBySeason = {};
-        ["2020","2021","2022","2023","2024","2025","2026"].forEach(yr => {
+        SEASONS.forEach(yr => {
             const counts = {};
             allTransactions.filter(tx =>
                 (tx.type === "waiver" || tx.type === "free_agent") &&
@@ -291,7 +291,7 @@ async function init() {
 
         // Trade rank per season
         const tradeRankBySeason = {};
-        ["2020","2021","2022","2023","2024","2025","2026"].forEach(yr => {
+        SEASONS.forEach(yr => {
             const teamTradeCounts = {};
             allTransactions.filter(tx => tx.type === "trade" && tx.season === yr)
                 .forEach(tx => { (tx.teams || []).forEach(t => { teamTradeCounts[t] = (teamTradeCounts[t]||0) + 0.5; }); });
@@ -303,7 +303,7 @@ async function init() {
 
         // Transaction bars
         const maxTx = Math.max(...Object.values(txBySeason), 1);
-        const txBars = ["2026","2025","2024","2023","2022","2021","2020"].map(yr => {
+        const txBars = SEASONS_DESC.map(yr => {
             const n = txBySeason[yr] || 0;
             const pct = Math.round(n / maxTx * 100);
             const rank = txRankBySeason[yr];
@@ -320,7 +320,7 @@ async function init() {
 
         // Trade bars
         const maxTrades = Math.max(...Object.values(tradesBySeason), 1);
-        const tradeBars = ["2026","2025","2024","2023","2022","2021","2020"].map(yr => {
+        const tradeBars = SEASONS_DESC.map(yr => {
             const n = tradesBySeason[yr] || 0;
             const pct = Math.round(n / maxTrades * 100);
             const rank = tradeRankBySeason[yr];
@@ -487,7 +487,7 @@ async function init() {
             const isStartup = year === "2020";
             const totalTeams = 12;
             const revisitYear = parseInt(year) + 2;
-            const canRevisit = revisitYear <= 2026; // current season
+            const canRevisit = revisitYear <= +CURRENT; // current season
 
             // Group by round
             const byRound = {};
@@ -576,7 +576,7 @@ async function init() {
                 : `${pickRows}${recapCard}${revisitedHtml}`;
         }
 
-        const draftYears = ["2026","2025","2024","2023","2022","2021","2020"];
+        const draftYears = SEASONS_DESC;
         const activeYears = draftYears.filter(yr => (draftByYear[yr]||[]).some(p => p.picked_by === teamName));
 
         const draftSections = activeYears.map((yr, i) =>
@@ -595,7 +595,7 @@ async function init() {
             const score = recapScore(allPicks, isStartup);
             const scoreColor = score >= 7 ? "#3ecf8e" : score >= 5 ? "#f6ad55" : "#e74c82";
             const revisitYear = parseInt(yr) + 2;
-            const canRevisit = revisitYear <= 2026;
+            const canRevisit = revisitYear <= +CURRENT;
             const grade = canRevisit ? revisitedGrade(allPicks) : null;
             const onRosterCnt = allPicks.filter(p => playerStatus(p.player) === "roster").length;
             const retentionPct = Math.round(onRosterCnt / allPicks.length * 100);
@@ -638,7 +638,7 @@ async function init() {
         </div>` : '';
 
         // ── Rosters by season: start-of-season (drafted) + end-of-season ──────────
-        const seasonYearsDesc = [...DRAFT_YEARS].reverse(); // 2026 → 2020
+        const seasonYearsDesc = [...DRAFT_YEARS].reverse();   // newest first
         const teamSeasonYears = seasonYearsDesc.filter(y =>
             (draftByYear[y] || []).some(p => p.picked_by === teamName) ||
             (endRosterByYear[y] || []).some(r => r.owner === teamName));
@@ -660,18 +660,18 @@ async function init() {
             const start = startRosterFor(y);
             const end = endRosterFor(y);
             const startHtml = start.length ? rosterListHtml(start)
-                : emptyNote(y === "2026" ? "Draft hasn't been held yet." : "No draft data.");
+                : emptyNote(y === CURRENT ? "Draft hasn't been held yet." : "No draft data.");
             const endHtml = end.length ? rosterListHtml(end) : emptyNote("—");
             return `<div class="ros-year-block" data-year="${y}" style="display:${y === defaultRosterYear ? '' : 'none'};">
                 <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#3ecf8e;margin:2px 0 4px;">Start of Season · Drafted <span style="color:#5a6070;font-weight:600;">(${start.length})</span></div>
                 ${startHtml}
-                <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#818cf8;margin:18px 0 4px;padding-top:14px;border-top:1px solid #2d3139;">${y === "2026" ? "Current Roster" : "End of Season"} <span style="color:#5a6070;font-weight:600;">(${end.length})</span></div>
+                <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#818cf8;margin:18px 0 4px;padding-top:14px;border-top:1px solid #2d3139;">${y === CURRENT ? "Current Roster" : "End of Season"} <span style="color:#5a6070;font-weight:600;">(${end.length})</span></div>
                 ${endHtml}
             </div>`;
         }).join("");
         const rosterYearSelect = teamSeasonYears.length ? `
             <select onchange="document.querySelectorAll('.ros-year-block').forEach(b=>b.style.display=b.dataset.year===this.value?'':'none')" style="background:#252830;border:1px solid #3d4350;border-radius:8px;color:#f0f1f3;font-size:13px;font-weight:600;padding:5px 10px;">
-                ${teamSeasonYears.map(y => `<option value="${y}"${y === defaultRosterYear ? ' selected' : ''}>${y}${y === "2026" ? " (current)" : ""}</option>`).join("")}
+                ${teamSeasonYears.map(y => `<option value="${y}"${y === defaultRosterYear ? ' selected' : ''}>${y}${y === CURRENT ? " (current)" : ""}</option>`).join("")}
             </select>` : "";
 
         container.innerHTML = `

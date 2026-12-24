@@ -85,6 +85,7 @@ export function renderNav() {
                 <a href="podcast.html"${cur("podcast.html")}>Podcast</a>
                 <a href="head_to_head.html"${cur("head_to_head.html")}>H2H</a>
                 <a href="season_history.html"${cur("season_history.html")}>History</a>
+                <a href="rules.html"${cur("rules.html")}>Rules</a>
             </div>
         </nav>
     `;

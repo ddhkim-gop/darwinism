@@ -3,7 +3,7 @@
 analyze every draft on how it looked that preseason (Sleeper's season-projection
 + ADP snapshot for that year). Keeps the existing current-year block untouched.
 
-    python3 scripts/build_player_values_history.py            # 2020-2025
+    python3 scripts/build_player_values_history.py            # every past season
     python3 scripts/build_player_values_history.py 2022 2023   # specific years
 
 Reuses build_player_values() and inject_section() so the numbers and the file
@@ -16,8 +16,9 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 from build_data import build_player_values          # noqa: E402
 from refresh_transactions import inject_section      # noqa: E402
+from season import leagues                           # noqa: E402
 
-DEFAULT_YEARS = ["2020", "2021", "2022", "2023", "2024", "2025"]
+DEFAULT_YEARS = sorted(leagues())[:-1]
 
 
 def main():

@@ -115,8 +115,8 @@ window.__STATIC_DATA__ = {
         "player": "Joe Mixon",
         "position": "RB",
         "team": "CIN",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1996-07-24"
@@ -175,8 +175,8 @@ window.__STATIC_DATA__ = {
         "player": "Miles Sanders",
         "position": "RB",
         "team": "PHI",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1997-05-01"
@@ -403,8 +403,8 @@ window.__STATIC_DATA__ = {
         "player": "Allen Robinson II",
         "position": "WR",
         "team": "CHI",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1993-08-24"
@@ -463,8 +463,8 @@ window.__STATIC_DATA__ = {
         "player": "D.J. Moore",
         "position": "WR",
         "team": "CAR",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1997-04-14"
@@ -691,8 +691,8 @@ window.__STATIC_DATA__ = {
         "player": "Cam Akers",
         "position": "RB",
         "team": "LAR",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-06-22"
@@ -751,8 +751,8 @@ window.__STATIC_DATA__ = {
         "player": "Kareem Hunt",
         "position": "RB",
         "team": "CLE",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1995-08-06"
@@ -979,8 +979,8 @@ window.__STATIC_DATA__ = {
         "player": "Michael Gallup",
         "position": "WR",
         "team": "DAL",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1996-03-04"
@@ -1039,8 +1039,8 @@ window.__STATIC_DATA__ = {
         "player": "Josh Allen",
         "position": "QB",
         "team": "BUF",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1996-05-21"
@@ -1267,8 +1267,8 @@ window.__STATIC_DATA__ = {
         "player": "Hunter Henry",
         "position": "TE",
         "team": "LAC",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1994-12-07"
@@ -1327,8 +1327,8 @@ window.__STATIC_DATA__ = {
         "player": "Preston Williams",
         "position": "WR",
         "team": "MIA",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1997-03-27"
@@ -1555,8 +1555,8 @@ window.__STATIC_DATA__ = {
         "player": "New England Patriots",
         "position": "DEF",
         "team": "NE",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": null
@@ -1615,8 +1615,8 @@ window.__STATIC_DATA__ = {
         "player": "Carson Wentz",
         "position": "QB",
         "team": "PHI",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1992-12-30"
@@ -1843,8 +1843,8 @@ window.__STATIC_DATA__ = {
         "player": "Robbie Gould",
         "position": "K",
         "team": "SF",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1982-12-06"
@@ -1903,8 +1903,8 @@ window.__STATIC_DATA__ = {
         "player": "Hunter Renfrow",
         "position": "WR",
         "team": "LV",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1995-12-21"
@@ -2131,8 +2131,8 @@ window.__STATIC_DATA__ = {
         "player": "Breshad Perriman",
         "position": "WR",
         "team": "NYJ",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1993-09-10"
@@ -2277,8 +2277,8 @@ window.__STATIC_DATA__ = {
         "player": "David Montgomery",
         "position": "RB",
         "team": "CHI",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1997-06-07"
@@ -2325,7 +2325,7 @@ window.__STATIC_DATA__ = {
         "player": "Allen Robinson",
         "position": "WR",
         "team": "CHI",
-        "picked_by": "edgxrjiang",
+        "picked_by": "edj11102024",
         "original_owner": "ddhk",
         "traded": true,
         "is_keeper": false,
@@ -2338,7 +2338,7 @@ window.__STATIC_DATA__ = {
         "position": "WR",
         "team": "TB",
         "picked_by": "Paul_Yoon",
-        "original_owner": "edgxrjiang",
+        "original_owner": "edj11102024",
         "traded": true,
         "is_keeper": false,
         "birth_date": "1993-08-21"
@@ -2566,7 +2566,7 @@ window.__STATIC_DATA__ = {
         "position": "WR",
         "team": "NO",
         "picked_by": "andyxia124",
-        "original_owner": "edgxrjiang",
+        "original_owner": "edj11102024",
         "traded": true,
         "is_keeper": false,
         "birth_date": "1993-03-03"
@@ -2601,7 +2601,7 @@ window.__STATIC_DATA__ = {
         "player": "Odell Beckham",
         "position": "WR",
         "team": "CLE",
-        "picked_by": "edgxrjiang",
+        "picked_by": "edj11102024",
         "original_owner": "Paul_Yoon",
         "traded": true,
         "is_keeper": false,
@@ -2626,7 +2626,7 @@ window.__STATIC_DATA__ = {
         "position": "WR",
         "team": "CIN",
         "picked_by": "andyxia124",
-        "original_owner": "edgxrjiang",
+        "original_owner": "edj11102024",
         "traded": true,
         "is_keeper": false,
         "birth_date": "1999-01-18"
@@ -2853,8 +2853,8 @@ window.__STATIC_DATA__ = {
         "player": "Noah Fant",
         "position": "TE",
         "team": "DEN",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1997-11-20"
@@ -2889,7 +2889,7 @@ window.__STATIC_DATA__ = {
         "player": "Courtland Sutton",
         "position": "WR",
         "team": "DEN",
-        "picked_by": "edgxrjiang",
+        "picked_by": "edj11102024",
         "original_owner": "Paul_Yoon",
         "traded": true,
         "is_keeper": false,
@@ -2913,8 +2913,8 @@ window.__STATIC_DATA__ = {
         "player": "Corey Davis",
         "position": "WR",
         "team": "NYJ",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1995-01-11"
@@ -2961,7 +2961,7 @@ window.__STATIC_DATA__ = {
         "player": "Will Fuller",
         "position": "WR",
         "team": "MIA",
-        "picked_by": "edgxrjiang",
+        "picked_by": "edj11102024",
         "original_owner": "jonsung",
         "traded": true,
         "is_keeper": false,
@@ -3105,7 +3105,7 @@ window.__STATIC_DATA__ = {
         "player": "Joe Burrow",
         "position": "QB",
         "team": "CIN",
-        "picked_by": "edgxrjiang",
+        "picked_by": "edj11102024",
         "original_owner": "spiffster",
         "traded": true,
         "is_keeper": false,
@@ -3141,8 +3141,8 @@ window.__STATIC_DATA__ = {
         "player": "A.J. Dillon",
         "position": "RB",
         "team": "GB",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1998-05-02"
@@ -3201,8 +3201,8 @@ window.__STATIC_DATA__ = {
         "player": "Michael Pittman",
         "position": "WR",
         "team": "IND",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1997-10-05"
@@ -3321,7 +3321,7 @@ window.__STATIC_DATA__ = {
         "player": "Rhamondre Stevenson",
         "position": "RB",
         "team": "NE",
-        "picked_by": "edgxrjiang",
+        "picked_by": "edj11102024",
         "original_owner": "andyxia124",
         "traded": true,
         "is_keeper": false,
@@ -3429,8 +3429,8 @@ window.__STATIC_DATA__ = {
         "player": "Justin Tucker",
         "position": "K",
         "team": "BAL",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1989-11-21"
@@ -3490,7 +3490,7 @@ window.__STATIC_DATA__ = {
         "position": "WR",
         "team": "LV",
         "picked_by": "andyxia124",
-        "original_owner": "edgxrjiang",
+        "original_owner": "edj11102024",
         "traded": true,
         "is_keeper": false,
         "birth_date": "1999-01-24"
@@ -3597,7 +3597,7 @@ window.__STATIC_DATA__ = {
         "player": "Sterling Shepard",
         "position": "WR",
         "team": "NYG",
-        "picked_by": "edgxrjiang",
+        "picked_by": "edj11102024",
         "original_owner": "andyxia124",
         "traded": true,
         "is_keeper": false,
@@ -3717,8 +3717,8 @@ window.__STATIC_DATA__ = {
         "player": "Phillip Lindsay",
         "position": "RB",
         "team": "HOU",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1994-07-24"
@@ -3777,8 +3777,8 @@ window.__STATIC_DATA__ = {
         "player": "Buffalo Bills",
         "position": "DEF",
         "team": "BUF",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": null
@@ -3885,7 +3885,7 @@ window.__STATIC_DATA__ = {
         "player": "Terrace Marshall",
         "position": "WR",
         "team": "CAR",
-        "picked_by": "edgxrjiang",
+        "picked_by": "edj11102024",
         "original_owner": "andyxia124",
         "traded": true,
         "is_keeper": false,
@@ -4005,8 +4005,8 @@ window.__STATIC_DATA__ = {
         "player": "Allen Lazard",
         "position": "WR",
         "team": "GB",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1995-12-11"
@@ -4065,8 +4065,8 @@ window.__STATIC_DATA__ = {
         "player": "Deshaun Watson",
         "position": "QB",
         "team": "HOU",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1995-09-14"
@@ -4293,8 +4293,8 @@ window.__STATIC_DATA__ = {
         "player": "Salvon Ahmed",
         "position": "RB",
         "team": "MIA",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1998-12-30"
@@ -4343,8 +4343,8 @@ window.__STATIC_DATA__ = {
         "player": "Javonte Williams",
         "position": "RB",
         "team": "DEN",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2000-04-25"
@@ -4451,7 +4451,7 @@ window.__STATIC_DATA__ = {
         "player": "Kyle Pitts",
         "position": "TE",
         "team": "ATL",
-        "picked_by": "edgxrjiang",
+        "picked_by": "edj11102024",
         "original_owner": "Paul_Yoon",
         "traded": true,
         "is_keeper": false,
@@ -4596,7 +4596,7 @@ window.__STATIC_DATA__ = {
         "position": "TE",
         "team": "LV",
         "picked_by": "sathwikn",
-        "original_owner": "edgxrjiang",
+        "original_owner": "edj11102024",
         "traded": true,
         "is_keeper": false,
         "birth_date": "1992-09-13"
@@ -4631,8 +4631,8 @@ window.__STATIC_DATA__ = {
         "player": "Justin Herbert",
         "position": "QB",
         "team": "LAC",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1998-03-10"
@@ -4691,7 +4691,7 @@ window.__STATIC_DATA__ = {
         "player": "Jerry Jeudy",
         "position": "WR",
         "team": "DEN",
-        "picked_by": "edgxrjiang",
+        "picked_by": "edj11102024",
         "original_owner": "andyxia124",
         "traded": true,
         "is_keeper": false,
@@ -4763,7 +4763,7 @@ window.__STATIC_DATA__ = {
         "player": "Clyde Edwards-Helaire",
         "position": "RB",
         "team": "KC",
-        "picked_by": "edgxrjiang",
+        "picked_by": "edj11102024",
         "original_owner": "ddhk",
         "traded": true,
         "is_keeper": false,
@@ -4775,7 +4775,7 @@ window.__STATIC_DATA__ = {
         "player": "JuJu Smith-Schuster",
         "position": "WR",
         "team": "KC",
-        "picked_by": "edgxrjiang",
+        "picked_by": "edj11102024",
         "original_owner": "Paul_Yoon",
         "traded": true,
         "is_keeper": false,
@@ -4884,7 +4884,7 @@ window.__STATIC_DATA__ = {
         "position": "WR",
         "team": "MIN",
         "picked_by": "jonsung",
-        "original_owner": "edgxrjiang",
+        "original_owner": "edj11102024",
         "traded": true,
         "is_keeper": false,
         "birth_date": "1990-08-22"
@@ -4919,8 +4919,8 @@ window.__STATIC_DATA__ = {
         "player": "Rashod Bateman",
         "position": "WR",
         "team": "BAL",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-11-29"
@@ -5171,8 +5171,8 @@ window.__STATIC_DATA__ = {
         "player": "Rhamondre Stevenson",
         "position": "RB",
         "team": "NE",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1998-02-23"
@@ -5208,7 +5208,7 @@ window.__STATIC_DATA__ = {
         "position": "WR",
         "team": "JAX",
         "picked_by": "andyxia124",
-        "original_owner": "edgxrjiang",
+        "original_owner": "edj11102024",
         "traded": true,
         "is_keeper": false,
         "birth_date": "1996-11-18"
@@ -5267,7 +5267,7 @@ window.__STATIC_DATA__ = {
         "player": "Treylon Burks",
         "position": "WR",
         "team": "TEN",
-        "picked_by": "edgxrjiang",
+        "picked_by": "edj11102024",
         "original_owner": "andyxia124",
         "traded": true,
         "is_keeper": false,
@@ -5460,7 +5460,7 @@ window.__STATIC_DATA__ = {
         "position": "WR",
         "team": "CIN",
         "picked_by": "Paul_Yoon",
-        "original_owner": "edgxrjiang",
+        "original_owner": "edj11102024",
         "traded": true,
         "is_keeper": false,
         "birth_date": "1994-11-15"
@@ -5496,7 +5496,7 @@ window.__STATIC_DATA__ = {
         "position": "RB",
         "team": "TB",
         "picked_by": "andyxia124",
-        "original_owner": "edgxrjiang",
+        "original_owner": "edj11102024",
         "traded": true,
         "is_keeper": false,
         "birth_date": "1999-01-12"
@@ -5747,8 +5747,8 @@ window.__STATIC_DATA__ = {
         "player": "Joshua Palmer",
         "position": "WR",
         "team": "LAC",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-09-22"
@@ -5783,8 +5783,8 @@ window.__STATIC_DATA__ = {
         "player": "Dallas Cowboys",
         "position": "DEF",
         "team": "DAL",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": null
@@ -6035,8 +6035,8 @@ window.__STATIC_DATA__ = {
         "player": "Tyrion Davis-Price",
         "position": "RB",
         "team": "SF",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2000-10-23"
@@ -6071,8 +6071,8 @@ window.__STATIC_DATA__ = {
         "player": "Gerald Everett",
         "position": "TE",
         "team": "LAC",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1994-06-25"
@@ -6323,8 +6323,8 @@ window.__STATIC_DATA__ = {
         "player": "Alec Pierce",
         "position": "WR",
         "team": "IND",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2000-05-02"
@@ -6359,8 +6359,8 @@ window.__STATIC_DATA__ = {
         "player": "Jalen Guyton",
         "position": "WR",
         "team": "LAC",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1997-06-07"
@@ -6529,7 +6529,7 @@ window.__STATIC_DATA__ = {
         "player": "Najee Harris",
         "position": "RB",
         "team": "PIT",
-        "picked_by": "edgxrjiang",
+        "picked_by": "edj11102024",
         "original_owner": "andyxia124",
         "traded": true,
         "is_keeper": false,
@@ -6578,7 +6578,7 @@ window.__STATIC_DATA__ = {
         "position": "QB",
         "team": "BAL",
         "picked_by": "andyxia124",
-        "original_owner": "edgxrjiang",
+        "original_owner": "edj11102024",
         "traded": true,
         "is_keeper": false,
         "birth_date": "1997-01-07"
@@ -6601,7 +6601,7 @@ window.__STATIC_DATA__ = {
         "player": "Rhamondre Stevenson",
         "position": "RB",
         "team": "NE",
-        "picked_by": "edgxrjiang",
+        "picked_by": "edj11102024",
         "original_owner": "ddhk",
         "traded": true,
         "is_keeper": false,
@@ -6685,8 +6685,8 @@ window.__STATIC_DATA__ = {
         "player": "Justin Fields",
         "position": "QB",
         "team": "CHI",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-03-05"
@@ -6866,7 +6866,7 @@ window.__STATIC_DATA__ = {
         "position": "WR",
         "team": "TB",
         "picked_by": "andyxia124",
-        "original_owner": "edgxrjiang",
+        "original_owner": "edj11102024",
         "traded": true,
         "is_keeper": false,
         "birth_date": "1996-02-27"
@@ -6925,7 +6925,7 @@ window.__STATIC_DATA__ = {
         "player": "Christian Watson",
         "position": "WR",
         "team": "GB",
-        "picked_by": "edgxrjiang",
+        "picked_by": "edj11102024",
         "original_owner": "jonsung",
         "traded": true,
         "is_keeper": false,
@@ -6974,7 +6974,7 @@ window.__STATIC_DATA__ = {
         "position": "WR",
         "team": "TB",
         "picked_by": "danseung",
-        "original_owner": "edgxrjiang",
+        "original_owner": "edj11102024",
         "traded": true,
         "is_keeper": false,
         "birth_date": "1993-08-21"
@@ -7154,7 +7154,7 @@ window.__STATIC_DATA__ = {
         "position": "RB",
         "team": "DET",
         "picked_by": "andyxia124",
-        "original_owner": "edgxrjiang",
+        "original_owner": "edj11102024",
         "traded": true,
         "is_keeper": false,
         "birth_date": "1997-06-07"
@@ -7262,7 +7262,7 @@ window.__STATIC_DATA__ = {
         "position": "RB",
         "team": "WAS",
         "picked_by": "spiffster",
-        "original_owner": "edgxrjiang",
+        "original_owner": "edj11102024",
         "traded": true,
         "is_keeper": false,
         "birth_date": "1998-06-23"
@@ -7285,7 +7285,7 @@ window.__STATIC_DATA__ = {
         "player": "Kadarius Toney",
         "position": "WR",
         "team": "KC",
-        "picked_by": "edgxrjiang",
+        "picked_by": "edj11102024",
         "original_owner": "Pkizzle3000",
         "traded": true,
         "is_keeper": false,
@@ -7441,8 +7441,8 @@ window.__STATIC_DATA__ = {
         "player": "Pat Freiermuth",
         "position": "TE",
         "team": "PIT",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1998-10-25"
@@ -7549,8 +7549,8 @@ window.__STATIC_DATA__ = {
         "player": "Rashod Bateman",
         "position": "WR",
         "team": "BAL",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-11-29"
@@ -7729,8 +7729,8 @@ window.__STATIC_DATA__ = {
         "player": "Tyler Boyd",
         "position": "WR",
         "team": "CIN",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1994-11-15"
@@ -7837,8 +7837,8 @@ window.__STATIC_DATA__ = {
         "player": "Jaylen Warren",
         "position": "RB",
         "team": "PIT",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1998-11-01"
@@ -8017,8 +8017,8 @@ window.__STATIC_DATA__ = {
         "player": "Marvin Mims",
         "position": "WR",
         "team": "DEN",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2002-03-19"
@@ -8125,8 +8125,8 @@ window.__STATIC_DATA__ = {
         "player": "Gus Edwards",
         "position": "RB",
         "team": "BAL",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1995-04-13"
@@ -8173,7 +8173,7 @@ window.__STATIC_DATA__ = {
         "player": "Michael Gallup",
         "position": "WR",
         "team": "DAL",
-        "picked_by": "edgxrjiang",
+        "picked_by": "edj11102024",
         "original_owner": "andyxia124",
         "traded": true,
         "is_keeper": false,
@@ -8305,8 +8305,8 @@ window.__STATIC_DATA__ = {
         "player": "Greg Joseph",
         "position": "K",
         "team": "MIN",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1994-08-04"
@@ -8413,8 +8413,8 @@ window.__STATIC_DATA__ = {
         "player": "Washington Commanders",
         "position": "DEF",
         "team": "WAS",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": null
@@ -8593,8 +8593,8 @@ window.__STATIC_DATA__ = {
         "player": "Israel Abanikanda",
         "position": "RB",
         "team": "NYJ",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2002-10-05"
@@ -10913,8 +10913,8 @@ window.__STATIC_DATA__ = {
         "player": "Derrick Henry",
         "position": "RB",
         "team": "BAL",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1994-01-04"
@@ -10997,8 +10997,8 @@ window.__STATIC_DATA__ = {
         "player": "Drake London",
         "position": "WR",
         "team": "ATL",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2001-07-24"
@@ -11201,8 +11201,8 @@ window.__STATIC_DATA__ = {
         "player": "George Kittle",
         "position": "TE",
         "team": "SF",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1993-10-09"
@@ -11285,8 +11285,8 @@ window.__STATIC_DATA__ = {
         "player": "Garrett Wilson",
         "position": "WR",
         "team": "NYJ",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2000-07-22"
@@ -11489,8 +11489,8 @@ window.__STATIC_DATA__ = {
         "player": "James Conner",
         "position": "RB",
         "team": "ARI",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1995-05-05"
@@ -11573,8 +11573,8 @@ window.__STATIC_DATA__ = {
         "player": "Xavier Worthy",
         "position": "WR",
         "team": "KC",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2003-04-27"
@@ -11777,8 +11777,8 @@ window.__STATIC_DATA__ = {
         "player": "Patrick Mahomes",
         "position": "QB",
         "team": "KC",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1995-09-17"
@@ -11861,8 +11861,8 @@ window.__STATIC_DATA__ = {
         "player": "Travis Kelce",
         "position": "TE",
         "team": "KC",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1989-10-05"
@@ -12065,8 +12065,8 @@ window.__STATIC_DATA__ = {
         "player": "Jaydon Blue",
         "position": "RB",
         "team": "DAL",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2004-01-08"
@@ -12149,8 +12149,8 @@ window.__STATIC_DATA__ = {
         "player": "Khalil Shakir",
         "position": "WR",
         "team": "BUF",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2000-02-03"
@@ -12353,8 +12353,8 @@ window.__STATIC_DATA__ = {
         "player": "Tre' Harris",
         "position": "WR",
         "team": "LAC",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2002-02-28"
@@ -12437,8 +12437,8 @@ window.__STATIC_DATA__ = {
         "player": "Woody Marks",
         "position": "RB",
         "team": "HOU",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2000-12-29"
@@ -12641,8 +12641,8 @@ window.__STATIC_DATA__ = {
         "player": "Cam Little",
         "position": "K",
         "team": "JAX",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2003-08-17"
@@ -12725,8 +12725,8 @@ window.__STATIC_DATA__ = {
         "player": "San Francisco 49ers",
         "position": "DEF",
         "team": "SF",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": null
@@ -12929,8 +12929,8 @@ window.__STATIC_DATA__ = {
         "player": "Elic Ayomanor",
         "position": "WR",
         "team": "TEN",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2003-06-03"
@@ -13051,8 +13051,8 @@ window.__STATIC_DATA__ = {
         "player": "Tee Higgins",
         "position": "WR",
         "team": "CIN",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-01-18"
@@ -13183,8 +13183,8 @@ window.__STATIC_DATA__ = {
         "player": "Bhayshul Tuten",
         "position": "RB",
         "team": "JAX",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2003-02-14"
@@ -13340,7 +13340,7 @@ window.__STATIC_DATA__ = {
         "position": "TE",
         "team": "CLE",
         "picked_by": "Paul_Yoon",
-        "original_owner": "edgxrjiang",
+        "original_owner": "edj11102024",
         "traded": true,
         "is_keeper": false,
         "birth_date": "2004-07-20"
@@ -13471,8 +13471,8 @@ window.__STATIC_DATA__ = {
         "player": "Chuba Hubbard",
         "position": "RB",
         "team": "CAR",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-06-11"
@@ -13627,8 +13627,8 @@ window.__STATIC_DATA__ = {
         "player": "Caleb Williams",
         "position": "QB",
         "team": "CHI",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2001-11-18"
@@ -13759,8 +13759,8 @@ window.__STATIC_DATA__ = {
         "player": "Jake Ferguson",
         "position": "TE",
         "team": "DAL",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-01-18"
@@ -13915,8 +13915,8 @@ window.__STATIC_DATA__ = {
         "player": "Chris Rodriguez",
         "position": "RB",
         "team": "JAX",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-09-26"
@@ -14047,8 +14047,8 @@ window.__STATIC_DATA__ = {
         "player": "Ja'Kobi Lane",
         "position": "WR",
         "team": "BAL",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2004-05-05"
@@ -14203,8 +14203,8 @@ window.__STATIC_DATA__ = {
         "player": "Kenyon Sadiq",
         "position": "TE",
         "team": "NYJ",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2005-03-04"
@@ -14335,8 +14335,8 @@ window.__STATIC_DATA__ = {
         "player": "Nicholas Singleton",
         "position": "RB",
         "team": "TEN",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2004-01-06"
@@ -14491,8 +14491,8 @@ window.__STATIC_DATA__ = {
         "player": "Jalen Nailor",
         "position": "WR",
         "team": "LV",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-03-02"
@@ -14623,8 +14623,8 @@ window.__STATIC_DATA__ = {
         "player": "Matthew Stafford",
         "position": "QB",
         "team": "LAR",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1988-02-07"
@@ -14779,8 +14779,8 @@ window.__STATIC_DATA__ = {
         "player": "Jake Bates",
         "position": "K",
         "team": "DET",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "1999-03-03"
@@ -14911,8 +14911,8 @@ window.__STATIC_DATA__ = {
         "player": "Pittsburgh Steelers",
         "position": "DEF",
         "team": "PIT",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": null
@@ -15067,8 +15067,8 @@ window.__STATIC_DATA__ = {
         "player": "Jaydon Blue",
         "position": "RB",
         "team": "DAL",
-        "picked_by": "edgxrjiang",
-        "original_owner": "edgxrjiang",
+        "picked_by": "edj11102024",
+        "original_owner": "edj11102024",
         "traded": false,
         "is_keeper": false,
         "birth_date": "2004-01-08"
@@ -18528,8 +18528,8 @@ window.__STATIC_DATA__ = {
     },
     {
       "user_id": "605379154468200448",
-      "username": "edgxrjiang",
-      "avatar_url": "https://sleepercdn.com/avatars/thumbs/b1c63f4f24573d74efbb374e6f617c04",
+      "username": "edj11102024",
+      "avatar_url": "https://sleepercdn.com/avatars/thumbs/d55d1f7075eda01948318de4af616075",
       "is_active": true
     },
     {
@@ -38515,7 +38515,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -39167,7 +39167,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -39189,7 +39189,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -39211,7 +39211,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -39239,7 +39239,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -39261,7 +39261,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -40445,7 +40445,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -40863,7 +40863,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -41091,7 +41091,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -41119,7 +41119,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -41147,7 +41147,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -41409,7 +41409,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -41437,7 +41437,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -41465,7 +41465,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -41793,7 +41793,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -42822,7 +42822,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -43262,7 +43262,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -43624,7 +43624,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -43780,7 +43780,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -43886,7 +43886,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -44370,7 +44370,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -44998,7 +44998,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -45772,7 +45772,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -45800,7 +45800,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -45822,7 +45822,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -46198,7 +46198,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -46466,7 +46466,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -46610,7 +46610,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -47324,7 +47324,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -47884,7 +47884,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -48056,7 +48056,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -48084,7 +48084,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -48306,7 +48306,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -48406,7 +48406,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -48428,7 +48428,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -48836,7 +48836,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -48858,7 +48858,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -49290,7 +49290,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -49468,7 +49468,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -49496,7 +49496,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -49518,7 +49518,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -49541,10 +49541,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "Paul_Yoon",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "RJ Harvey",
             "position": "RB",
@@ -49561,7 +49561,7 @@ window.__STATIC_DATA__ = {
             "name": "2026 Round 3",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ]
       }
@@ -49752,7 +49752,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -49808,7 +49808,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -49853,10 +49853,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "spiffster",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Bucky Irving",
             "position": "RB",
@@ -49895,7 +49895,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -49923,7 +49923,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -49951,7 +49951,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -50893,7 +50893,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -50971,7 +50971,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -51198,7 +51198,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -51360,7 +51360,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -51388,7 +51388,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -52034,7 +52034,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -52062,7 +52062,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -52084,7 +52084,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -52112,7 +52112,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -53023,7 +53023,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -53213,7 +53213,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -53859,7 +53859,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -54112,7 +54112,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "sathwikn",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "sathwikn": [
@@ -54132,7 +54132,7 @@ window.__STATIC_DATA__ = {
             "team": "ATL"
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Tony Pollard",
             "position": "RB",
@@ -54176,7 +54176,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -54199,7 +54199,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "Paul_Yoon",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "Paul_Yoon": [
@@ -54219,7 +54219,7 @@ window.__STATIC_DATA__ = {
             "team": "NYJ"
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Keenan Allen",
             "position": "WR",
@@ -54329,7 +54329,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -54351,7 +54351,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -54373,7 +54373,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -54529,7 +54529,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -55003,7 +55003,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -55215,7 +55215,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -55549,7 +55549,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -55599,7 +55599,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -55683,7 +55683,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -55705,7 +55705,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -56380,7 +56380,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -56402,7 +56402,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -56508,7 +56508,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -56748,7 +56748,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -56960,7 +56960,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -57072,7 +57072,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -83612,7 +83612,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -83640,7 +83640,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -84152,7 +84152,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -84180,7 +84180,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -84202,7 +84202,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -84402,7 +84402,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -84920,7 +84920,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -84948,7 +84948,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -86780,7 +86780,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -88234,7 +88234,7 @@ window.__STATIC_DATA__ = {
             "name": "2024 Round 3",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ]
       }
@@ -88443,7 +88443,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -88471,7 +88471,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -89933,7 +89933,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -89961,7 +89961,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -89989,7 +89989,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -90017,7 +90017,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -90726,7 +90726,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -91072,7 +91072,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -91100,7 +91100,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -91122,7 +91122,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -91144,7 +91144,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -91730,7 +91730,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -91758,7 +91758,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -92736,7 +92736,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -92765,7 +92765,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "ddhk",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "ddhk": [
@@ -92775,7 +92775,7 @@ window.__STATIC_DATA__ = {
             "team": null
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Jaylen Warren",
             "position": "RB",
@@ -92792,7 +92792,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -92815,7 +92815,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "ddhk",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "ddhk": [
@@ -92835,7 +92835,7 @@ window.__STATIC_DATA__ = {
             "team": "GB"
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Darren Waller",
             "position": "TE",
@@ -92895,7 +92895,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -92995,7 +92995,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -93023,7 +93023,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -93826,7 +93826,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "spiffster",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "spiffster": [
@@ -93856,7 +93856,7 @@ window.__STATIC_DATA__ = {
             "team": "DEN"
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Justin Jefferson",
             "position": "WR",
@@ -93944,7 +93944,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -94326,7 +94326,7 @@ window.__STATIC_DATA__ = {
             "name": "2024 Round 2",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ]
       }
@@ -95625,7 +95625,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -95647,7 +95647,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -96326,7 +96326,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "andyxia124",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "andyxia124": [
@@ -96341,7 +96341,7 @@ window.__STATIC_DATA__ = {
             "team": "BAL"
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Rachaad White",
             "position": "RB",
@@ -96685,7 +96685,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -97045,7 +97045,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -97118,10 +97118,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "ddhk",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Sam LaPorta",
             "position": "TE",
@@ -97143,7 +97143,7 @@ window.__STATIC_DATA__ = {
             "name": "2024 Round 10",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ]
       }
@@ -97228,7 +97228,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -97256,7 +97256,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -97340,7 +97340,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -97690,7 +97690,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -97712,7 +97712,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -98284,7 +98284,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -98335,7 +98335,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "IconicJH",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "IconicJH": [
@@ -98353,10 +98353,10 @@ window.__STATIC_DATA__ = {
             "name": "2024 Round 1",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Derrick Henry",
             "position": "RB",
@@ -98478,7 +98478,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -98500,7 +98500,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -98523,10 +98523,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "Paul_Yoon",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Jared Goff",
             "position": "QB",
@@ -98569,7 +98569,7 @@ window.__STATIC_DATA__ = {
             "name": "2024 Round 13",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ]
       }
@@ -98879,7 +98879,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -98907,7 +98907,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -98935,7 +98935,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -98991,7 +98991,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -99135,7 +99135,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -99185,7 +99185,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -99323,7 +99323,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -99683,7 +99683,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -100061,7 +100061,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -100588,7 +100588,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -100610,7 +100610,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -101081,7 +101081,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "ddhk",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "ddhk": [
@@ -101089,7 +101089,7 @@ window.__STATIC_DATA__ = {
             "name": "2024 Round 3",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           },
           {
             "name": "2023 Round 7",
@@ -101098,7 +101098,7 @@ window.__STATIC_DATA__ = {
             "original_owner": "Paul_Yoon"
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "2023 Round 4",
             "position": "PICK",
@@ -101205,7 +101205,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "andyxia124",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "andyxia124": [
@@ -101213,16 +101213,16 @@ window.__STATIC_DATA__ = {
             "name": "2023 Round 1",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           },
           {
             "name": "2024 Round 4",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "2023 Round 1",
             "position": "PICK",
@@ -101326,7 +101326,7 @@ window.__STATIC_DATA__ = {
             "name": "2024 Round 2",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           },
           {
             "name": "2024 Round 2",
@@ -102181,7 +102181,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -102209,7 +102209,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -102409,7 +102409,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -103387,7 +103387,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -104153,7 +104153,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -104587,7 +104587,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -105009,7 +105009,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -105037,7 +105037,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -105679,7 +105679,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -105729,7 +105729,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -105751,7 +105751,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -106317,7 +106317,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -106411,7 +106411,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -106439,7 +106439,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -106779,7 +106779,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -106801,7 +106801,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -106903,7 +106903,7 @@ window.__STATIC_DATA__ = {
             "name": "2023 Round 6",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ],
         "andyxia124": [
@@ -106925,7 +106925,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "andyxia124",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "andyxia124": [
@@ -106935,7 +106935,7 @@ window.__STATIC_DATA__ = {
             "team": null
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "2023 Round 12",
             "position": "PICK",
@@ -106954,7 +106954,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "andyxia124",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "andyxia124": [
@@ -106972,10 +106972,10 @@ window.__STATIC_DATA__ = {
             "name": "2023 Round 5",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Antonio Gibson",
             "position": "RB",
@@ -107768,7 +107768,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -108474,7 +108474,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -108496,7 +108496,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -108800,7 +108800,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -109112,7 +109112,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -109498,7 +109498,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -111378,7 +111378,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -111690,7 +111690,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -111718,7 +111718,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -112900,7 +112900,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -113068,7 +113068,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -113152,7 +113152,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -113348,7 +113348,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -113376,7 +113376,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -113460,7 +113460,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -113560,7 +113560,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -114043,10 +114043,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "ddhk",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Davante Adams",
             "position": "WR",
@@ -115460,7 +115460,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -115632,10 +115632,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "Pkizzle3000",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Chris Godwin",
             "position": "WR",
@@ -116052,7 +116052,7 @@ window.__STATIC_DATA__ = {
             "name": "2023 Round 4",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ]
       }
@@ -116342,7 +116342,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -116527,10 +116527,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "andyxia124",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Raheem Mostert",
             "position": "RB",
@@ -116579,13 +116579,13 @@ window.__STATIC_DATA__ = {
             "name": "2023 Round 6",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           },
           {
             "name": "2024 Round 2",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ]
       }
@@ -116748,7 +116748,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -116804,7 +116804,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -117646,7 +117646,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -117668,7 +117668,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -118084,7 +118084,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -118150,7 +118150,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -118390,7 +118390,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -118446,7 +118446,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -118474,7 +118474,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -118519,10 +118519,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "ddhk",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Marquise Brown",
             "position": "WR",
@@ -118601,7 +118601,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -118623,7 +118623,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -118951,7 +118951,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -119171,7 +119171,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -119193,7 +119193,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -119745,7 +119745,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "Paul_Yoon",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "Paul_Yoon": [
@@ -119755,7 +119755,7 @@ window.__STATIC_DATA__ = {
             "team": "DAL"
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Brandon Aiyuk",
             "position": "WR",
@@ -120005,7 +120005,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -120507,7 +120507,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -120851,7 +120851,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -121047,7 +121047,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -121414,7 +121414,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "andyxia124",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "andyxia124": [
@@ -121432,10 +121432,10 @@ window.__STATIC_DATA__ = {
             "name": "2023 Round 4",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "D'Andre Swift",
             "position": "RB",
@@ -122637,7 +122637,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -123056,7 +123056,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -123722,7 +123722,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -123744,7 +123744,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -123766,7 +123766,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -123789,10 +123789,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "andyxia124",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "CeeDee Lamb",
             "position": "WR",
@@ -123819,7 +123819,7 @@ window.__STATIC_DATA__ = {
             "name": "2023 Round 3",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ]
       }
@@ -123893,7 +123893,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -124052,7 +124052,7 @@ window.__STATIC_DATA__ = {
             "name": "2022 Round 4",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           },
           {
             "name": "2022 Round 10",
@@ -124144,7 +124144,7 @@ window.__STATIC_DATA__ = {
             "name": "2022 Round 4",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           },
           {
             "name": "2022 Round 10",
@@ -124536,10 +124536,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "Paul_Yoon",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Stefon Diggs",
             "position": "WR",
@@ -124684,10 +124684,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "andyxia124",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Saquon Barkley",
             "position": "RB",
@@ -124716,19 +124716,19 @@ window.__STATIC_DATA__ = {
             "name": "2022 Round 4",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           },
           {
             "name": "2022 Round 7",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           },
           {
             "name": "2022 Round 9",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ]
       }
@@ -124880,7 +124880,7 @@ window.__STATIC_DATA__ = {
             "name": "2022 Round 2",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ],
         "andyxia124": [
@@ -124965,10 +124965,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "Paul_Yoon",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Dalvin Cook",
             "position": "RB",
@@ -124978,7 +124978,7 @@ window.__STATIC_DATA__ = {
             "name": "2022 Round 3",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ],
         "Paul_Yoon": [
@@ -125463,7 +125463,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -126067,7 +126067,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -126095,7 +126095,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -126623,7 +126623,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -127057,7 +127057,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -127323,7 +127323,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -128025,7 +128025,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -128163,7 +128163,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -128431,7 +128431,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -128459,7 +128459,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -128481,7 +128481,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -128503,7 +128503,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -128715,7 +128715,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -128849,7 +128849,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -128877,7 +128877,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -129099,7 +129099,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -129459,7 +129459,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -130099,7 +130099,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -130237,7 +130237,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -130265,7 +130265,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -130597,7 +130597,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -130935,7 +130935,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -130957,7 +130957,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -130985,7 +130985,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -131257,7 +131257,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -131279,7 +131279,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -131307,7 +131307,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -131759,7 +131759,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -131787,7 +131787,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -131815,7 +131815,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -132031,7 +132031,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -132153,7 +132153,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -132175,11 +132175,11 @@ window.__STATIC_DATA__ = {
       "type": "trade",
       "status": "complete",
       "teams": [
-        "edgxrjiang",
+        "edj11102024",
         "youngli"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Keenan Allen",
             "position": "WR",
@@ -132653,7 +132653,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -132681,7 +132681,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -133335,7 +133335,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -133358,10 +133358,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "Paul_Yoon",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Chris Carson",
             "position": "RB",
@@ -133378,7 +133378,7 @@ window.__STATIC_DATA__ = {
             "name": "2022 Round 3",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ]
       }
@@ -133391,7 +133391,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -133413,7 +133413,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -133435,7 +133435,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -133913,7 +133913,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -134069,7 +134069,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -134847,7 +134847,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -134979,7 +134979,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -135164,7 +135164,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -135209,10 +135209,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "andyxia124",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Adrian Peterson",
             "position": "RB",
@@ -135381,7 +135381,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "Paul_Yoon",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "Paul_Yoon": [
@@ -135391,7 +135391,7 @@ window.__STATIC_DATA__ = {
             "team": "DEN"
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "$65 FAAB",
             "position": "FAAB",
@@ -135913,7 +135913,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -136029,7 +136029,7 @@ window.__STATIC_DATA__ = {
             "name": "2022 Round 2",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           },
           {
             "name": "2022 Round 15",
@@ -136433,7 +136433,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "ddhk",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "ddhk": [
@@ -136453,7 +136453,7 @@ window.__STATIC_DATA__ = {
             "team": null
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "CeeDee Lamb",
             "position": "WR",
@@ -136642,7 +136642,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -136958,7 +136958,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -136980,7 +136980,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -137002,7 +137002,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -137024,7 +137024,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -137046,7 +137046,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -137745,7 +137745,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "andyxia124",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "andyxia124": [
@@ -137755,7 +137755,7 @@ window.__STATIC_DATA__ = {
             "team": "PHI"
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "James Robinson",
             "position": "RB",
@@ -137789,7 +137789,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -137811,7 +137811,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -137861,7 +137861,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -137883,7 +137883,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -137905,7 +137905,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -137927,7 +137927,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -139013,7 +139013,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -139391,7 +139391,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -139413,7 +139413,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -139913,7 +139913,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -140479,7 +140479,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -140701,7 +140701,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -141254,7 +141254,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "Paul_Yoon",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "Paul_Yoon": [
@@ -141264,7 +141264,7 @@ window.__STATIC_DATA__ = {
             "team": null
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Brandon Aiyuk",
             "position": "WR",
@@ -141309,7 +141309,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -141331,7 +141331,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -141353,7 +141353,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -141914,7 +141914,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -142816,7 +142816,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -143216,7 +143216,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -143238,7 +143238,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -145322,7 +145322,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -145495,10 +145495,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "andyxia124",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Amari Cooper",
             "position": "WR",
@@ -145541,7 +145541,7 @@ window.__STATIC_DATA__ = {
             "name": "2022 Round 2",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ]
       }
@@ -145555,7 +145555,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "Paul_Yoon",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "Paul_Yoon": [
@@ -145570,7 +145570,7 @@ window.__STATIC_DATA__ = {
             "team": "CAR"
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Clyde Edwards-Helaire",
             "position": "RB",
@@ -145592,7 +145592,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -146110,7 +146110,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -146205,10 +146205,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "ddhk",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Marvin Jones",
             "position": "WR",
@@ -146347,7 +146347,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -146369,7 +146369,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -147143,7 +147143,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -147172,10 +147172,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "Paul_Yoon",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Brandin Cooks",
             "position": "WR",
@@ -147192,7 +147192,7 @@ window.__STATIC_DATA__ = {
             "name": "2022 Round 8",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ]
       }
@@ -147421,7 +147421,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -147443,7 +147443,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -147465,7 +147465,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -147487,7 +147487,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -147509,7 +147509,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -147663,7 +147663,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -148031,7 +148031,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "Paul_Yoon",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "Paul_Yoon": [
@@ -148042,7 +148042,7 @@ window.__STATIC_DATA__ = {
             "original_owner": "andyxia124"
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "2021 Round 7",
             "position": "PICK",
@@ -148061,10 +148061,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "Paul_Yoon",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Joe Mixon",
             "position": "RB",
@@ -148105,7 +148105,7 @@ window.__STATIC_DATA__ = {
             "name": "2021 Round 2",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ]
       }
@@ -148323,7 +148323,7 @@ window.__STATIC_DATA__ = {
             "name": "2021 Round 4",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           },
           {
             "name": "2022 Round 1",
@@ -148382,7 +148382,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -148717,7 +148717,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "ddhk",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "ddhk": [
@@ -148727,7 +148727,7 @@ window.__STATIC_DATA__ = {
             "team": "WAS"
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "2021 Round 6",
             "position": "PICK",
@@ -148767,7 +148767,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -148789,7 +148789,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -148995,7 +148995,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -149145,7 +149145,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -149173,7 +149173,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -149201,7 +149201,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -149229,7 +149229,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -149541,7 +149541,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -149563,7 +149563,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -149585,7 +149585,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -149663,7 +149663,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -149891,7 +149891,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -150075,7 +150075,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -150175,7 +150175,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -150203,7 +150203,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -150827,7 +150827,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -151139,7 +151139,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -151445,7 +151445,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -151495,7 +151495,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -151517,7 +151517,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -151773,7 +151773,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -151929,7 +151929,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -152364,7 +152364,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -152386,7 +152386,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -152408,7 +152408,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -152758,7 +152758,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -152947,7 +152947,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -153025,7 +153025,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -153047,7 +153047,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -153097,7 +153097,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -153315,7 +153315,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -153577,7 +153577,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -153721,7 +153721,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -153865,7 +153865,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [],
       "dropped": [
@@ -155396,10 +155396,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "Paul_Yoon",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Adam Thielen",
             "position": "WR",
@@ -155432,7 +155432,7 @@ window.__STATIC_DATA__ = {
             "name": "2021 Round 4",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ]
       }
@@ -155640,7 +155640,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -155747,10 +155747,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "andyxia124",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Wil Lutz",
             "position": "K",
@@ -155773,7 +155773,7 @@ window.__STATIC_DATA__ = {
             "name": "2021 Round 10",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ]
       }
@@ -155930,7 +155930,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -156037,10 +156037,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "Paul_Yoon",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Amari Cooper",
             "position": "WR",
@@ -157368,7 +157368,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -157972,7 +157972,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -158000,11 +158000,11 @@ window.__STATIC_DATA__ = {
       "type": "trade",
       "status": "complete",
       "teams": [
-        "edgxrjiang",
+        "edj11102024",
         "youngli"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Lamar Jackson",
             "position": "QB",
@@ -158104,7 +158104,7 @@ window.__STATIC_DATA__ = {
       "type": "trade",
       "status": "complete",
       "teams": [
-        "edgxrjiang",
+        "edj11102024",
         "youngli"
       ],
       "assets_received": {
@@ -158120,7 +158120,7 @@ window.__STATIC_DATA__ = {
             "team": null
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "DJ Moore",
             "position": "WR",
@@ -159172,7 +159172,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -163073,7 +163073,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "Paul_Yoon",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "Paul_Yoon": [
@@ -163093,7 +163093,7 @@ window.__STATIC_DATA__ = {
             "team": null
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "William Fuller",
             "position": "WR",
@@ -168113,10 +168113,10 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "andyxia124",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Stefon Diggs",
             "position": "WR",
@@ -168149,7 +168149,7 @@ window.__STATIC_DATA__ = {
             "name": "2021 Round 3",
             "position": "PICK",
             "team": null,
-            "original_owner": "edgxrjiang"
+            "original_owner": "edj11102024"
           }
         ]
       }
@@ -168424,7 +168424,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -169106,7 +169106,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -170374,7 +170374,7 @@ window.__STATIC_DATA__ = {
       "type": "waiver",
       "status": "failed",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -171062,7 +171062,7 @@ window.__STATIC_DATA__ = {
       "type": "free_agent",
       "status": "complete",
       "teams": [
-        "edgxrjiang"
+        "edj11102024"
       ],
       "added": [
         {
@@ -171091,7 +171091,7 @@ window.__STATIC_DATA__ = {
       "status": "complete",
       "teams": [
         "Paul_Yoon",
-        "edgxrjiang"
+        "edj11102024"
       ],
       "assets_received": {
         "Paul_Yoon": [
@@ -171121,7 +171121,7 @@ window.__STATIC_DATA__ = {
             "team": null
           }
         ],
-        "edgxrjiang": [
+        "edj11102024": [
           {
             "name": "Jared Goff",
             "position": "QB",
@@ -171356,7 +171356,7 @@ window.__STATIC_DATA__ = {
         "pa": 1523.99
       },
       {
-        "name": "edgxrjiang",
+        "name": "edj11102024",
         "wins": 10,
         "losses": 3,
         "pf": 1605.62,
@@ -171470,7 +171470,7 @@ window.__STATIC_DATA__ = {
         "pa": 1685.26
       },
       {
-        "name": "edgxrjiang",
+        "name": "edj11102024",
         "wins": 7,
         "losses": 7,
         "pf": 1474.94,
@@ -171528,7 +171528,7 @@ window.__STATIC_DATA__ = {
         "pa": 1613.58
       },
       {
-        "name": "edgxrjiang",
+        "name": "edj11102024",
         "wins": 9,
         "losses": 5,
         "pf": 1668.34,
@@ -171670,7 +171670,7 @@ window.__STATIC_DATA__ = {
         "pa": 1567.12
       },
       {
-        "name": "edgxrjiang",
+        "name": "edj11102024",
         "wins": 4,
         "losses": 10,
         "pf": 1338.22,
@@ -171800,7 +171800,7 @@ window.__STATIC_DATA__ = {
         "pa": 1594.8
       },
       {
-        "name": "edgxrjiang",
+        "name": "edj11102024",
         "wins": 8,
         "losses": 6,
         "pf": 1574.32,
@@ -171980,7 +171980,7 @@ window.__STATIC_DATA__ = {
             "pf": 156.38,
             "pa": 110.5
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -172066,7 +172066,7 @@ window.__STATIC_DATA__ = {
             "pf": 117.8,
             "pa": 110.8
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -172159,7 +172159,7 @@ window.__STATIC_DATA__ = {
             "pf": 83.22,
             "pa": 103.02
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -172231,7 +172231,7 @@ window.__STATIC_DATA__ = {
             "pf": 114.66,
             "pa": 81.7
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -172331,7 +172331,7 @@ window.__STATIC_DATA__ = {
             "pf": 111.54,
             "pa": 96.94
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -172403,7 +172403,7 @@ window.__STATIC_DATA__ = {
             "pf": 102.56,
             "pa": 132.16
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -172440,7 +172440,7 @@ window.__STATIC_DATA__ = {
             "pf": 249.08,
             "pa": 218.18
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 2,
             "ties": 0,
@@ -172526,7 +172526,7 @@ window.__STATIC_DATA__ = {
             "pf": 192.06,
             "pa": 245.06
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -172591,7 +172591,7 @@ window.__STATIC_DATA__ = {
           }
         },
         "spiffster": {
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 1,
             "ties": 0,
@@ -172669,7 +172669,7 @@ window.__STATIC_DATA__ = {
             "pa": 101.38
           }
         },
-        "edgxrjiang": {
+        "edj11102024": {
           "spiffster": {
             "wins": 1,
             "losses": 1,
@@ -172819,7 +172819,7 @@ window.__STATIC_DATA__ = {
             "pf": 99.96,
             "pa": 140.1
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -172891,7 +172891,7 @@ window.__STATIC_DATA__ = {
             "pf": 107.8,
             "pa": 82.32
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -172972,7 +172972,7 @@ window.__STATIC_DATA__ = {
             "pf": 76.8,
             "pa": 133.38
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -173058,7 +173058,7 @@ window.__STATIC_DATA__ = {
             "pf": 124.32,
             "pa": 92.46
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -173081,7 +173081,7 @@ window.__STATIC_DATA__ = {
             "pf": 218.52,
             "pa": 200.38
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 2,
             "losses": 0,
             "ties": 0,
@@ -173153,7 +173153,7 @@ window.__STATIC_DATA__ = {
             "pf": 242.1,
             "pa": 236.9
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 1,
             "ties": 0,
@@ -173281,7 +173281,7 @@ window.__STATIC_DATA__ = {
             "pf": 145.5,
             "pa": 63.32
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -173353,7 +173353,7 @@ window.__STATIC_DATA__ = {
             "pf": 123.12,
             "pa": 111.68
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -173404,7 +173404,7 @@ window.__STATIC_DATA__ = {
             "pf": 183.16,
             "pa": 311.18
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -173490,7 +173490,7 @@ window.__STATIC_DATA__ = {
             "pf": 103.9,
             "pa": 136.02
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -173541,7 +173541,7 @@ window.__STATIC_DATA__ = {
           }
         },
         "sathwikn": {
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 2,
             "ties": 0,
@@ -173619,7 +173619,7 @@ window.__STATIC_DATA__ = {
             "pa": 94.38
           }
         },
-        "edgxrjiang": {
+        "edj11102024": {
           "sathwikn": {
             "wins": 2,
             "losses": 0,
@@ -173741,7 +173741,7 @@ window.__STATIC_DATA__ = {
             "pf": 115.26,
             "pa": 106.3
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -173813,7 +173813,7 @@ window.__STATIC_DATA__ = {
             "pf": 132.58,
             "pa": 155.3
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -173901,7 +173901,7 @@ window.__STATIC_DATA__ = {
             "pf": 125.18,
             "pa": 98.42
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -173973,7 +173973,7 @@ window.__STATIC_DATA__ = {
             "pf": 109.14,
             "pa": 111.88
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -174031,7 +174031,7 @@ window.__STATIC_DATA__ = {
             "pf": 235.0,
             "pa": 225.34
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 2,
             "losses": 0,
             "ties": 0,
@@ -174103,7 +174103,7 @@ window.__STATIC_DATA__ = {
             "pf": 250.7,
             "pa": 235.64
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 1,
             "ties": 0,
@@ -174175,7 +174175,7 @@ window.__STATIC_DATA__ = {
           }
         },
         "Paul_Yoon": {
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 2,
             "ties": 0,
@@ -174253,7 +174253,7 @@ window.__STATIC_DATA__ = {
             "pa": 73.06
           }
         },
-        "edgxrjiang": {
+        "edj11102024": {
           "Paul_Yoon": {
             "wins": 2,
             "losses": 0,
@@ -174361,7 +174361,7 @@ window.__STATIC_DATA__ = {
             "pf": 149.94,
             "pa": 145.6
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -174433,7 +174433,7 @@ window.__STATIC_DATA__ = {
             "pf": 223.56,
             "pa": 202.74
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -174554,7 +174554,7 @@ window.__STATIC_DATA__ = {
             "pf": 80.92,
             "pa": 82.0
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -174640,7 +174640,7 @@ window.__STATIC_DATA__ = {
             "pf": 120.2,
             "pa": 128.58
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -174698,7 +174698,7 @@ window.__STATIC_DATA__ = {
             "pf": 83.96,
             "pa": 183.78
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -174784,7 +174784,7 @@ window.__STATIC_DATA__ = {
             "pf": 128.28,
             "pa": 111.16
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -174830,7 +174830,7 @@ window.__STATIC_DATA__ = {
             "pf": 240.32,
             "pa": 273.76
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -174916,7 +174916,7 @@ window.__STATIC_DATA__ = {
             "pf": 104.8,
             "pa": 81.48
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -174974,7 +174974,7 @@ window.__STATIC_DATA__ = {
             "pf": 269.66,
             "pa": 272.84
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 2,
             "losses": 0,
             "ties": 0,
@@ -175060,7 +175060,7 @@ window.__STATIC_DATA__ = {
             "pf": 248.24,
             "pa": 231.08
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 2,
             "losses": 0,
             "ties": 0,
@@ -175125,7 +175125,7 @@ window.__STATIC_DATA__ = {
           }
         },
         "Pkizzle3000": {
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 2,
             "losses": 0,
             "ties": 0,
@@ -175203,7 +175203,7 @@ window.__STATIC_DATA__ = {
             "pa": 116.5
           }
         },
-        "edgxrjiang": {
+        "edj11102024": {
           "Pkizzle3000": {
             "wins": 0,
             "losses": 2,
@@ -175339,7 +175339,7 @@ window.__STATIC_DATA__ = {
             "pf": 104.76,
             "pa": 102.08
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -175411,7 +175411,7 @@ window.__STATIC_DATA__ = {
             "pf": 112.38,
             "pa": 127.76
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -175483,7 +175483,7 @@ window.__STATIC_DATA__ = {
             "pf": 103.42,
             "pa": 114.44
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -175555,7 +175555,7 @@ window.__STATIC_DATA__ = {
             "pf": 55.58,
             "pa": 127.12
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -175669,7 +175669,7 @@ window.__STATIC_DATA__ = {
             "pf": 98.62,
             "pa": 105.56
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -175741,7 +175741,7 @@ window.__STATIC_DATA__ = {
             "pf": 76.72,
             "pa": 102.38
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -176765,7 +176765,7 @@ window.__STATIC_DATA__ = {
             "pf": 151.22,
             "pa": 122.98
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -176837,7 +176837,7 @@ window.__STATIC_DATA__ = {
             "pf": 71.44,
             "pa": 98.22
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -176881,7 +176881,7 @@ window.__STATIC_DATA__ = {
             "pf": 184.72,
             "pa": 226.6
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 2,
             "ties": 0,
@@ -176953,7 +176953,7 @@ window.__STATIC_DATA__ = {
             "pf": 173.0,
             "pa": 176.8
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 2,
             "losses": 0,
             "ties": 0,
@@ -177025,7 +177025,7 @@ window.__STATIC_DATA__ = {
           }
         },
         "Paul_Yoon": {
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 1,
             "ties": 0,
@@ -177103,7 +177103,7 @@ window.__STATIC_DATA__ = {
             "pa": 90.76
           }
         },
-        "edgxrjiang": {
+        "edj11102024": {
           "Paul_Yoon": {
             "wins": 1,
             "losses": 1,
@@ -177253,7 +177253,7 @@ window.__STATIC_DATA__ = {
             "pf": 136.8,
             "pa": 113.0
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -177325,7 +177325,7 @@ window.__STATIC_DATA__ = {
             "pf": 118.42,
             "pa": 119.64
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -177362,7 +177362,7 @@ window.__STATIC_DATA__ = {
             "pf": 256.68,
             "pa": 245.6
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -177448,7 +177448,7 @@ window.__STATIC_DATA__ = {
             "pf": 146.86,
             "pa": 105.82
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -177534,7 +177534,7 @@ window.__STATIC_DATA__ = {
             "pf": 128.42,
             "pa": 70.62
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
             "losses": 1,
             "ties": 0,
@@ -177620,7 +177620,7 @@ window.__STATIC_DATA__ = {
             "pf": 107.42,
             "pa": 104.06
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 1,
             "losses": 0,
             "ties": 0,
@@ -177658,952 +177658,952 @@ window.__STATIC_DATA__ = {
         }
       },
       "2026": {
-        "ddhk": {
-          "eikichii952": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "Paul_Yoon": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "andyxia124": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "IconicJH": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "sathwikn": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "Pkizzle3000": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "spiffster": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "edgxrjiang": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "sallyyoon84": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "danseung": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "jonsung": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          }
-        },
-        "eikichii952": {
-          "ddhk": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "jonsung": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "Paul_Yoon": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "andyxia124": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "IconicJH": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "sathwikn": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "Pkizzle3000": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "spiffster": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "edgxrjiang": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "sallyyoon84": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "danseung": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          }
-        },
-        "sallyyoon84": {
-          "andyxia124": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "IconicJH": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "sathwikn": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "Pkizzle3000": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "spiffster": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "edgxrjiang": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "jonsung": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "danseung": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "ddhk": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "eikichii952": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "Paul_Yoon": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          }
-        },
-        "andyxia124": {
-          "sallyyoon84": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "danseung": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "ddhk": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "eikichii952": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "Paul_Yoon": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "jonsung": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "IconicJH": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "sathwikn": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "Pkizzle3000": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "spiffster": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "edgxrjiang": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          }
-        },
-        "Paul_Yoon": {
-          "danseung": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "ddhk": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "eikichii952": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "jonsung": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "andyxia124": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "IconicJH": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "sathwikn": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "Pkizzle3000": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "spiffster": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "edgxrjiang": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "sallyyoon84": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          }
-        },
-        "danseung": {
-          "Paul_Yoon": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "andyxia124": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "IconicJH": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "sathwikn": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "Pkizzle3000": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "spiffster": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "edgxrjiang": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "sallyyoon84": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "jonsung": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "ddhk": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "eikichii952": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          }
-        },
         "Pkizzle3000": {
           "jonsung": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 190.18,
+            "pa": 294.96
           },
           "spiffster": {
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 229.56,
+            "pa": 150.4
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 158.36,
+            "pa": 236.54
           },
           "sallyyoon84": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 93.22,
+            "pa": 109.48
           },
           "danseung": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 85.6,
+            "pa": 145.66
           },
           "ddhk": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 105.44,
+            "pa": 147.86
           },
           "eikichii952": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 93.76,
+            "pa": 97.38
           },
           "Paul_Yoon": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 86.12,
+            "pa": 117.4
           },
           "andyxia124": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 113.58,
+            "pa": 104.1
           },
           "IconicJH": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 49.6,
+            "pa": 130.22
           },
           "sathwikn": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 66.8,
+            "pa": 72.1
           }
         },
         "jonsung": {
           "Pkizzle3000": {
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 294.96,
+            "pa": 190.18
           },
           "eikichii952": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 186.54,
+            "pa": 278.5
           },
           "spiffster": {
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 244.6,
+            "pa": 217.8
           },
           "Paul_Yoon": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 115.88,
+            "pa": 135.9
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 75.72,
+            "pa": 164.64
           },
           "andyxia124": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 115.88,
+            "pa": 49.82
           },
           "sallyyoon84": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 116.0,
+            "pa": 138.62
           },
           "IconicJH": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 119.58,
+            "pa": 129.74
           },
           "danseung": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 74.06,
+            "pa": 109.06
           },
           "sathwikn": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 135.36,
+            "pa": 102.78
           },
           "ddhk": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 99.06,
+            "pa": 130.22
           }
         },
-        "IconicJH": {
-          "edgxrjiang": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "sallyyoon84": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "danseung": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "ddhk": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
+        "ddhk": {
           "eikichii952": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 193.24,
+            "pa": 222.8
           },
           "Paul_Yoon": {
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 265.54,
+            "pa": 212.64
           },
           "andyxia124": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 257.78,
+            "pa": 264.54
           },
-          "jonsung": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "sathwikn": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "Pkizzle3000": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "spiffster": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          }
-        },
-        "edgxrjiang": {
           "IconicJH": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 122.44,
+            "pa": 104.3
           },
           "sathwikn": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 98.34,
+            "pa": 110.8
           },
           "Pkizzle3000": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 147.86,
+            "pa": 105.44
           },
           "spiffster": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 138.22,
+            "pa": 74.8
+          },
+          "edj11102024": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 83.96,
+            "pa": 143.78
+          },
+          "sallyyoon84": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 133.32,
+            "pa": 108.28
+          },
+          "danseung": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 149.58,
+            "pa": 112.12
           },
           "jonsung": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 130.22,
+            "pa": 99.06
+          }
+        },
+        "eikichii952": {
+          "ddhk": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 222.8,
+            "pa": 193.24
+          },
+          "jonsung": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 0,
+            "pf": 278.5,
+            "pa": 186.54
+          },
+          "Paul_Yoon": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 233.3,
+            "pa": 285.96
+          },
+          "andyxia124": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 143.32,
+            "pa": 118.18
+          },
+          "IconicJH": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 130.8,
+            "pa": 113.32
+          },
+          "sathwikn": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 100.6,
+            "pa": 98.12
+          },
+          "Pkizzle3000": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 97.38,
+            "pa": 93.76
+          },
+          "spiffster": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 105.96,
+            "pa": 94.7
+          },
+          "edj11102024": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 128.86,
+            "pa": 150.56
           },
           "sallyyoon84": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 71.54,
+            "pa": 143.66
           },
           "danseung": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "ddhk": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "eikichii952": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "Paul_Yoon": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
-          },
-          "andyxia124": {
-            "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 99.0,
+            "pa": 79.66
           }
         },
         "sathwikn": {
           "spiffster": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 168.6,
+            "pa": 279.6
           },
-          "edgxrjiang": {
+          "edj11102024": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 170.96,
+            "pa": 210.68
           },
           "sallyyoon84": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 173.08,
+            "pa": 249.56
           },
           "danseung": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 88.0,
+            "pa": 124.46
           },
           "ddhk": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 110.8,
+            "pa": 98.34
           },
           "eikichii952": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 98.12,
+            "pa": 100.6
           },
           "Paul_Yoon": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 89.4,
+            "pa": 133.98
           },
           "andyxia124": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 114.28,
+            "pa": 119.5
           },
           "IconicJH": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 104.34,
+            "pa": 110.58
           },
           "jonsung": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 102.78,
+            "pa": 135.36
           },
           "Pkizzle3000": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 72.1,
+            "pa": 66.8
           }
         },
         "spiffster": {
           "sathwikn": {
-            "wins": 0,
+            "wins": 2,
             "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 279.6,
+            "pa": 168.6
           },
           "Pkizzle3000": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 150.4,
+            "pa": 229.56
           },
           "jonsung": {
             "wins": 0,
-            "losses": 0,
-            "ties": 2,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 2,
+            "ties": 0,
+            "pf": 217.8,
+            "pa": 244.6
           },
-          "edgxrjiang": {
-            "wins": 0,
+          "edj11102024": {
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 139.56,
+            "pa": 124.78
           },
           "sallyyoon84": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 109.66,
+            "pa": 129.44
           },
           "danseung": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 78.74,
+            "pa": 86.1
           },
           "ddhk": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 74.8,
+            "pa": 138.22
           },
           "eikichii952": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 94.7,
+            "pa": 105.96
           },
           "Paul_Yoon": {
             "wins": 0,
-            "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "losses": 1,
+            "ties": 0,
+            "pf": 88.46,
+            "pa": 114.5
           },
           "andyxia124": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 119.1,
+            "pa": 92.96
           },
           "IconicJH": {
             "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 108.34,
+            "pa": 115.86
+          }
+        },
+        "Paul_Yoon": {
+          "danseung": {
+            "wins": 2,
             "losses": 0,
-            "ties": 1,
-            "pf": 0.0,
-            "pa": 0.0
+            "ties": 0,
+            "pf": 306.94,
+            "pa": 175.86
+          },
+          "ddhk": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 0,
+            "pf": 212.64,
+            "pa": 265.54
+          },
+          "eikichii952": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 285.96,
+            "pa": 233.3
+          },
+          "jonsung": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 135.9,
+            "pa": 115.88
+          },
+          "andyxia124": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 103.34,
+            "pa": 136.48
+          },
+          "IconicJH": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 121.62,
+            "pa": 109.78
+          },
+          "sathwikn": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 133.98,
+            "pa": 89.4
+          },
+          "Pkizzle3000": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 117.4,
+            "pa": 86.12
+          },
+          "spiffster": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 114.5,
+            "pa": 88.46
+          },
+          "edj11102024": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 168.52,
+            "pa": 99.72
+          },
+          "sallyyoon84": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 151.8,
+            "pa": 96.44
+          }
+        },
+        "danseung": {
+          "Paul_Yoon": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 0,
+            "pf": 175.86,
+            "pa": 306.94
+          },
+          "andyxia124": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 183.34,
+            "pa": 196.7
+          },
+          "IconicJH": {
+            "wins": 0,
+            "losses": 2,
+            "ties": 0,
+            "pf": 173.82,
+            "pa": 259.86
+          },
+          "sathwikn": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 124.46,
+            "pa": 88.0
+          },
+          "Pkizzle3000": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 145.66,
+            "pa": 85.6
+          },
+          "spiffster": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 86.1,
+            "pa": 78.74
+          },
+          "edj11102024": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 118.24,
+            "pa": 129.62
+          },
+          "sallyyoon84": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 118.06,
+            "pa": 112.1
+          },
+          "jonsung": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 109.06,
+            "pa": 74.06
+          },
+          "ddhk": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 112.12,
+            "pa": 149.58
+          },
+          "eikichii952": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 79.66,
+            "pa": 99.0
+          }
+        },
+        "IconicJH": {
+          "edj11102024": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 273.32,
+            "pa": 263.26
+          },
+          "sallyyoon84": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 230.08,
+            "pa": 250.4
+          },
+          "danseung": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 0,
+            "pf": 259.86,
+            "pa": 173.82
+          },
+          "ddhk": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 104.3,
+            "pa": 122.44
+          },
+          "eikichii952": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 113.32,
+            "pa": 130.8
+          },
+          "Paul_Yoon": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 109.78,
+            "pa": 121.62
+          },
+          "andyxia124": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 123.3,
+            "pa": 124.48
+          },
+          "jonsung": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 129.74,
+            "pa": 119.58
+          },
+          "sathwikn": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 110.58,
+            "pa": 104.34
+          },
+          "Pkizzle3000": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 130.22,
+            "pa": 49.6
+          },
+          "spiffster": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 115.86,
+            "pa": 108.34
+          }
+        },
+        "edj11102024": {
+          "IconicJH": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 263.26,
+            "pa": 273.32
+          },
+          "sathwikn": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 0,
+            "pf": 210.68,
+            "pa": 170.96
+          },
+          "Pkizzle3000": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 0,
+            "pf": 236.54,
+            "pa": 158.36
+          },
+          "spiffster": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 124.78,
+            "pa": 139.56
+          },
+          "jonsung": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 164.64,
+            "pa": 75.72
+          },
+          "sallyyoon84": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 97.0,
+            "pa": 84.76
+          },
+          "danseung": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 129.62,
+            "pa": 118.24
+          },
+          "ddhk": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 143.78,
+            "pa": 83.96
+          },
+          "eikichii952": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 150.56,
+            "pa": 128.86
+          },
+          "Paul_Yoon": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 99.72,
+            "pa": 168.52
+          },
+          "andyxia124": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 79.44,
+            "pa": 155.04
+          }
+        },
+        "sallyyoon84": {
+          "andyxia124": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 231.32,
+            "pa": 206.78
+          },
+          "IconicJH": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 250.4,
+            "pa": 230.08
+          },
+          "sathwikn": {
+            "wins": 2,
+            "losses": 0,
+            "ties": 0,
+            "pf": 249.56,
+            "pa": 173.08
+          },
+          "Pkizzle3000": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 109.48,
+            "pa": 93.22
+          },
+          "spiffster": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 129.44,
+            "pa": 109.66
+          },
+          "edj11102024": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 84.76,
+            "pa": 97.0
+          },
+          "jonsung": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 138.62,
+            "pa": 116.0
+          },
+          "danseung": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 112.1,
+            "pa": 118.06
+          },
+          "ddhk": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 108.28,
+            "pa": 133.32
+          },
+          "eikichii952": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 143.66,
+            "pa": 71.54
+          },
+          "Paul_Yoon": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 96.44,
+            "pa": 151.8
+          }
+        },
+        "andyxia124": {
+          "sallyyoon84": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 206.78,
+            "pa": 231.32
+          },
+          "danseung": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 196.7,
+            "pa": 183.34
+          },
+          "ddhk": {
+            "wins": 1,
+            "losses": 1,
+            "ties": 0,
+            "pf": 264.54,
+            "pa": 257.78
+          },
+          "eikichii952": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 118.18,
+            "pa": 143.32
+          },
+          "Paul_Yoon": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 136.48,
+            "pa": 103.34
+          },
+          "jonsung": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 49.82,
+            "pa": 115.88
+          },
+          "IconicJH": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 124.48,
+            "pa": 123.3
+          },
+          "sathwikn": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 119.5,
+            "pa": 114.28
+          },
+          "Pkizzle3000": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 104.1,
+            "pa": 113.58
+          },
+          "spiffster": {
+            "wins": 0,
+            "losses": 1,
+            "ties": 0,
+            "pf": 92.96,
+            "pa": 119.1
+          },
+          "edj11102024": {
+            "wins": 1,
+            "losses": 0,
+            "ties": 0,
+            "pf": 155.04,
+            "pa": 79.44
           }
         }
       }
@@ -178611,11 +178611,11 @@ window.__STATIC_DATA__ = {
     "all_time": {
       "ddhk": {
         "Pkizzle3000": {
-          "wins": 7,
+          "wins": 8,
           "losses": 3,
-          "ties": 1,
-          "pf": 1335.16,
-          "pa": 1056.28
+          "ties": 0,
+          "pf": 1483.02,
+          "pa": 1161.72
         },
         "youngli": {
           "wins": 3,
@@ -178625,39 +178625,39 @@ window.__STATIC_DATA__ = {
           "pa": 599.54
         },
         "danseung": {
-          "wins": 6,
+          "wins": 7,
           "losses": 3,
-          "ties": 1,
-          "pf": 1066.26,
-          "pa": 990.82
+          "ties": 0,
+          "pf": 1215.84,
+          "pa": 1102.94
         },
-        "edgxrjiang": {
+        "edj11102024": {
           "wins": 2,
-          "losses": 3,
-          "ties": 1,
-          "pf": 537.88,
-          "pa": 565.58
+          "losses": 4,
+          "ties": 0,
+          "pf": 621.84,
+          "pa": 709.36
         },
         "spiffster": {
-          "wins": 5,
+          "wins": 6,
           "losses": 2,
-          "ties": 1,
-          "pf": 924.04,
-          "pa": 859.18
+          "ties": 0,
+          "pf": 1062.26,
+          "pa": 933.98
         },
         "andyxia124": {
-          "wins": 4,
-          "losses": 2,
-          "ties": 2,
-          "pf": 652.32,
-          "pa": 579.62
+          "wins": 5,
+          "losses": 3,
+          "ties": 0,
+          "pf": 910.1,
+          "pa": 844.16
         },
         "Paul_Yoon": {
-          "wins": 6,
+          "wins": 8,
           "losses": 1,
-          "ties": 2,
-          "pf": 837.94,
-          "pa": 721.72
+          "ties": 0,
+          "pf": 1103.48,
+          "pa": 934.36
         },
         "ClickToWiniPad": {
           "wins": 1,
@@ -178667,11 +178667,11 @@ window.__STATIC_DATA__ = {
           "pa": 112.34
         },
         "jonsung": {
-          "wins": 6,
+          "wins": 7,
           "losses": 2,
-          "ties": 1,
-          "pf": 994.28,
-          "pa": 842.96
+          "ties": 0,
+          "pf": 1124.5,
+          "pa": 942.02
         },
         "aaaaaronoraaaaa": {
           "wins": 0,
@@ -178681,11 +178681,11 @@ window.__STATIC_DATA__ = {
           "pa": 149.4
         },
         "sallyyoon84": {
-          "wins": 3,
+          "wins": 4,
           "losses": 4,
-          "ties": 1,
-          "pf": 836.34,
-          "pa": 809.04
+          "ties": 0,
+          "pf": 969.66,
+          "pa": 917.32
         },
         "HoosierDan15": {
           "wins": 1,
@@ -178696,24 +178696,24 @@ window.__STATIC_DATA__ = {
         },
         "sathwikn": {
           "wins": 4,
-          "losses": 1,
-          "ties": 1,
-          "pf": 639.08,
-          "pa": 487.98
+          "losses": 2,
+          "ties": 0,
+          "pf": 737.42,
+          "pa": 598.78
         },
         "IconicJH": {
-          "wins": 5,
+          "wins": 6,
           "losses": 2,
-          "ties": 1,
-          "pf": 932.6,
-          "pa": 829.96
+          "ties": 0,
+          "pf": 1055.04,
+          "pa": 934.26
         },
         "eikichii952": {
-          "wins": 1,
-          "losses": 2,
-          "ties": 2,
-          "pf": 323.64,
-          "pa": 364.42
+          "wins": 2,
+          "losses": 3,
+          "ties": 0,
+          "pf": 516.88,
+          "pa": 587.22
         },
         "Unknown": {
           "wins": 1,
@@ -178726,17 +178726,17 @@ window.__STATIC_DATA__ = {
       "Pkizzle3000": {
         "ddhk": {
           "wins": 3,
-          "losses": 7,
-          "ties": 1,
-          "pf": 1056.28,
-          "pa": 1335.16
+          "losses": 8,
+          "ties": 0,
+          "pf": 1161.72,
+          "pa": 1483.02
         },
         "danseung": {
           "wins": 4,
-          "losses": 5,
-          "ties": 1,
-          "pf": 1057.92,
-          "pa": 968.28
+          "losses": 6,
+          "ties": 0,
+          "pf": 1143.52,
+          "pa": 1113.94
         },
         "youngli": {
           "wins": 3,
@@ -178746,39 +178746,39 @@ window.__STATIC_DATA__ = {
           "pa": 519.68
         },
         "spiffster": {
-          "wins": 3,
+          "wins": 5,
           "losses": 4,
-          "ties": 2,
-          "pf": 754.18,
-          "pa": 809.94
+          "ties": 0,
+          "pf": 983.74,
+          "pa": 960.34
         },
-        "edgxrjiang": {
+        "edj11102024": {
           "wins": 2,
-          "losses": 4,
-          "ties": 2,
-          "pf": 576.42,
-          "pa": 635.62
+          "losses": 6,
+          "ties": 0,
+          "pf": 734.78,
+          "pa": 872.16
         },
         "Paul_Yoon": {
           "wins": 5,
-          "losses": 2,
-          "ties": 1,
-          "pf": 883.5,
-          "pa": 809.82
+          "losses": 3,
+          "ties": 0,
+          "pf": 969.62,
+          "pa": 927.22
         },
         "andyxia124": {
-          "wins": 6,
+          "wins": 7,
           "losses": 1,
-          "ties": 1,
-          "pf": 924.68,
-          "pa": 745.5
+          "ties": 0,
+          "pf": 1038.26,
+          "pa": 849.6
         },
         "jonsung": {
           "wins": 4,
-          "losses": 3,
-          "ties": 2,
-          "pf": 741.14,
-          "pa": 714.34
+          "losses": 5,
+          "ties": 0,
+          "pf": 931.32,
+          "pa": 1009.3
         },
         "ClickToWiniPad": {
           "wins": 1,
@@ -178789,10 +178789,10 @@ window.__STATIC_DATA__ = {
         },
         "sallyyoon84": {
           "wins": 2,
-          "losses": 4,
-          "ties": 1,
-          "pf": 578.82,
-          "pa": 660.3
+          "losses": 5,
+          "ties": 0,
+          "pf": 672.04,
+          "pa": 769.78
         },
         "aaaaaronoraaaaa": {
           "wins": 0,
@@ -178810,24 +178810,24 @@ window.__STATIC_DATA__ = {
         },
         "sathwikn": {
           "wins": 4,
-          "losses": 1,
-          "ties": 1,
-          "pf": 531.3,
-          "pa": 458.54
+          "losses": 2,
+          "ties": 0,
+          "pf": 598.1,
+          "pa": 530.64
         },
         "IconicJH": {
           "wins": 1,
-          "losses": 5,
-          "ties": 1,
-          "pf": 641.58,
-          "pa": 742.16
+          "losses": 6,
+          "ties": 0,
+          "pf": 691.18,
+          "pa": 872.38
         },
         "eikichii952": {
           "wins": 1,
-          "losses": 2,
-          "ties": 1,
-          "pf": 293.16,
-          "pa": 310.98
+          "losses": 3,
+          "ties": 0,
+          "pf": 386.92,
+          "pa": 408.36
         },
         "Unknown": {
           "wins": 0,
@@ -178847,24 +178847,24 @@ window.__STATIC_DATA__ = {
         },
         "Paul_Yoon": {
           "wins": 2,
-          "losses": 7,
-          "ties": 1,
-          "pf": 943.9,
-          "pa": 1022.36
+          "losses": 8,
+          "ties": 0,
+          "pf": 1040.34,
+          "pa": 1174.16
         },
         "andyxia124": {
-          "wins": 3,
-          "losses": 3,
-          "ties": 2,
-          "pf": 720.08,
-          "pa": 601.68
+          "wins": 4,
+          "losses": 4,
+          "ties": 0,
+          "pf": 951.4,
+          "pa": 808.46
         },
         "jonsung": {
-          "wins": 4,
+          "wins": 5,
           "losses": 2,
-          "ties": 1,
-          "pf": 712.72,
-          "pa": 643.92
+          "ties": 0,
+          "pf": 851.34,
+          "pa": 759.92
         },
         "ClickToWiniPad": {
           "wins": 0,
@@ -178874,25 +178874,25 @@ window.__STATIC_DATA__ = {
           "pa": 107.18
         },
         "spiffster": {
-          "wins": 5,
-          "losses": 2,
-          "ties": 1,
-          "pf": 892.62,
-          "pa": 727.74
-        },
-        "edgxrjiang": {
           "wins": 6,
           "losses": 2,
-          "ties": 1,
-          "pf": 845.82,
-          "pa": 773.72
+          "ties": 0,
+          "pf": 1022.06,
+          "pa": 837.4
+        },
+        "edj11102024": {
+          "wins": 6,
+          "losses": 3,
+          "ties": 0,
+          "pf": 930.58,
+          "pa": 870.72
         },
         "danseung": {
           "wins": 5,
-          "losses": 4,
-          "ties": 1,
-          "pf": 1045.14,
-          "pa": 1049.32
+          "losses": 5,
+          "ties": 0,
+          "pf": 1157.24,
+          "pa": 1167.38
         },
         "youngli": {
           "wins": 2,
@@ -178902,25 +178902,25 @@ window.__STATIC_DATA__ = {
           "pa": 399.04
         },
         "Pkizzle3000": {
-          "wins": 4,
+          "wins": 5,
           "losses": 2,
-          "ties": 1,
-          "pf": 660.3,
-          "pa": 578.82
+          "ties": 0,
+          "pf": 769.78,
+          "pa": 672.04
         },
         "ddhk": {
           "wins": 4,
-          "losses": 3,
-          "ties": 1,
-          "pf": 809.04,
-          "pa": 836.34
+          "losses": 4,
+          "ties": 0,
+          "pf": 917.32,
+          "pa": 969.66
         },
         "sathwikn": {
-          "wins": 5,
+          "wins": 7,
           "losses": 3,
-          "ties": 2,
-          "pf": 860.4,
-          "pa": 798.28
+          "ties": 0,
+          "pf": 1109.96,
+          "pa": 971.36
         },
         "HoosierDan15": {
           "wins": 1,
@@ -178930,18 +178930,18 @@ window.__STATIC_DATA__ = {
           "pa": 102.5
         },
         "IconicJH": {
-          "wins": 3,
-          "losses": 3,
-          "ties": 2,
-          "pf": 621.48,
-          "pa": 719.32
+          "wins": 4,
+          "losses": 4,
+          "ties": 0,
+          "pf": 871.88,
+          "pa": 949.4
         },
         "eikichii952": {
-          "wins": 1,
+          "wins": 2,
           "losses": 1,
-          "ties": 1,
-          "pf": 219.88,
-          "pa": 216.88
+          "ties": 0,
+          "pf": 363.54,
+          "pa": 288.42
         },
         "Unknown": {
           "wins": 1,
@@ -178987,7 +178987,7 @@ window.__STATIC_DATA__ = {
           "pf": 114.66,
           "pa": 81.7
         },
-        "edgxrjiang": {
+        "edj11102024": {
           "wins": 1,
           "losses": 0,
           "ties": 0,
@@ -179033,17 +179033,17 @@ window.__STATIC_DATA__ = {
       "Paul_Yoon": {
         "andyxia124": {
           "wins": 5,
-          "losses": 3,
-          "ties": 1,
-          "pf": 948.16,
-          "pa": 895.72
+          "losses": 4,
+          "ties": 0,
+          "pf": 1051.5,
+          "pa": 1032.2
         },
         "sallyyoon84": {
-          "wins": 7,
+          "wins": 8,
           "losses": 2,
-          "ties": 1,
-          "pf": 1022.36,
-          "pa": 943.9
+          "ties": 0,
+          "pf": 1174.16,
+          "pa": 1040.34
         },
         "aaaaaronoraaaaa": {
           "wins": 0,
@@ -179053,11 +179053,11 @@ window.__STATIC_DATA__ = {
           "pa": 123.22
         },
         "danseung": {
-          "wins": 3,
+          "wins": 5,
           "losses": 4,
-          "ties": 2,
-          "pf": 693.68,
-          "pa": 702.0
+          "ties": 0,
+          "pf": 1000.62,
+          "pa": 877.86
         },
         "youngli": {
           "wins": 3,
@@ -179067,39 +179067,39 @@ window.__STATIC_DATA__ = {
           "pa": 558.7
         },
         "Pkizzle3000": {
-          "wins": 2,
+          "wins": 3,
           "losses": 5,
-          "ties": 1,
-          "pf": 809.82,
-          "pa": 883.5
+          "ties": 0,
+          "pf": 927.22,
+          "pa": 969.62
         },
         "ddhk": {
           "wins": 1,
-          "losses": 6,
-          "ties": 2,
-          "pf": 721.72,
-          "pa": 837.94
+          "losses": 8,
+          "ties": 0,
+          "pf": 934.36,
+          "pa": 1103.48
         },
         "spiffster": {
-          "wins": 4,
+          "wins": 5,
           "losses": 4,
-          "ties": 1,
-          "pf": 972.54,
-          "pa": 985.08
+          "ties": 0,
+          "pf": 1087.04,
+          "pa": 1073.54
         },
-        "edgxrjiang": {
-          "wins": 4,
+        "edj11102024": {
+          "wins": 5,
           "losses": 4,
-          "ties": 1,
-          "pf": 1010.82,
-          "pa": 889.58
+          "ties": 0,
+          "pf": 1179.34,
+          "pa": 989.3
         },
         "jonsung": {
-          "wins": 3,
+          "wins": 4,
           "losses": 5,
-          "ties": 1,
-          "pf": 894.02,
-          "pa": 986.92
+          "ties": 0,
+          "pf": 1029.92,
+          "pa": 1102.8
         },
         "ClickToWiniPad": {
           "wins": 1,
@@ -179116,18 +179116,18 @@ window.__STATIC_DATA__ = {
           "pa": 150.18
         },
         "sathwikn": {
-          "wins": 5,
+          "wins": 6,
           "losses": 1,
-          "ties": 1,
-          "pf": 717.1,
-          "pa": 641.14
+          "ties": 0,
+          "pf": 851.08,
+          "pa": 730.54
         },
         "IconicJH": {
-          "wins": 1,
+          "wins": 2,
           "losses": 3,
-          "ties": 1,
-          "pf": 494.38,
-          "pa": 472.02
+          "ties": 0,
+          "pf": 616.0,
+          "pa": 581.8
         },
         "Unknown": {
           "wins": 0,
@@ -179137,20 +179137,20 @@ window.__STATIC_DATA__ = {
           "pa": 249.06
         },
         "eikichii952": {
-          "wins": 0,
-          "losses": 2,
-          "ties": 2,
-          "pf": 201.56,
-          "pa": 232.52
+          "wins": 1,
+          "losses": 3,
+          "ties": 0,
+          "pf": 487.52,
+          "pa": 465.82
         }
       },
       "andyxia124": {
         "Paul_Yoon": {
-          "wins": 3,
+          "wins": 4,
           "losses": 5,
-          "ties": 1,
-          "pf": 895.72,
-          "pa": 948.16
+          "ties": 0,
+          "pf": 1032.2,
+          "pa": 1051.5
         },
         "aaaaaronoraaaaa": {
           "wins": 1,
@@ -179160,11 +179160,11 @@ window.__STATIC_DATA__ = {
           "pa": 251.3
         },
         "sallyyoon84": {
-          "wins": 3,
-          "losses": 3,
-          "ties": 2,
-          "pf": 601.68,
-          "pa": 720.08
+          "wins": 4,
+          "losses": 4,
+          "ties": 0,
+          "pf": 808.46,
+          "pa": 951.4
         },
         "youngli": {
           "wins": 0,
@@ -179174,39 +179174,39 @@ window.__STATIC_DATA__ = {
           "pa": 954.58
         },
         "danseung": {
-          "wins": 4,
-          "losses": 2,
-          "ties": 2,
-          "pf": 608.86,
-          "pa": 641.7
+          "wins": 5,
+          "losses": 3,
+          "ties": 0,
+          "pf": 805.56,
+          "pa": 825.04
         },
         "ddhk": {
-          "wins": 2,
-          "losses": 4,
-          "ties": 2,
-          "pf": 579.62,
-          "pa": 652.32
+          "wins": 3,
+          "losses": 5,
+          "ties": 0,
+          "pf": 844.16,
+          "pa": 910.1
         },
         "Pkizzle3000": {
           "wins": 1,
-          "losses": 6,
-          "ties": 1,
-          "pf": 745.5,
-          "pa": 924.68
+          "losses": 7,
+          "ties": 0,
+          "pf": 849.6,
+          "pa": 1038.26
         },
-        "edgxrjiang": {
-          "wins": 3,
+        "edj11102024": {
+          "wins": 4,
           "losses": 2,
-          "ties": 1,
-          "pf": 589.18,
-          "pa": 548.58
+          "ties": 0,
+          "pf": 744.22,
+          "pa": 628.02
         },
         "spiffster": {
           "wins": 7,
-          "losses": 1,
-          "ties": 1,
-          "pf": 990.66,
-          "pa": 876.12
+          "losses": 2,
+          "ties": 0,
+          "pf": 1083.62,
+          "pa": 995.22
         },
         "ClickToWiniPad": {
           "wins": 0,
@@ -179217,10 +179217,10 @@ window.__STATIC_DATA__ = {
         },
         "jonsung": {
           "wins": 7,
-          "losses": 2,
-          "ties": 1,
-          "pf": 1025.12,
-          "pa": 869.1
+          "losses": 3,
+          "ties": 0,
+          "pf": 1074.94,
+          "pa": 984.98
         },
         "HoosierDan15": {
           "wins": 2,
@@ -179230,18 +179230,18 @@ window.__STATIC_DATA__ = {
           "pa": 230.1
         },
         "sathwikn": {
-          "wins": 1,
+          "wins": 2,
           "losses": 6,
-          "ties": 1,
-          "pf": 695.68,
-          "pa": 961.7
+          "ties": 0,
+          "pf": 815.18,
+          "pa": 1075.98
         },
         "IconicJH": {
-          "wins": 2,
+          "wins": 3,
           "losses": 2,
-          "ties": 1,
-          "pf": 375.12,
-          "pa": 422.36
+          "ties": 0,
+          "pf": 499.6,
+          "pa": 545.66
         },
         "Unknown": {
           "wins": 1,
@@ -179252,10 +179252,10 @@ window.__STATIC_DATA__ = {
         },
         "eikichii952": {
           "wins": 2,
-          "losses": 1,
-          "ties": 1,
-          "pf": 396.84,
-          "pa": 363.22
+          "losses": 2,
+          "ties": 0,
+          "pf": 515.02,
+          "pa": 506.54
         }
       },
       "ClickToWiniPad": {
@@ -179266,7 +179266,7 @@ window.__STATIC_DATA__ = {
           "pf": 249.08,
           "pa": 218.18
         },
-        "edgxrjiang": {
+        "edj11102024": {
           "wins": 0,
           "losses": 2,
           "ties": 0,
@@ -179346,25 +179346,25 @@ window.__STATIC_DATA__ = {
           "pa": 249.08
         },
         "spiffster": {
-          "wins": 5,
+          "wins": 7,
           "losses": 4,
-          "ties": 2,
-          "pf": 993.64,
-          "pa": 1094.22
+          "ties": 0,
+          "pf": 1238.24,
+          "pa": 1312.02
         },
-        "edgxrjiang": {
+        "edj11102024": {
           "wins": 1,
-          "losses": 4,
-          "ties": 1,
-          "pf": 511.56,
-          "pa": 612.32
+          "losses": 5,
+          "ties": 0,
+          "pf": 587.28,
+          "pa": 776.96
         },
         "sallyyoon84": {
           "wins": 2,
-          "losses": 4,
-          "ties": 1,
-          "pf": 643.92,
-          "pa": 712.72
+          "losses": 5,
+          "ties": 0,
+          "pf": 759.92,
+          "pa": 851.34
         },
         "aaaaaronoraaaaa": {
           "wins": 0,
@@ -179375,10 +179375,10 @@ window.__STATIC_DATA__ = {
         },
         "danseung": {
           "wins": 2,
-          "losses": 4,
-          "ties": 1,
-          "pf": 691.26,
-          "pa": 753.3
+          "losses": 5,
+          "ties": 0,
+          "pf": 765.32,
+          "pa": 862.36
         },
         "youngli": {
           "wins": 3,
@@ -179388,39 +179388,39 @@ window.__STATIC_DATA__ = {
           "pa": 537.38
         },
         "Pkizzle3000": {
-          "wins": 3,
+          "wins": 5,
           "losses": 4,
-          "ties": 2,
-          "pf": 714.34,
-          "pa": 741.14
+          "ties": 0,
+          "pf": 1009.3,
+          "pa": 931.32
         },
         "ddhk": {
           "wins": 2,
-          "losses": 6,
-          "ties": 1,
-          "pf": 842.96,
-          "pa": 994.28
+          "losses": 7,
+          "ties": 0,
+          "pf": 942.02,
+          "pa": 1124.5
         },
         "Paul_Yoon": {
           "wins": 5,
-          "losses": 3,
-          "ties": 1,
-          "pf": 986.92,
-          "pa": 894.02
+          "losses": 4,
+          "ties": 0,
+          "pf": 1102.8,
+          "pa": 1029.92
         },
         "andyxia124": {
-          "wins": 2,
+          "wins": 3,
           "losses": 7,
-          "ties": 1,
-          "pf": 869.1,
-          "pa": 1025.12
+          "ties": 0,
+          "pf": 984.98,
+          "pa": 1074.94
         },
         "sathwikn": {
-          "wins": 5,
+          "wins": 6,
           "losses": 1,
-          "ties": 1,
-          "pf": 680.02,
-          "pa": 614.7
+          "ties": 0,
+          "pf": 815.38,
+          "pa": 717.48
         },
         "HoosierDan15": {
           "wins": 0,
@@ -179431,10 +179431,10 @@ window.__STATIC_DATA__ = {
         },
         "IconicJH": {
           "wins": 2,
-          "losses": 3,
-          "ties": 1,
-          "pf": 528.06,
-          "pa": 506.92
+          "losses": 4,
+          "ties": 0,
+          "pf": 647.64,
+          "pa": 636.66
         },
         "Unknown": {
           "wins": 1,
@@ -179445,26 +179445,26 @@ window.__STATIC_DATA__ = {
         },
         "eikichii952": {
           "wins": 3,
-          "losses": 0,
-          "ties": 2,
-          "pf": 308.8,
-          "pa": 263.36
+          "losses": 2,
+          "ties": 0,
+          "pf": 495.34,
+          "pa": 541.86
         }
       },
       "spiffster": {
-        "edgxrjiang": {
-          "wins": 4,
+        "edj11102024": {
+          "wins": 5,
           "losses": 3,
-          "ties": 1,
-          "pf": 778.9,
-          "pa": 708.44
+          "ties": 0,
+          "pf": 918.46,
+          "pa": 833.22
         },
         "jonsung": {
           "wins": 4,
-          "losses": 5,
-          "ties": 2,
-          "pf": 1094.22,
-          "pa": 993.64
+          "losses": 7,
+          "ties": 0,
+          "pf": 1312.02,
+          "pa": 1238.24
         },
         "ClickToWiniPad": {
           "wins": 0,
@@ -179475,24 +179475,24 @@ window.__STATIC_DATA__ = {
         },
         "Pkizzle3000": {
           "wins": 4,
-          "losses": 3,
-          "ties": 2,
-          "pf": 809.94,
-          "pa": 754.18
+          "losses": 5,
+          "ties": 0,
+          "pf": 960.34,
+          "pa": 983.74
         },
         "ddhk": {
           "wins": 2,
-          "losses": 5,
-          "ties": 1,
-          "pf": 859.18,
-          "pa": 924.04
+          "losses": 6,
+          "ties": 0,
+          "pf": 933.98,
+          "pa": 1062.26
         },
         "sallyyoon84": {
           "wins": 2,
-          "losses": 5,
-          "ties": 1,
-          "pf": 727.74,
-          "pa": 892.62
+          "losses": 6,
+          "ties": 0,
+          "pf": 837.4,
+          "pa": 1022.06
         },
         "aaaaaronoraaaaa": {
           "wins": 0,
@@ -179503,24 +179503,24 @@ window.__STATIC_DATA__ = {
         },
         "Paul_Yoon": {
           "wins": 4,
-          "losses": 4,
-          "ties": 1,
-          "pf": 985.08,
-          "pa": 972.54
+          "losses": 5,
+          "ties": 0,
+          "pf": 1073.54,
+          "pa": 1087.04
         },
         "andyxia124": {
-          "wins": 1,
+          "wins": 2,
           "losses": 7,
-          "ties": 1,
-          "pf": 876.12,
-          "pa": 990.66
+          "ties": 0,
+          "pf": 995.22,
+          "pa": 1083.62
         },
         "danseung": {
           "wins": 3,
-          "losses": 3,
-          "ties": 1,
-          "pf": 739.94,
-          "pa": 775.08
+          "losses": 4,
+          "ties": 0,
+          "pf": 818.68,
+          "pa": 861.18
         },
         "youngli": {
           "wins": 4,
@@ -179530,11 +179530,11 @@ window.__STATIC_DATA__ = {
           "pa": 505.34
         },
         "sathwikn": {
-          "wins": 5,
+          "wins": 7,
           "losses": 2,
-          "ties": 2,
-          "pf": 851.16,
-          "pa": 752.94
+          "ties": 0,
+          "pf": 1130.76,
+          "pa": 921.54
         },
         "HoosierDan15": {
           "wins": 1,
@@ -179545,10 +179545,10 @@ window.__STATIC_DATA__ = {
         },
         "IconicJH": {
           "wins": 4,
-          "losses": 1,
-          "ties": 1,
-          "pf": 552.48,
-          "pa": 486.48
+          "losses": 2,
+          "ties": 0,
+          "pf": 660.82,
+          "pa": 602.34
         },
         "Unknown": {
           "wins": 1,
@@ -179559,19 +179559,19 @@ window.__STATIC_DATA__ = {
         },
         "eikichii952": {
           "wins": 2,
-          "losses": 1,
-          "ties": 1,
-          "pf": 305.96,
-          "pa": 275.62
+          "losses": 2,
+          "ties": 0,
+          "pf": 400.66,
+          "pa": 381.58
         }
       },
-      "edgxrjiang": {
+      "edj11102024": {
         "spiffster": {
           "wins": 3,
-          "losses": 4,
-          "ties": 1,
-          "pf": 708.44,
-          "pa": 778.9
+          "losses": 5,
+          "ties": 0,
+          "pf": 833.22,
+          "pa": 918.46
         },
         "ClickToWiniPad": {
           "wins": 2,
@@ -179581,25 +179581,25 @@ window.__STATIC_DATA__ = {
           "pa": 224.86
         },
         "jonsung": {
-          "wins": 4,
+          "wins": 5,
           "losses": 1,
-          "ties": 1,
-          "pf": 612.32,
-          "pa": 511.56
+          "ties": 0,
+          "pf": 776.96,
+          "pa": 587.28
         },
         "ddhk": {
-          "wins": 3,
-          "losses": 2,
-          "ties": 1,
-          "pf": 565.58,
-          "pa": 537.88
-        },
-        "Pkizzle3000": {
           "wins": 4,
           "losses": 2,
-          "ties": 2,
-          "pf": 635.62,
-          "pa": 576.42
+          "ties": 0,
+          "pf": 709.36,
+          "pa": 621.84
+        },
+        "Pkizzle3000": {
+          "wins": 6,
+          "losses": 2,
+          "ties": 0,
+          "pf": 872.16,
+          "pa": 734.78
         },
         "aaaaaronoraaaaa": {
           "wins": 0,
@@ -179609,25 +179609,25 @@ window.__STATIC_DATA__ = {
           "pa": 109.4
         },
         "sallyyoon84": {
-          "wins": 2,
+          "wins": 3,
           "losses": 6,
-          "ties": 1,
-          "pf": 773.72,
-          "pa": 845.82
+          "ties": 0,
+          "pf": 870.72,
+          "pa": 930.58
         },
         "andyxia124": {
           "wins": 2,
-          "losses": 3,
-          "ties": 1,
-          "pf": 548.58,
-          "pa": 589.18
+          "losses": 4,
+          "ties": 0,
+          "pf": 628.02,
+          "pa": 744.22
         },
         "Paul_Yoon": {
           "wins": 4,
-          "losses": 4,
-          "ties": 1,
-          "pf": 889.58,
-          "pa": 1010.82
+          "losses": 5,
+          "ties": 0,
+          "pf": 989.3,
+          "pa": 1179.34
         },
         "youngli": {
           "wins": 3,
@@ -179637,18 +179637,18 @@ window.__STATIC_DATA__ = {
           "pa": 435.28
         },
         "danseung": {
-          "wins": 4,
+          "wins": 5,
           "losses": 3,
-          "ties": 1,
-          "pf": 841.28,
-          "pa": 844.74
+          "ties": 0,
+          "pf": 970.9,
+          "pa": 962.98
         },
         "sathwikn": {
-          "wins": 3,
+          "wins": 5,
           "losses": 3,
-          "ties": 2,
-          "pf": 620.48,
-          "pa": 695.72
+          "ties": 0,
+          "pf": 831.16,
+          "pa": 866.68
         },
         "HoosierDan15": {
           "wins": 1,
@@ -179658,18 +179658,18 @@ window.__STATIC_DATA__ = {
           "pa": 110.88
         },
         "IconicJH": {
-          "wins": 3,
-          "losses": 0,
-          "ties": 2,
-          "pf": 400.68,
-          "pa": 314.24
+          "wins": 4,
+          "losses": 1,
+          "ties": 0,
+          "pf": 663.94,
+          "pa": 587.56
         },
         "eikichii952": {
-          "wins": 0,
+          "wins": 1,
           "losses": 1,
-          "ties": 1,
-          "pf": 81.14,
-          "pa": 122.54
+          "ties": 0,
+          "pf": 231.7,
+          "pa": 251.4
         }
       },
       "danseung": {
@@ -179681,39 +179681,39 @@ window.__STATIC_DATA__ = {
           "pa": 580.3
         },
         "Pkizzle3000": {
-          "wins": 5,
+          "wins": 6,
           "losses": 4,
-          "ties": 1,
-          "pf": 968.28,
-          "pa": 1057.92
+          "ties": 0,
+          "pf": 1113.94,
+          "pa": 1143.52
         },
         "ddhk": {
           "wins": 3,
-          "losses": 6,
-          "ties": 1,
-          "pf": 990.82,
-          "pa": 1066.26
+          "losses": 7,
+          "ties": 0,
+          "pf": 1102.94,
+          "pa": 1215.84
         },
         "Paul_Yoon": {
           "wins": 4,
-          "losses": 3,
-          "ties": 2,
-          "pf": 702.0,
-          "pa": 693.68
+          "losses": 5,
+          "ties": 0,
+          "pf": 877.86,
+          "pa": 1000.62
         },
         "andyxia124": {
-          "wins": 2,
-          "losses": 4,
-          "ties": 2,
-          "pf": 641.7,
-          "pa": 608.86
+          "wins": 3,
+          "losses": 5,
+          "ties": 0,
+          "pf": 825.04,
+          "pa": 805.56
         },
         "jonsung": {
-          "wins": 4,
+          "wins": 5,
           "losses": 2,
-          "ties": 1,
-          "pf": 753.3,
-          "pa": 691.26
+          "ties": 0,
+          "pf": 862.36,
+          "pa": 765.32
         },
         "ClickToWiniPad": {
           "wins": 0,
@@ -179723,11 +179723,11 @@ window.__STATIC_DATA__ = {
           "pa": 150.02
         },
         "sallyyoon84": {
-          "wins": 4,
+          "wins": 5,
           "losses": 5,
-          "ties": 1,
-          "pf": 1049.32,
-          "pa": 1045.14
+          "ties": 0,
+          "pf": 1167.38,
+          "pa": 1157.24
         },
         "aaaaaronoraaaaa": {
           "wins": 1,
@@ -179737,25 +179737,25 @@ window.__STATIC_DATA__ = {
           "pa": 127.04
         },
         "spiffster": {
-          "wins": 3,
+          "wins": 4,
           "losses": 3,
-          "ties": 1,
-          "pf": 775.08,
-          "pa": 739.94
+          "ties": 0,
+          "pf": 861.18,
+          "pa": 818.68
         },
-        "edgxrjiang": {
+        "edj11102024": {
           "wins": 3,
-          "losses": 4,
-          "ties": 1,
-          "pf": 844.74,
-          "pa": 841.28
+          "losses": 5,
+          "ties": 0,
+          "pf": 962.98,
+          "pa": 970.9
         },
         "sathwikn": {
-          "wins": 3,
+          "wins": 4,
           "losses": 3,
-          "ties": 1,
-          "pf": 706.28,
-          "pa": 674.86
+          "ties": 0,
+          "pf": 830.74,
+          "pa": 762.86
         },
         "HoosierDan15": {
           "wins": 1,
@@ -179766,17 +179766,17 @@ window.__STATIC_DATA__ = {
         },
         "IconicJH": {
           "wins": 3,
-          "losses": 3,
-          "ties": 2,
-          "pf": 608.24,
-          "pa": 674.8
+          "losses": 5,
+          "ties": 0,
+          "pf": 782.06,
+          "pa": 934.66
         },
         "eikichii952": {
           "wins": 2,
-          "losses": 1,
-          "ties": 1,
-          "pf": 359.78,
-          "pa": 344.18
+          "losses": 2,
+          "ties": 0,
+          "pf": 439.44,
+          "pa": 443.18
         },
         "Unknown": {
           "wins": 1,
@@ -179850,7 +179850,7 @@ window.__STATIC_DATA__ = {
           "pf": 399.04,
           "pa": 443.78
         },
-        "edgxrjiang": {
+        "edj11102024": {
           "wins": 1,
           "losses": 3,
           "ties": 0,
@@ -179908,7 +179908,7 @@ window.__STATIC_DATA__ = {
           "pf": 183.16,
           "pa": 311.18
         },
-        "edgxrjiang": {
+        "edj11102024": {
           "wins": 0,
           "losses": 1,
           "ties": 0,
@@ -179966,33 +179966,33 @@ window.__STATIC_DATA__ = {
         }
       },
       "sathwikn": {
-        "edgxrjiang": {
+        "edj11102024": {
           "wins": 3,
-          "losses": 3,
-          "ties": 2,
-          "pf": 695.72,
-          "pa": 620.48
+          "losses": 5,
+          "ties": 0,
+          "pf": 866.68,
+          "pa": 831.16
         },
         "sallyyoon84": {
           "wins": 3,
-          "losses": 5,
-          "ties": 2,
-          "pf": 798.28,
-          "pa": 860.4
+          "losses": 7,
+          "ties": 0,
+          "pf": 971.36,
+          "pa": 1109.96
         },
         "danseung": {
           "wins": 3,
-          "losses": 3,
-          "ties": 1,
-          "pf": 674.86,
-          "pa": 706.28
+          "losses": 4,
+          "ties": 0,
+          "pf": 762.86,
+          "pa": 830.74
         },
         "andyxia124": {
           "wins": 6,
-          "losses": 1,
-          "ties": 1,
-          "pf": 961.7,
-          "pa": 695.68
+          "losses": 2,
+          "ties": 0,
+          "pf": 1075.98,
+          "pa": 815.18
         },
         "HoosierDan15": {
           "wins": 1,
@@ -180003,24 +180003,24 @@ window.__STATIC_DATA__ = {
         },
         "jonsung": {
           "wins": 1,
-          "losses": 5,
-          "ties": 1,
-          "pf": 614.7,
-          "pa": 680.02
+          "losses": 6,
+          "ties": 0,
+          "pf": 717.48,
+          "pa": 815.38
         },
         "spiffster": {
           "wins": 2,
-          "losses": 5,
-          "ties": 2,
-          "pf": 752.94,
-          "pa": 851.16
+          "losses": 7,
+          "ties": 0,
+          "pf": 921.54,
+          "pa": 1130.76
         },
         "Pkizzle3000": {
-          "wins": 1,
+          "wins": 2,
           "losses": 4,
-          "ties": 1,
-          "pf": 458.54,
-          "pa": 531.3
+          "ties": 0,
+          "pf": 530.64,
+          "pa": 598.1
         },
         "youngli": {
           "wins": 0,
@@ -180031,31 +180031,31 @@ window.__STATIC_DATA__ = {
         },
         "Paul_Yoon": {
           "wins": 1,
-          "losses": 5,
-          "ties": 1,
-          "pf": 641.14,
-          "pa": 717.1
+          "losses": 6,
+          "ties": 0,
+          "pf": 730.54,
+          "pa": 851.08
         },
         "ddhk": {
-          "wins": 1,
+          "wins": 2,
           "losses": 4,
-          "ties": 1,
-          "pf": 487.98,
-          "pa": 639.08
+          "ties": 0,
+          "pf": 598.78,
+          "pa": 737.42
         },
         "IconicJH": {
           "wins": 2,
-          "losses": 3,
-          "ties": 1,
-          "pf": 541.54,
-          "pa": 607.74
+          "losses": 4,
+          "ties": 0,
+          "pf": 645.88,
+          "pa": 718.32
         },
         "eikichii952": {
           "wins": 1,
-          "losses": 1,
-          "ties": 1,
-          "pf": 281.04,
-          "pa": 237.06
+          "losses": 2,
+          "ties": 0,
+          "pf": 379.16,
+          "pa": 337.66
         },
         "Unknown": {
           "wins": 1,
@@ -180067,39 +180067,39 @@ window.__STATIC_DATA__ = {
       },
       "IconicJH": {
         "jonsung": {
-          "wins": 3,
+          "wins": 4,
           "losses": 2,
-          "ties": 1,
-          "pf": 506.92,
-          "pa": 528.06
+          "ties": 0,
+          "pf": 636.66,
+          "pa": 647.64
         },
         "ddhk": {
           "wins": 2,
-          "losses": 5,
-          "ties": 1,
-          "pf": 829.96,
-          "pa": 932.6
+          "losses": 6,
+          "ties": 0,
+          "pf": 934.26,
+          "pa": 1055.04
         },
         "Pkizzle3000": {
-          "wins": 5,
+          "wins": 6,
           "losses": 1,
-          "ties": 1,
-          "pf": 742.16,
-          "pa": 641.58
+          "ties": 0,
+          "pf": 872.38,
+          "pa": 691.18
         },
         "Paul_Yoon": {
           "wins": 3,
-          "losses": 1,
-          "ties": 1,
-          "pf": 472.02,
-          "pa": 494.38
+          "losses": 2,
+          "ties": 0,
+          "pf": 581.8,
+          "pa": 616.0
         },
-        "edgxrjiang": {
-          "wins": 0,
-          "losses": 3,
-          "ties": 2,
-          "pf": 314.24,
-          "pa": 400.68
+        "edj11102024": {
+          "wins": 1,
+          "losses": 4,
+          "ties": 0,
+          "pf": 587.56,
+          "pa": 663.94
         },
         "youngli": {
           "wins": 1,
@@ -180110,38 +180110,38 @@ window.__STATIC_DATA__ = {
         },
         "andyxia124": {
           "wins": 2,
-          "losses": 2,
-          "ties": 1,
-          "pf": 422.36,
-          "pa": 375.12
+          "losses": 3,
+          "ties": 0,
+          "pf": 545.66,
+          "pa": 499.6
         },
         "sallyyoon84": {
-          "wins": 3,
-          "losses": 3,
-          "ties": 2,
-          "pf": 719.32,
-          "pa": 621.48
+          "wins": 4,
+          "losses": 4,
+          "ties": 0,
+          "pf": 949.4,
+          "pa": 871.88
         },
         "danseung": {
-          "wins": 3,
+          "wins": 5,
           "losses": 3,
-          "ties": 2,
-          "pf": 674.8,
-          "pa": 608.24
+          "ties": 0,
+          "pf": 934.66,
+          "pa": 782.06
         },
         "spiffster": {
-          "wins": 1,
+          "wins": 2,
           "losses": 4,
-          "ties": 1,
-          "pf": 486.48,
-          "pa": 552.48
+          "ties": 0,
+          "pf": 602.34,
+          "pa": 660.82
         },
         "sathwikn": {
-          "wins": 3,
+          "wins": 4,
           "losses": 2,
-          "ties": 1,
-          "pf": 607.74,
-          "pa": 541.54
+          "ties": 0,
+          "pf": 718.32,
+          "pa": 645.88
         },
         "Unknown": {
           "wins": 1,
@@ -180152,10 +180152,10 @@ window.__STATIC_DATA__ = {
         },
         "eikichii952": {
           "wins": 1,
-          "losses": 1,
-          "ties": 1,
-          "pf": 235.46,
-          "pa": 200.58
+          "losses": 2,
+          "ties": 0,
+          "pf": 348.78,
+          "pa": 331.38
         }
       },
       "Unknown": {
@@ -180239,60 +180239,60 @@ window.__STATIC_DATA__ = {
       },
       "eikichii952": {
         "danseung": {
-          "wins": 1,
+          "wins": 2,
           "losses": 2,
-          "ties": 1,
-          "pf": 344.18,
-          "pa": 359.78
+          "ties": 0,
+          "pf": 443.18,
+          "pa": 439.44
         },
         "ddhk": {
-          "wins": 2,
-          "losses": 1,
-          "ties": 2,
-          "pf": 364.42,
-          "pa": 323.64
+          "wins": 3,
+          "losses": 2,
+          "ties": 0,
+          "pf": 587.22,
+          "pa": 516.88
         },
         "Pkizzle3000": {
-          "wins": 2,
+          "wins": 3,
           "losses": 1,
-          "ties": 1,
-          "pf": 310.98,
-          "pa": 293.16
+          "ties": 0,
+          "pf": 408.36,
+          "pa": 386.92
         },
         "sallyyoon84": {
           "wins": 1,
-          "losses": 1,
-          "ties": 1,
-          "pf": 216.88,
-          "pa": 219.88
+          "losses": 2,
+          "ties": 0,
+          "pf": 288.42,
+          "pa": 363.54
         },
         "sathwikn": {
-          "wins": 1,
+          "wins": 2,
           "losses": 1,
-          "ties": 1,
-          "pf": 237.06,
-          "pa": 281.04
+          "ties": 0,
+          "pf": 337.66,
+          "pa": 379.16
         },
         "Paul_Yoon": {
-          "wins": 2,
-          "losses": 0,
-          "ties": 2,
-          "pf": 232.52,
-          "pa": 201.56
+          "wins": 3,
+          "losses": 1,
+          "ties": 0,
+          "pf": 465.82,
+          "pa": 487.52
         },
         "jonsung": {
-          "wins": 0,
+          "wins": 2,
           "losses": 3,
-          "ties": 2,
-          "pf": 263.36,
-          "pa": 308.8
+          "ties": 0,
+          "pf": 541.86,
+          "pa": 495.34
         },
         "andyxia124": {
-          "wins": 1,
+          "wins": 2,
           "losses": 2,
-          "ties": 1,
-          "pf": 363.22,
-          "pa": 396.84
+          "ties": 0,
+          "pf": 506.54,
+          "pa": 515.02
         },
         "Unknown": {
           "wins": 1,
@@ -180302,25 +180302,25 @@ window.__STATIC_DATA__ = {
           "pa": 100.26
         },
         "spiffster": {
-          "wins": 1,
+          "wins": 2,
           "losses": 2,
-          "ties": 1,
-          "pf": 275.62,
-          "pa": 305.96
+          "ties": 0,
+          "pf": 381.58,
+          "pa": 400.66
         },
         "IconicJH": {
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "pf": 331.38,
+          "pa": 348.78
+        },
+        "edj11102024": {
           "wins": 1,
           "losses": 1,
-          "ties": 1,
-          "pf": 200.58,
-          "pa": 235.46
-        },
-        "edgxrjiang": {
-          "wins": 1,
-          "losses": 0,
-          "ties": 1,
-          "pf": 122.54,
-          "pa": 81.14
+          "ties": 0,
+          "pf": 251.4,
+          "pa": 231.7
         }
       }
     }
@@ -180548,7 +180548,7 @@ window.__STATIC_DATA__ = {
           "rank": 2
         },
         {
-          "name": "edgxrjiang",
+          "name": "edj11102024",
           "wins": 10,
           "losses": 3,
           "pf": 1605.62,
@@ -180643,8 +180643,8 @@ window.__STATIC_DATA__ = {
           "match": 2,
           "round": 1,
           "team1": "spiffster",
-          "team2": "edgxrjiang",
-          "winner": "edgxrjiang",
+          "team2": "edj11102024",
+          "winner": "edj11102024",
           "loser": "spiffster",
           "team1_pts": 106.96,
           "team2_pts": 154.92
@@ -180663,9 +180663,9 @@ window.__STATIC_DATA__ = {
           "match": 4,
           "round": 2,
           "team1": "ddhk",
-          "team2": "edgxrjiang",
+          "team2": "edj11102024",
           "winner": "ddhk",
-          "loser": "edgxrjiang",
+          "loser": "edj11102024",
           "team1_pts": 156.8,
           "team2_pts": 136.42
         },
@@ -180695,8 +180695,8 @@ window.__STATIC_DATA__ = {
           "match": 7,
           "round": 3,
           "team1": "aaaaaronoraaaaa",
-          "team2": "edgxrjiang",
-          "winner": "edgxrjiang",
+          "team2": "edj11102024",
+          "winner": "edj11102024",
           "loser": "aaaaaronoraaaaa",
           "team1_pts": 138.04,
           "team2_pts": 147.72,
@@ -180831,7 +180831,7 @@ window.__STATIC_DATA__ = {
           "rank": 6
         },
         {
-          "name": "edgxrjiang",
+          "name": "edj11102024",
           "wins": 7,
           "losses": 7,
           "pf": 1474.94,
@@ -180978,9 +180978,9 @@ window.__STATIC_DATA__ = {
         {
           "match": 3,
           "round": 2,
-          "team1": "edgxrjiang",
+          "team1": "edj11102024",
           "team2": "danseung",
-          "winner": "edgxrjiang",
+          "winner": "edj11102024",
           "loser": "danseung",
           "team1_pts": 119.4,
           "team2_pts": 104.02
@@ -181009,10 +181009,10 @@ window.__STATIC_DATA__ = {
         {
           "match": 6,
           "round": 3,
-          "team1": "edgxrjiang",
+          "team1": "edj11102024",
           "team2": "spiffster",
           "winner": "spiffster",
-          "loser": "edgxrjiang",
+          "loser": "edj11102024",
           "team1_pts": 131.94,
           "team2_pts": 141.94,
           "place": 1
@@ -181050,7 +181050,7 @@ window.__STATIC_DATA__ = {
           "rank": 2
         },
         {
-          "name": "edgxrjiang",
+          "name": "edj11102024",
           "wins": 9,
           "losses": 5,
           "pf": 1668.34,
@@ -181145,9 +181145,9 @@ window.__STATIC_DATA__ = {
           "match": 2,
           "round": 1,
           "team1": "IconicJH",
-          "team2": "edgxrjiang",
+          "team2": "edj11102024",
           "winner": "IconicJH",
-          "loser": "edgxrjiang",
+          "loser": "edj11102024",
           "team1_pts": 118.54,
           "team2_pts": 90.22
         },
@@ -181175,9 +181175,9 @@ window.__STATIC_DATA__ = {
           "match": 5,
           "round": 2,
           "team1": "sallyyoon84",
-          "team2": "edgxrjiang",
+          "team2": "edj11102024",
           "winner": "sallyyoon84",
-          "loser": "edgxrjiang",
+          "loser": "edj11102024",
           "team1_pts": 133.84,
           "team2_pts": 93.0,
           "place": 5
@@ -181365,7 +181365,7 @@ window.__STATIC_DATA__ = {
           "rank": 10
         },
         {
-          "name": "edgxrjiang",
+          "name": "edj11102024",
           "wins": 4,
           "losses": 10,
           "pf": 1338.22,
@@ -181461,9 +181461,9 @@ window.__STATIC_DATA__ = {
           "match": 1,
           "round": 1,
           "team1": "IconicJH",
-          "team2": "edgxrjiang",
+          "team2": "edj11102024",
           "winner": "IconicJH",
-          "loser": "edgxrjiang",
+          "loser": "edj11102024",
           "team1_pts": 162.34,
           "team2_pts": 74.6
         },
@@ -181500,10 +181500,10 @@ window.__STATIC_DATA__ = {
         {
           "match": 5,
           "round": 2,
-          "team1": "edgxrjiang",
+          "team1": "edj11102024",
           "team2": "jonsung",
           "winner": "jonsung",
-          "loser": "edgxrjiang",
+          "loser": "edj11102024",
           "team1_pts": 114.78,
           "team2_pts": 155.52,
           "place": 5
@@ -181819,7 +181819,7 @@ window.__STATIC_DATA__ = {
           "rank": 4
         },
         {
-          "name": "edgxrjiang",
+          "name": "edj11102024",
           "wins": 8,
           "losses": 6,
           "pf": 1574.32,
@@ -181888,9 +181888,9 @@ window.__STATIC_DATA__ = {
           "match": 1,
           "round": 1,
           "team1": "IconicJH",
-          "team2": "edgxrjiang",
+          "team2": "edj11102024",
           "winner": "IconicJH",
-          "loser": "edgxrjiang",
+          "loser": "edj11102024",
           "team1_pts": 145.1,
           "team2_pts": 110.86
         },
@@ -181927,9 +181927,9 @@ window.__STATIC_DATA__ = {
         {
           "match": 5,
           "round": 2,
-          "team1": "edgxrjiang",
+          "team1": "edj11102024",
           "team2": "eikichii952",
-          "winner": "edgxrjiang",
+          "winner": "edj11102024",
           "loser": "eikichii952",
           "team1_pts": 130.6,
           "team2_pts": 124.4,
@@ -182533,7 +182533,44 @@ window.__STATIC_DATA__ = {
     "Kaytron Allen": "13405",
     "Juwan Johnson": "7002",
     "AJ Barner": "11603",
-    "Pat Bryant": "12492"
+    "Pat Bryant": "12492",
+    "Ollie Gordon II": "12495",
+    "Luther Burden III": "12519",
+    "Kyle Pitts Sr.": "7553",
+    "James Cook III": "8138",
+    "KC Concepcion Jr.": "13298",
+    "Raheim Sanders": "12472",
+    "Terrance Ferguson": "12487",
+    "Harold Fannin Jr.": "12506",
+    "Spencer Shrader": "12185",
+    "Cam Ward": "12522",
+    "Reggie Virgil": "13297",
+    "Tommy Tremble": "7694",
+    "Marvin Harrison Jr.": "11628",
+    "Josh Williams": "12787",
+    "Cade Otton": "8111",
+    "Xavier Restrepo": "12520",
+    "Omar Cooper Jr.": "13276",
+    "Antonio Williams": "13301",
+    "Xavier Hutchinson": "10218",
+    "Emanuel Wilson": "11435",
+    "Corey Kiner": "12491",
+    "Shedeur Sanders": "12524",
+    "Deebo Samuel Sr.": "5872",
+    "Travis Etienne Jr.": "7543",
+    "Brian Robinson Jr.": "8154",
+    "Cairo Santos": "2020",
+    "Aaron Jones Sr.": "4199",
+    "Tutu Atwell": "7562",
+    "Sean Tucker": "9506",
+    "Konata Mumpfield": "12718",
+    "Seth McGowan": "13424",
+    "Harrison Wallace III": "13670",
+    "Audric Estime": "11579",
+    "Jawhar Jordan": "11588",
+    "Gunnar Helm": "12502",
+    "Ted Hurst III": "13317",
+    "Kenneth Walker III": "8151"
   },
   "keepers": {
     "2026": {
@@ -182771,7 +182808,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 3
         }
       ],
-      "edgxrjiang": [
+      "edj11102024": [
         {
           "player_id": "11584",
           "name": "Bucky Irving",
@@ -182860,7 +182897,7 @@ window.__STATIC_DATA__ = {
       "sathwikn": [],
       "jonsung": [],
       "spiffster": [],
-      "edgxrjiang": [],
+      "edj11102024": [],
       "danseung": [],
       "eikichii952": []
     },
@@ -183218,7 +183255,7 @@ window.__STATIC_DATA__ = {
           "years_exp": 13
         }
       ],
-      "edgxrjiang": [],
+      "edj11102024": [],
       "danseung": [
         {
           "player_id": "4988",
@@ -255336,5 +255373,23 @@ window.__STATIC_DATA__ = {
         "adp": 551.0
       }
     }
-  }
+  },
+  "years": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+  ],
+  "completed_years": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+  ],
+  "finished_week": 15
 };

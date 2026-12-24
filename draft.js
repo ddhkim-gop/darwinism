@@ -1,5 +1,5 @@
-import { api } from "./dataService.js?v=202612240824";
-import { renderNav } from "./components/nav.js?v=202612240824";
+import { api, COMPLETED, CURRENT, SEASONS_DESC, yearOptions } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
 const PLAYER_PROFILES = {
   // 2026
@@ -65,7 +65,7 @@ const PLAYER_PROFILES = {
 const PICK_BG = { QB:"#fda4af", RB:"#86efac", WR:"#93c5fd", TE:"#fdba74", K:"#c4b5fd", DEF:"#94a3b8" };
 const PICK_FG = { QB:"#e74c82", RB:"#16a34a", WR:"#2563eb", TE:"#d97706", K:"#7c3aed", DEF:"#475569" };
 
-const CURRENT_DRAFT_YEAR = "2026";
+const WRITEUPS_SINCE = "2026";   // first draft with news and write-ups on file
 const CARD_H = 72;
 const COL_W  = 130; // px per team column
 
@@ -458,15 +458,15 @@ async function renderCurrentDraftGrades(picks, year) {
     if (!el) return;
     el.innerHTML = `<div style="color:#5a6070;font-size:13px;">Grading draft…</div>`;
 
-    // News + LLM write-ups exist only for the current draft; past years grade on
+    // News + LLM write-ups exist from 2026 on; earlier years grade on
     // that season's preseason projections and use the deterministic recap().
-    const isCurrent = String(year) === CURRENT_DRAFT_YEAR;
+    const isCurrent = String(year) >= WRITEUPS_SINCE;
     const [values, keepers, nameMap, news, writeups] = await Promise.all([
         api.getPlayerValues(year).catch(() => ({})),
         api.getKeepers(year).catch(() => ({})),
         api.getPlayerNameMap().catch(() => ({})),
-        isCurrent ? fetch(`data/${year}/draft_news.json?v=202612240824`).then(r => r.ok ? r.json() : {items:[]}).catch(() => ({items:[]})) : Promise.resolve({items:[]}),
-        isCurrent ? fetch(`data/${year}/draft_writeups.json?v=202612240824`).then(r => r.ok ? r.json() : {teams:{}}).catch(() => ({teams:{}})) : Promise.resolve({teams:{}}),
+        isCurrent ? fetch(`data/${year}/draft_news.json?v=202612240122`).then(r => r.ok ? r.json() : {items:[]}).catch(() => ({items:[]})) : Promise.resolve({items:[]}),
+        isCurrent ? fetch(`data/${year}/draft_writeups.json?v=202612240122`).then(r => r.ok ? r.json() : {teams:{}}).catch(() => ({teams:{}})) : Promise.resolve({teams:{}}),
     ]);
 
     const normNm = s => (s || "").toLowerCase().replace(/[^a-z]/g, "");
@@ -801,12 +801,12 @@ async function renderDraftAnalysis(picks, year) {
 
     const isStartup = year === "2020";
     const revisitYear = parseInt(year) + 2;
-    const canRevisit = revisitYear <= 2026;
+    const canRevisit = revisitYear <= +CURRENT;
     const totalTeams = 12;
 
     // Get current rosters for retention check + positional depth
     let rosters = [];
-    try { rosters = await api.getRosters("2026"); } catch {}
+    try { rosters = await api.getRosters(CURRENT); } catch {}
     const rosterByOwner = {};
     const rosterDepth = {}; // team → {QB:n, RB:n, WR:n, TE:n}
     (rosters||[]).forEach(r => {
@@ -1057,7 +1057,7 @@ async function load(year) {
         (picks||[]).forEach(p => { p.season = year; });
 
         // Load player stats for this year if available (completed seasons)
-        if (["2020","2021","2022","2023","2024","2025"].includes(year)) {
+        if (COMPLETED.includes(year)) {
             const [stats, nameMap] = await Promise.all([
                 api.getPlayerStats(year).catch(()=>({})),
                 api.getPlayerNameMap().catch(()=>({})),
@@ -1088,18 +1088,11 @@ document.addEventListener("DOMContentLoaded", async () => {
     try { leagueUsers     = await api.getLeagueUsers()  || []; } catch { leagueUsers = []; }
 
     const select = document.getElementById("yearSelect");
+    const drafted = await Promise.all(SEASONS_DESC.map(y => api.getDraft(y)));   // a season shows up once its draft is held
+    select.innerHTML = yearOptions(SEASONS_DESC.filter((_, i) => drafted[i].length));
     const validYears = new Set(Array.from(select.options).map(o => o.value));
     const hashYear = location.hash.replace("#", "");
-    if (validYears.has(hashYear)) {
-        select.value = hashYear;
-    } else {
-        // Default to the latest season that actually has draft data
-        // (options are ordered newest→oldest), so pre-draft years are skipped.
-        for (const opt of select.options) {
-            const picks = await api.getDraft(opt.value).catch(() => []);
-            if (picks && picks.length) { select.value = opt.value; break; }
-        }
-    }
+    if (validYears.has(hashYear)) select.value = hashYear;
 
     load(select.value);
     select.addEventListener("change", () => {

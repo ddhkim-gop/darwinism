@@ -1,5 +1,5 @@
-import { api } from "./dataService.js?v=202612240824";
-import { renderNav } from "./components/nav.js?v=202612240824";
+import { api, COMPLETED, CURRENT } from "./dataService.js?v=202612240122";
+import { renderNav } from "./components/nav.js?v=202612240122";
 
 renderNav();
 
@@ -467,7 +467,7 @@ function generateTeamRecap(teamName, year, s) {
             } else {
                 movesText += `Week ${ti.week}: sent ${ti.gave.join(", ")} to ${ti.other}`;
             }
-            if (ti.postRecord && parseInt(year) <= 2025) {
+            if (ti.postRecord && COMPLETED.includes(String(year))) {
                 movesText += ` — they went ${ti.postRecord} that deal`;
             }
             movesText += `. `;
@@ -781,12 +781,12 @@ function generateSeasonRecap(year, s) {
         </div>`).join("");
 }
 
-// ── 2026 season preview ──────────────────────────────────────────────────────
+// ── Season preview ──────────────────────────────────────────────────────
 // The season hasn't been played, so there is nothing to recap. Project it
 // instead: build each team's best lineup from Sleeper's season projections, then
 // run the real schedule 10,000 times to get records, seeds and title odds.
 
-const PREVIEW_YEAR   = "2026";
+const PREVIEW_YEAR   = COMPLETED.includes(CURRENT) ? null : CURRENT;   // none once a champion is crowned
 const REG_SEASON_END = 14;      // playoffs start week 15
 const PLAYOFF_TEAMS  = 6;
 const WEEKLY_SD      = 24;      // typical week-to-week spread of a fantasy lineup
@@ -1183,7 +1183,7 @@ let previewCache = null;
 async function render(filterYear) {
     const board = document.getElementById("sh-board");
     const years = filterYear === "all" ? allSeasons : [filterYear];
-    const wantPreview = filterYear === "all" || filterYear === PREVIEW_YEAR;
+    const wantPreview = PREVIEW_YEAR && (filterYear === "all" || filterYear === PREVIEW_YEAR);
     if (wantPreview && previewCache === null) previewCache = await previewHtml();
     const preview = wantPreview ? (previewCache || "") : "";
     board.innerHTML = preview + years.filter(y => y !== PREVIEW_YEAR).map(renderSeason).join("");
@@ -1275,7 +1275,7 @@ async function init() {
     <div class="filter-bar" style="margin-bottom:24px;">
         <select id="sh-select">
             <option value="all">All Years</option>
-            <option value="${PREVIEW_YEAR}">${PREVIEW_YEAR} (preview)</option>
+            ${PREVIEW_YEAR ? `<option value="${PREVIEW_YEAR}">${PREVIEW_YEAR} (preview)</option>` : ""}
             ${allSeasons.map(y => `<option value="${y}">${y}</option>`).join("")}
         </select>
     </div>
