@@ -16320,6 +16320,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 1
         },
         {
+          "player_id": "9225",
+          "espn_id": null,
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI",
+          "birth_date": "2002-08-30",
+          "college": "Auburn",
+          "height": "71",
+          "weight": "215",
+          "years_exp": 3,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 147
+        },
+        {
           "player_id": "9753",
           "espn_id": null,
           "name": "Zach Charbonnet",
@@ -18570,6 +18585,28 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 24, 2026 • 1:12 PM PT",
+      "transaction_id": "1441935728589160448",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "IconicJH"
+      ],
+      "added": [
+        {
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "team": "PHI"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
