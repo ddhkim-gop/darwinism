@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50876874/jake-elliott-puts-eagles-ahead-fg-rain",
+      "player": "Jake Elliott",
+      "meta": "K \u00b7 PHI",
+      "date": "2026-12-25",
+      "author": "ESPN",
+      "text": "Jake Elliott puts Eagles ahead with FG in the rain",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873140",
+      "game_id": "401873140",
+      "game_time": "Q4 4:12",
+      "play_key": "401873140:4018731403720",
+      "played_at": "2026-12-25T03:54:50Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1225/7f0b4009-51f1-4bd7-be73-3a9969d156c2/7f0b4009-51f1-4bd7-be73-3a9969d156c2.jpg",
+      "published": "2026-12-25T04:02:03Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/7f0b4009-51f1-4bd7-be73-3a9969d156c2/7f0b4009-51f1-4bd7-be73-3a9969d156c2.mp4"
+    },
+    {
       "url": "https://x.com/Broncos/status/2134779493760008593",
       "player": "Pat Bryant",
       "meta": "WR \u00b7 DEN",
