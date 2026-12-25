@@ -15171,6 +15171,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 40
         },
         {
+          "player_id": "13293",
+          "espn_id": null,
+          "name": "Ja'Kobi Lane",
+          "position": "WR",
+          "team": "BAL",
+          "birth_date": "2004-05-05",
+          "college": "USC",
+          "height": "76",
+          "weight": "205",
+          "years_exp": 0,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 147
+        },
+        {
           "player_id": "13337",
           "espn_id": null,
           "name": "Emmett Johnson",
@@ -18585,6 +18600,28 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 25, 2026 • 1:09 PM PT",
+      "transaction_id": "1442297151756435461",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Ja'Kobi Lane",
+          "position": "WR",
+          "team": "BAL"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
