@@ -16767,6 +16767,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 15
         },
         {
+          "player_id": "13346",
+          "espn_id": null,
+          "name": "Denzel Boston",
+          "position": "WR",
+          "team": "CLE",
+          "birth_date": "2003-12-06",
+          "college": "Washington",
+          "height": "76",
+          "weight": "215",
+          "years_exp": 0,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 153
+        },
+        {
           "player_id": "2747",
           "espn_id": 2473037,
           "name": "Jason Myers",
@@ -16795,21 +16810,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 456
-        },
-        {
-          "player_id": "5045",
-          "espn_id": 3128429,
-          "name": "Courtland Sutton",
-          "position": "WR",
-          "team": "DEN",
-          "birth_date": "1995-10-10",
-          "college": "SMU",
-          "height": "76",
-          "weight": "216",
-          "years_exp": 8,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 72
         },
         {
           "player_id": "6803",
@@ -18585,6 +18585,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 25, 2026 • 9:52 AM PT",
+      "transaction_id": "1442247594230185984",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "sathwikn"
+      ],
+      "added": [
+        {
+          "name": "Denzel Boston",
+          "position": "WR",
+          "team": "CLE"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Courtland Sutton",
+          "position": "WR",
+          "team": "DEN"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
