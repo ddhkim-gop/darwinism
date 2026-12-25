@@ -768,7 +768,6 @@ https://www.youtube.com/shorts/FYy9SNkRrNw
 https://www.youtube.com/shorts/FvdjEnK4yjM
 https://www.youtube.com/shorts/GG-2cJYLJDo
 https://www.youtube.com/shorts/Gc4qVPuQmMI
-https://www.youtube.com/shorts/Gvj64xbF07I
 https://www.youtube.com/shorts/HFOYyCwxgRc
 https://www.youtube.com/shorts/HSXOJ_dTAhU
 https://www.youtube.com/shorts/HYcKAETiis0
@@ -857,6 +856,7 @@ https://www.youtube.com/shorts/d5pJV4RQp9I
 https://www.youtube.com/shorts/eo8dAERJs2o
 https://www.youtube.com/shorts/es2ONNQ820o
 https://www.youtube.com/shorts/ev2ygWMgY1Q
+https://www.youtube.com/shorts/fHW7kZYY40Y
 https://www.youtube.com/shorts/fWV7VOTJXyQ
 https://www.youtube.com/shorts/fWgfJ3FUUQI
 https://www.youtube.com/shorts/fXlIOnvWkjg
@@ -1150,7 +1150,6 @@ https://x.com/NFL/status/2133760023079899281
 https://x.com/NFL/status/2133760416157462861
 https://x.com/NFL/status/2134434356039139710
 https://x.com/NFL/status/2134434733799125268
-https://x.com/NFL/status/2134443340754235859
 https://x.com/NFL/status/2134453106197029020
 https://x.com/NFL/status/2134459706865557816
 https://x.com/NFL/status/2134460011963465904
@@ -1224,6 +1223,7 @@ https://x.com/NFL/status/2134873250912162133
 https://x.com/NFL/status/2135154373210599715
 https://x.com/NFL/status/2135188770379174279
 https://x.com/NFL/status/2135194257719972238
+https://x.com/NFL/status/2135234787577332093
 https://x.com/NFL/status/2136250424428757025
 https://x.com/NFL/status/2136263636851265797
 https://x.com/NFL/status/2136281754323546294
@@ -1314,6 +1314,7 @@ https://x.com/NFLonFOX/status/2134730396529004570
 https://x.com/NFLonFOX/status/2134777069980815647
 https://x.com/NFLonFOX/status/2134778048121860196
 https://x.com/NFLonFOX/status/2134791076766490914
+https://x.com/NFLonFOX/status/2136586948815028401
 https://x.com/Nate_Tice/status/2095691914121265331
 https://x.com/NotJustFootball/status/2095953794605645913
 https://x.com/OwenGregorian/status/2096200858102813005
