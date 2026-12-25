@@ -17154,6 +17154,36 @@ window.__STATIC_DATA__ = {
           "search_rank": 81
         },
         {
+          "player_id": "11564",
+          "espn_id": null,
+          "name": "Drake Maye",
+          "position": "QB",
+          "team": "NE",
+          "birth_date": "2002-08-30",
+          "college": "North Carolina",
+          "height": "76",
+          "weight": "225",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": "Out",
+          "search_rank": 11
+        },
+        {
+          "player_id": "11631",
+          "espn_id": null,
+          "name": "Brian Thomas Jr.",
+          "position": "WR",
+          "team": "JAX",
+          "birth_date": "2002-10-08",
+          "college": "LSU",
+          "height": "74",
+          "weight": "209",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 75
+        },
+        {
           "player_id": "12499",
           "espn_id": null,
           "name": "Elic Ayomanor",
@@ -17229,21 +17259,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 60
         },
         {
-          "player_id": "4039",
-          "espn_id": 2977187,
-          "name": "Cooper Kupp",
-          "position": "WR",
-          "team": "SEA",
-          "birth_date": "1993-06-15",
-          "college": "Eastern Washington",
-          "height": "73",
-          "weight": "205",
-          "years_exp": 9,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 196
-        },
-        {
           "player_id": "4199",
           "espn_id": 3042519,
           "name": "Aaron Jones Sr.",
@@ -17302,21 +17317,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 396
-        },
-        {
-          "player_id": "7562",
-          "espn_id": null,
-          "name": "Tutu Atwell",
-          "position": "WR",
-          "team": "LAR",
-          "birth_date": "1999-10-07",
-          "college": "Louisville",
-          "height": "69",
-          "weight": "165",
-          "years_exp": 5,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 691
         },
         {
           "player_id": "7569",
@@ -18600,6 +18600,62 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 25, 2026 • 2:49 PM PT",
+      "transaction_id": "1442322447050235904",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "spiffster"
+      ],
+      "added": [
+        {
+          "name": "Brian Thomas Jr.",
+          "position": "WR",
+          "team": "JAX"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Tutu Atwell",
+          "position": "WR",
+          "team": "LAR"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 25, 2026 • 2:49 PM PT",
+      "transaction_id": "1442322296470528000",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "spiffster"
+      ],
+      "added": [
+        {
+          "name": "Drake Maye",
+          "position": "QB",
+          "team": "NE"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Cooper Kupp",
+          "position": "WR",
+          "team": "SEA"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
@@ -182672,7 +182728,8 @@ window.__STATIC_DATA__ = {
     "Jawhar Jordan": "11588",
     "Gunnar Helm": "12502",
     "Ted Hurst III": "13317",
-    "Kenneth Walker III": "8151"
+    "Kenneth Walker III": "8151",
+    "Brian Thomas Jr.": "11631"
   },
   "keepers": {
     "2026": {
