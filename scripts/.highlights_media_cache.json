@@ -11740,6 +11740,11 @@
   "published": "2026-10-08T20:58:55Z",
   "youtube": "bOeGrQHNgqA"
  },
+ "https://www.youtube.com/shorts/bQUJ8-0B-LM": {
+  "poster": "https://i.ytimg.com/vi/bQUJ8-0B-LM/hqdefault.jpg",
+  "published": "2026-12-26T01:36:54Z",
+  "youtube": "bQUJ8-0B-LM"
+ },
  "https://www.youtube.com/shorts/bR2lC_iRYb4": {
   "poster": "https://i.ytimg.com/vi/bR2lC_iRYb4/hqdefault.jpg",
   "published": "2026-09-25T15:14:28Z",
@@ -12525,6 +12530,11 @@
   "poster": "https://i.ytimg.com/vi/hFq1DmgUc7w/hqdefault.jpg",
   "published": "2026-12-06T20:05:18Z",
   "youtube": "hFq1DmgUc7w"
+ },
+ "https://www.youtube.com/shorts/hHOa9AHAOrg": {
+  "poster": "https://i.ytimg.com/vi/hHOa9AHAOrg/hqdefault.jpg",
+  "published": "2026-12-26T03:16:20Z",
+  "youtube": "hHOa9AHAOrg"
  },
  "https://www.youtube.com/shorts/hI9QFd5gaA0": {
   "poster": "https://i.ytimg.com/vi/hI9QFd5gaA0/hqdefault.jpg",
@@ -25128,6 +25138,11 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2136651318798548992/img/w3CVdqTEiOllZ5GO.jpg",
   "published": "2026-12-26T02:32:54Z",
   "video": "https://video.twimg.com/amplify_video/2136651318798548992/vid/avc1/1920x1080/vkKmG-v5C3enFNdq.mp4"
+ },
+ "https://x.com/NFL/status/2136674426553008253": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2136674336186748929/img/FIc3oR_l3KPQzp31.jpg",
+  "published": "2026-12-26T04:04:15Z",
+  "video": "https://video.twimg.com/amplify_video/2136674336186748929/vid/avc1/1920x1080/s5YRaVQ_bv0dUgBj.mp4"
  },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",
