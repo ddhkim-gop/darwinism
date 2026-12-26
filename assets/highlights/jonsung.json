@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50880702/bo-nix-delivers-go-ahead-td-pat-bryant",
+      "player": "Pat Bryant",
+      "meta": "WR \u00b7 DEN",
+      "date": "2026-12-26",
+      "author": "ESPN",
+      "text": "Bo Nix delivers a go-ahead TD to Pat Bryant",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873142",
+      "game_id": "401873142",
+      "game_time": "Q4 10:40",
+      "play_key": "401873142:4018731423408",
+      "played_at": "2026-12-26T00:01:16Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/3f36778871994e48aa700acb4000484a1161/3f36778871994e48aa700acb4000484a1161.jpg",
+      "published": "2026-12-26T00:11:26Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1226/3f367788-7199-4e48-aa70-0acb4000484a/3f367788-7199-4e48-aa70-0acb4000484a.mp4"
+    },
+    {
       "url": "https://x.com/ChicagoBears/status/2136559946858696950",
       "player": "D'Andre Swift",
       "meta": "RB \u00b7 CHI",
@@ -63,27 +82,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1224/7f0b400951f14bd7be733a9969d156c21420/7f0b400951f14bd7be733a9969d156c21420.jpg",
       "published": "2026-12-25T04:02:03Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/7f0b4009-51f1-4bd7-be73-3a9969d156c2/7f0b4009-51f1-4bd7-be73-3a9969d156c2.mp4"
-    },
-    {
-      "url": "https://x.com/Broncos/status/2134779493760008593",
-      "player": "Pat Bryant",
-      "meta": "WR \u00b7 DEN",
-      "date": "2026-12-20",
-      "author": "Broncos",
-      "text": "That's a TD\u203c\ufe0f\n\n#ProBowlVote + @PatBryant",
-      "verified": true,
-      "faves": 1173,
-      "secs": 18,
-      "game_id": "401873137",
-      "game_time": "Q2 3:46",
-      "play_key": "401873137:4018731371719",
-      "played_at": "2026-12-20T22:31:21Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2134778893597081600/img/BlaqsBqWcfoc7HCG.jpg",
-      "published": "2026-12-20T22:34:28Z",
-      "video": "https://video.twimg.com/amplify_video/2134778893597081600/vid/avc1/1920x1080/-kPOAB2lORv8KF5S.mp4",
-      "author_name": "Denver Broncos",
-      "avatar": "",
-      "author_verified": true
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50840160/jayden-daniels-puts-commanders-ahead-21-yard-td-pass-antonio-williams",
