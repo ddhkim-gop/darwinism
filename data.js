@@ -17922,6 +17922,21 @@ window.__STATIC_DATA__ = {
       "roster_id": 12,
       "players": [
         {
+          "player_id": "11655",
+          "espn_id": null,
+          "name": "Tyrone Tracy Jr.",
+          "position": "RB",
+          "team": "NYG",
+          "birth_date": "1999-11-23",
+          "college": "Purdue",
+          "height": "71",
+          "weight": "210",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 110
+        },
+        {
           "player_id": "11792",
           "espn_id": null,
           "name": "Will Reichard",
@@ -18085,21 +18100,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 52
-        },
-        {
-          "player_id": "9482",
-          "espn_id": null,
-          "name": "Michael Mayer",
-          "position": "TE",
-          "team": "LV",
-          "birth_date": "2001-07-06",
-          "college": "Notre Dame",
-          "height": "76",
-          "weight": "256",
-          "years_exp": 3,
-          "status": "Active",
-          "injury_status": "Questionable",
-          "search_rank": 418
         },
         {
           "player_id": "9487",
@@ -18615,6 +18615,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 25, 2026 • 4:50 PM PT",
+      "transaction_id": "1442352745049772032",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "eikichii952"
+      ],
+      "added": [
+        {
+          "name": "Tyrone Tracy Jr.",
+          "position": "RB",
+          "team": "NYG"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Michael Mayer",
+          "position": "TE",
+          "team": "LV"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
@@ -182766,7 +182794,8 @@ window.__STATIC_DATA__ = {
     "Gunnar Helm": "12502",
     "Ted Hurst III": "13317",
     "Kenneth Walker III": "8151",
-    "Brian Thomas Jr.": "11631"
+    "Brian Thomas Jr.": "11631",
+    "Tyrone Tracy Jr.": "11655"
   },
   "keepers": {
     "2026": {

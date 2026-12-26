@@ -1,5 +1,5 @@
-import { api, SEASONS_DESC, COMPLETED, CURRENT, yearOptions } from "./dataService.js?v=202612251518";
-import { renderNav } from "./components/nav.js?v=202612251518";
+import { api, SEASONS_DESC, COMPLETED, CURRENT, yearOptions } from "./dataService.js?v=202612251658";
+import { renderNav } from "./components/nav.js?v=202612251658";
 
 let standings = null;
 let transactions = null;
