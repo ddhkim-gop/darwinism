@@ -1,6 +1,6 @@
 {
   "team": "ddhk",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -166,44 +166,6 @@
       "author_name": "NFL",
       "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50814318/kaelon-black-speeds-49ers-td",
-      "player": "Kaelon Black",
-      "meta": "RB \u00b7 SF",
-      "date": "2026-12-18",
-      "author": "ESPN",
-      "text": "Kaelon Black speeds in for a 49ers TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873124",
-      "game_id": "401873124",
-      "game_time": "Q1 1:40",
-      "play_key": "401873124:401873124864",
-      "played_at": "2026-12-18T01:47:03Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/ad5e1bcd958646ed83e8713e77c22ef41270/ad5e1bcd958646ed83e8713e77c22ef41270.jpg",
-      "published": "2026-12-18T01:56:50Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/ad5e1bcd-9586-46ed-83e8-713e77c22ef4/ad5e1bcd-9586-46ed-83e8-713e77c22ef4.mp4"
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50814195/christian-mccaffrey-races-sideline-50-yard-td",
-      "player": "Christian McCaffrey",
-      "meta": "RB \u00b7 SF",
-      "date": "2026-12-18",
-      "author": "ESPN",
-      "text": "Christian McCaffrey races up sideline for 50-yard TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873124",
-      "game_id": "401873124",
-      "game_time": "Q1 10:36",
-      "play_key": "401873124:401873124331",
-      "played_at": "2026-12-18T01:27:37Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1217/e071183ba3964c16920e79e3e0dab5b31256/e071183ba3964c16920e79e3e0dab5b31256.jpg",
-      "published": "2026-12-18T01:40:13Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/e071183b-a396-4c16-920e-79e3e0dab5b3/e071183b-a396-4c16-920e-79e3e0dab5b3.mp4"
     },
     {
       "url": "https://www.espn.com/video/clip/_/id/50839263/drake-london-exits-game-concussion",
