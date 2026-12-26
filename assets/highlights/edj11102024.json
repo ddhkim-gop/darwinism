@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/RamsNFL/status/2136652080089858140",
+      "player": "Konata Mumpfield",
+      "meta": "WR \u00b7 LAR",
+      "date": "2026-12-26",
+      "author": "RamsNFL",
+      "text": "Konata with the YAC! \ud83d\udc4f\n\n\ud83d\udcfa: @NFLonFox | #ProBowlVote | @Konata_B",
+      "verified": true,
+      "faves": 133,
+      "secs": 11,
+      "game_id": "401873143",
+      "game_time": "Q2 0:33",
+      "play_key": "401873143:4018731431835",
+      "played_at": "2026-12-26T02:33:00Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2136651435924402176/img/5QxO9xmiZU1fYMbd.jpg",
+      "published": "2026-12-26T02:35:27Z",
+      "video": "https://video.twimg.com/amplify_video/2136651435924402176/vid/avc1/1920x1080/Dfa-66OKK8wR0GX1.mp4",
+      "author_name": "Los Angeles Rams",
+      "avatar": "https://pbs.twimg.com/profile_images/2135497595191738368/tcjXYMby_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/packers/status/2136540003215855893",
       "player": "Matthew Golden",
       "meta": "WR \u00b7 GB",
