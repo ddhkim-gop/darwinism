@@ -3,7 +3,7 @@
 // page (team.js) can open the same card. Pure helpers (posColor, pvLookup,
 // posRankStr, calcAgeDecimal) and page data (statsCache, transactions, YEARS)
 // are injected per open() call via ctx, since each page owns its own caches.
-import { CURRENT, yearOptions } from "./dataService.js?v=202612251754";
+import { CURRENT, yearOptions } from "./dataService.js?v=202612260836";
 
 // The last n seasons as <option>s, newest first.
 const cardYears = n => yearOptions(Array.from({ length: n }, (_, i) => String(+CURRENT - i)));
