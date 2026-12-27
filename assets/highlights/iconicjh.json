@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50888494/jacory-croskey-merritt-breaks-plane-commanders-td",
+      "player": "Jacory Croskey-Merritt",
+      "meta": "RB \u00b7 WAS",
+      "date": "2026-12-27",
+      "author": "ESPN",
+      "text": "Jacory Croskey-Merritt breaks the plane for a Commanders TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873147",
+      "game_id": "401873147",
+      "game_time": "Q3 10:46",
+      "play_key": "401873147:4018731472231",
+      "played_at": "2026-12-27T02:49:13Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/717660d1-9c73-4556-8706-1bb0ee4ebfaa/717660d1-9c73-4556-8706-1bb0ee4ebfaa.jpg",
+      "published": "2026-12-27T03:02:50Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/717660d1-9c73-4556-8706-1bb0ee4ebfaa/717660d1-9c73-4556-8706-1bb0ee4ebfaa.mp4"
+    },
+    {
       "url": "https://www.espn.com/video/clip/_/id/50876950/texans-take-late-lead-cj-stroud-clutch-td-marvin-harrison-jr",
       "player": "Marvin Harrison Jr.",
       "meta": "WR \u00b7 HOU",
