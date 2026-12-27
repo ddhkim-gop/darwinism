@@ -904,6 +904,7 @@ https://www.youtube.com/shorts/bCXIW6h_vtQ
 https://www.youtube.com/shorts/bMG4jCOCDj8
 https://www.youtube.com/shorts/bQUJ8-0B-LM
 https://www.youtube.com/shorts/bY3hSbjueho
+https://www.youtube.com/shorts/b_-kSRU9Lao
 https://www.youtube.com/shorts/btlqhocR8qk
 https://www.youtube.com/shorts/bzjTOJxltX0
 https://www.youtube.com/shorts/cKw584gM4Vo
@@ -937,7 +938,6 @@ https://www.youtube.com/shorts/heBfEmBqVJw
 https://www.youtube.com/shorts/htNt7muRUWc
 https://www.youtube.com/shorts/jabPWFLgyEQ
 https://www.youtube.com/shorts/jdCimQvXqkw
-https://www.youtube.com/shorts/jg4M0YyTl8M
 https://www.youtube.com/shorts/jpKIkCmlEQc
 https://www.youtube.com/shorts/kNz5yZe04ME
 https://www.youtube.com/shorts/kmdzDL0KqnA
@@ -945,9 +945,9 @@ https://www.youtube.com/shorts/lZTGkib6kBc
 https://www.youtube.com/shorts/lc2FLF2TpUo
 https://www.youtube.com/shorts/llw8Np8WTK8
 https://www.youtube.com/shorts/mDdl7xar1nM
-https://www.youtube.com/shorts/mGJvXlujReY
 https://www.youtube.com/shorts/mK6_zML4XW4
 https://www.youtube.com/shorts/mNfSJiIzre4
+https://www.youtube.com/shorts/my89-A-0Eqw
 https://www.youtube.com/shorts/mzPit1U9boM
 https://www.youtube.com/shorts/n2cW1PUeIrg
 https://www.youtube.com/shorts/n3dVnAz0oB8
@@ -1360,6 +1360,9 @@ https://x.com/NFL/status/2137288151345627509
 https://x.com/NFL/status/2137289259002564866
 https://x.com/NFL/status/2137289589882798349
 https://x.com/NFL/status/2137289875544302006
+https://x.com/NFL/status/2137304240729293255
+https://x.com/NFL/status/2137304789293961325
+https://x.com/NFL/status/2137310717162447190
 https://x.com/NFLTDsVideos/status/2098243863588540602
 https://x.com/NFLTDsVideos/status/2099189736858419294
 https://x.com/NFLTDsVideos/status/2099201418368262610
@@ -1503,6 +1506,7 @@ https://x.com/Titans/status/2129638695552634959
 https://x.com/Titans/status/2129653256603287660
 https://x.com/Titans/status/2129668972102521122
 https://x.com/Titans/status/2129677552394317988
+https://x.com/Titans/status/2137306289743257909
 https://x.com/TristanThomasTV/status/2095748772588314625
 https://x.com/UnderdogNFL/status/2094869543046795763
 https://x.com/UnderdogNFL/status/2095628236919021595
