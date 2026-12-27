@@ -4,6 +4,27 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://x.com/NFL/status/2137287765956132915",
+      "player": "Kaytron Allen",
+      "meta": "RB \u00b7 MIA",
+      "date": "2026-12-27",
+      "author": "NFL",
+      "text": "Kaytron Allen TD and the Dolphins are an extra point away from the lead!\n\nLACvsMIA on FOX/FOX One\nStream on @NFLPlus",
+      "verified": true,
+      "faves": 290,
+      "secs": 10,
+      "game_id": "401873150",
+      "game_time": "Q4 6:21",
+      "play_key": "401873150:4018731503581",
+      "played_at": "2026-12-27T20:40:30Z",
+      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137287654287003648/img/XMmOaScFZ6wR6V6X.jpg",
+      "published": "2026-12-27T20:41:26Z",
+      "video": "https://video.twimg.com/amplify_video/2137287654287003648/vid/avc1/1920x1080/KiMTPboTRCfW5Y02.mp4",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
+      "author_verified": true
+    },
+    {
       "url": "https://x.com/MiamiDolphins/status/2137259116523348112",
       "player": "Chris Bell",
       "meta": "WR \u00b7 MIA",

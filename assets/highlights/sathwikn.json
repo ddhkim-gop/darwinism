@@ -4,6 +4,25 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
+      "url": "https://www.espn.com/video/clip/_/id/50894143/shedeur-sanders-hits-denzel-boston-5-yard-td-pass",
+      "player": "Denzel Boston",
+      "meta": "WR \u00b7 CLE",
+      "date": "2026-12-27",
+      "author": "ESPN",
+      "text": "Live on CBS: Shedeur Sanders hits Denzel Boston for a 5-yard TD pass",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873149",
+      "game_id": "401873149",
+      "game_time": "Q4 2:12",
+      "play_key": "401873149:4018731493861",
+      "played_at": "2026-12-27T20:46:22Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31.jpg",
+      "published": "2026-12-27T21:03:11Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31.mp4"
+    },
+    {
       "url": "https://x.com/Browns/status/2137255649683575141",
       "player": "Denzel Boston",
       "meta": "WR \u00b7 CLE",
@@ -21,7 +40,7 @@
       "published": "2026-12-27T18:33:49Z",
       "video": "https://video.twimg.com/amplify_video/2137255577344479232/vid/avc1/1920x1080/2h50Gflg3h3pMO65.mp4",
       "author_name": "Cleveland Browns",
-      "avatar": "https://pbs.twimg.com/profile_images/2127497964771807232/1YfTTRXL_normal.jpg",
+      "avatar": "",
       "author_verified": true
     },
     {
