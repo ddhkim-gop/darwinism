@@ -1,8 +1,27 @@
 {
   "team": "edj11102024",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50887544/joe-burrow-hits-tee-higgins-stride-another-bengals-td",
+      "player": "Tee Higgins",
+      "meta": "WR \u00b7 CIN",
+      "date": "2026-12-27",
+      "author": "ESPN",
+      "text": "Joe Burrow hits Tee Higgins in stride for another Bengals TD",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873145",
+      "game_id": "401873145",
+      "game_time": "Q3 1:35",
+      "play_key": "401873145:4018731453223",
+      "played_at": "2026-12-26T23:49:46Z",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/559194a8-4638-488c-84dc-bed379f06e05/559194a8-4638-488c-84dc-bed379f06e05.jpg",
+      "published": "2026-12-27T00:08:15Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/559194a8-4638-488c-84dc-bed379f06e05/559194a8-4638-488c-84dc-bed379f06e05.mp4"
+    },
     {
       "url": "https://x.com/RamsNFL/status/2136652080089858140",
       "player": "Konata Mumpfield",
