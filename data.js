@@ -15291,19 +15291,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 66
         },
         {
-          "player_id": "7553",
-          "espn_id": null,
-          "name": "Kyle Pitts Sr.",
+          "player_id": "7002",
+          "espn_id": 3929645,
+          "name": "Juwan Johnson",
           "position": "TE",
-          "team": "ATL",
-          "birth_date": "2000-10-06",
-          "college": "Florida",
-          "height": "78",
-          "weight": "250",
-          "years_exp": 5,
+          "team": "NO",
+          "birth_date": "1996-09-13",
+          "college": "Oregon",
+          "height": "76",
+          "weight": "245",
+          "years_exp": 6,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 67
+          "search_rank": 103
         },
         {
           "player_id": "7611",
@@ -18615,6 +18615,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 27, 2026 • 3:40 AM PT",
+      "transaction_id": "1442878916208398336",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Juwan Johnson",
+          "position": "TE",
+          "team": "NO"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Kyle Pitts Sr.",
+          "position": "TE",
+          "team": "ATL"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
