@@ -16416,21 +16416,6 @@ window.__STATIC_DATA__ = {
       "roster_id": 6,
       "players": [
         {
-          "player_id": "11533",
-          "espn_id": null,
-          "name": "Brandon Aubrey",
-          "position": "K",
-          "team": "DAL",
-          "birth_date": "1995-03-14",
-          "college": "Notre Dame",
-          "height": "75",
-          "weight": "218",
-          "years_exp": 3,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 91
-        },
-        {
           "player_id": "11576",
           "espn_id": null,
           "name": "Braelon Allen",
@@ -16489,6 +16474,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 633
+        },
+        {
+          "player_id": "12535",
+          "espn_id": null,
+          "name": "Isaac TeSlaa",
+          "position": "WR",
+          "team": "DET",
+          "birth_date": "2002-02-20",
+          "college": "Arkansas",
+          "height": "76",
+          "weight": "214",
+          "years_exp": 1,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 184
         },
         {
           "player_id": "13276",
@@ -18615,6 +18615,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 16,
+      "created": "Dec 28, 2026 • 1:31 PM PT",
+      "transaction_id": "1443390074111668224",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "andyxia124"
+      ],
+      "added": [
+        {
+          "name": "Isaac TeSlaa",
+          "position": "WR",
+          "team": "DET"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Brandon Aubrey",
+          "position": "K",
+          "team": "DAL"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
@@ -182823,7 +182851,8 @@ window.__STATIC_DATA__ = {
     "Ted Hurst III": "13317",
     "Kenneth Walker III": "8151",
     "Brian Thomas Jr.": "11631",
-    "Tyrone Tracy Jr.": "11655"
+    "Tyrone Tracy Jr.": "11655",
+    "Isaac TeSlaa": "12535"
   },
   "keepers": {
     "2026": {
