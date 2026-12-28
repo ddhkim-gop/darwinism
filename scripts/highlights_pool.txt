@@ -818,7 +818,6 @@ https://www.youtube.com/shorts/GG-2cJYLJDo
 https://www.youtube.com/shorts/Gc4qVPuQmMI
 https://www.youtube.com/shorts/H4G4OmHRJzA
 https://www.youtube.com/shorts/HFOYyCwxgRc
-https://www.youtube.com/shorts/HYcKAETiis0
 https://www.youtube.com/shorts/Hx1KpWA8byM
 https://www.youtube.com/shorts/HxQbNulOFOM
 https://www.youtube.com/shorts/IAPwxuAc8xM
@@ -862,6 +861,7 @@ https://www.youtube.com/shorts/RW_sKgPS_aY
 https://www.youtube.com/shorts/ReXEAbv9vnM
 https://www.youtube.com/shorts/RfW1LX2XwNs
 https://www.youtube.com/shorts/SYDkE-D32t0
+https://www.youtube.com/shorts/Skwo3iZJ0fI
 https://www.youtube.com/shorts/SmSlrlZmRDc
 https://www.youtube.com/shorts/T8mBv_5zW5w
 https://www.youtube.com/shorts/TR9nXMLXQ3U
@@ -986,7 +986,6 @@ https://www.youtube.com/shorts/vf_3iCtMP9c
 https://www.youtube.com/shorts/vr6StJkI36s
 https://www.youtube.com/shorts/w2q3jT-8U1o
 https://www.youtube.com/shorts/wEV_1K9HjP4
-https://www.youtube.com/shorts/w_u05ytqTV0
 https://www.youtube.com/shorts/x0UY-mUxYZ8
 https://www.youtube.com/shorts/x5VC6NjYSR8
 https://www.youtube.com/shorts/xafut2NyiaY
@@ -1049,8 +1048,6 @@ https://x.com/BuffaloBills/status/2136576884641276239
 https://x.com/BuffaloBills/status/2136594093996232902
 https://x.com/BuffaloBills/status/2136618066439987302
 https://x.com/ChiSportsTracks/status/2095307339750404405
-https://x.com/ChicagoBears/status/2134460427287265453
-https://x.com/ChicagoBears/status/2134461511242489999
 https://x.com/ChicagoBears/status/2134498644606750752
 https://x.com/ChicagoBears/status/2136529912810873310
 https://x.com/ChicagoBears/status/2136553154355359905
@@ -1118,6 +1115,9 @@ https://x.com/Jaguars/status/2129647777500041346
 https://x.com/Jaguars/status/2129651125896774113
 https://x.com/Jaguars/status/2129652474315505846
 https://x.com/Jaguars/status/2129652884568420360
+https://x.com/Jaguars/status/2137361470316859606
+https://x.com/Jaguars/status/2137361786441552229
+https://x.com/Jaguars/status/2137365783982342577
 https://x.com/Jojo2008_lee/status/2096034892287221948
 https://x.com/Keepitonthedeck/status/2095792747437339027
 https://x.com/Lions/status/2129641229604254103
@@ -1227,13 +1227,6 @@ https://x.com/NFL/status/2130118082026930223
 https://x.com/NFL/status/2130121844867187185
 https://x.com/NFL/status/2130126233006743594
 https://x.com/NFL/status/2130129673996968226
-https://x.com/NFL/status/2134459706865557816
-https://x.com/NFL/status/2134460011963465904
-https://x.com/NFL/status/2134460473131298947
-https://x.com/NFL/status/2134464301041873393
-https://x.com/NFL/status/2134465456191017336
-https://x.com/NFL/status/2134467213314896125
-https://x.com/NFL/status/2134471129146544188
 https://x.com/NFL/status/2134475446331068652
 https://x.com/NFL/status/2134478524568522983
 https://x.com/NFL/status/2134480207814033781
@@ -1371,6 +1364,7 @@ https://x.com/NFL/status/2137331508990095790
 https://x.com/NFL/status/2137332731063464352
 https://x.com/NFL/status/2137334298047136195
 https://x.com/NFL/status/2137336811936772301
+https://x.com/NFL/status/2137346584883187863
 https://x.com/NFLTDsVideos/status/2098243863588540602
 https://x.com/NFLTDsVideos/status/2099189736858419294
 https://x.com/NFLTDsVideos/status/2099201418368262610
