@@ -6801,6 +6801,22 @@
   "published": "2026-12-27T18:21:04Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/320031b8-4abd-4539-b4e4-ae8e240c94e8/320031b8-4abd-4539-b4e4-ae8e240c94e8.mp4"
  },
+ "https://www.espn.com/video/clip/_/id/50892572/jakobi-lane-makes-sensational-one-handed-snag": {
+  "espn_game": "401873149",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/748804c6-ea50-419e-a933-02228586dfb7/748804c6-ea50-419e-a933-02228586dfb7.jpg",
+  "published": "2026-12-27T18:21:13Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/748804c6-ea50-419e-a933-02228586dfb7/748804c6-ea50-419e-a933-02228586dfb7.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50892619/justice-hill-uses-speed-24-yard-rushing-td": {
+  "espn_game": "401873149",
+  "game_id": "401873149",
+  "game_time": "Q1 10:15",
+  "play_key": "401873149:401873149331",
+  "played_at": "2026-12-27T18:13:12Z",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/ec233915-1dfe-4eb0-a84a-692d882c5e47/ec233915-1dfe-4eb0-a84a-692d882c5e47.jpg",
+  "published": "2026-12-27T18:27:14Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ec233915-1dfe-4eb0-a84a-692d882c5e47/ec233915-1dfe-4eb0-a84a-692d882c5e47.mp4"
+ },
  "https://www.espn.com/video/clip/_/id/50893010/aaron-glenn-blast-throwing-challenge-flag-garrett-wilson-grab": {
   "espn_game": "401873151",
   "game_id": "401873151",
@@ -6910,6 +6926,12 @@
   "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/e2cb638a-856d-4774-b1e0-3620f1f4f3c7/e2cb638a-856d-4774-b1e0-3620f1f4f3c7.jpg",
   "published": "2026-12-27T20:29:20Z",
   "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/e2cb638a-856d-4774-b1e0-3620f1f4f3c7/e2cb638a-856d-4774-b1e0-3620f1f4f3c7.mp4"
+ },
+ "https://www.espn.com/video/clip/_/id/50894013/kaytron-allen-runs-lane-put-miami-ahead": {
+  "espn_game": "401873150",
+  "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/4d05632a209848ca917bb36102802454987/4d05632a209848ca917bb36102802454987.jpg",
+  "published": "2026-12-27T20:54:06Z",
+  "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/4d05632a-2098-48ca-917b-b36102802454/4d05632a-2098-48ca-917b-b36102802454.mp4"
  },
  "https://www.espn.com/video/clip/_/id/50894143/shedeur-sanders-hits-denzel-boston-5-yard-td-pass": {
   "espn_game": "401873149",
@@ -26260,6 +26282,48 @@
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2137345796710535169/img/JVbIUXAoLwfwsXG-.jpg",
   "published": "2026-12-28T00:35:10Z",
   "video": "https://video.twimg.com/amplify_video/2137345796710535169/vid/avc1/2160x3840/QhOqC5G7KJMkUK3p.mp4"
+ },
+ "https://x.com/NFL/status/2137361551678230830": {
+  "game_id": "401873154",
+  "game_time": "Q1 12:04",
+  "play_key": "401873154:401873154306",
+  "played_at": "2026-12-28T01:33:27Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137361408262361088/img/Hmjgi_DRnGEvUNFW.jpg",
+  "published": "2026-12-28T01:34:38Z",
+  "video": "https://video.twimg.com/amplify_video/2137361408262361088/vid/avc1/1920x1080/VsG0CvLAkwC0DWj_.mp4"
+ },
+ "https://x.com/NFL/status/2137366077621645343": {
+  "game_id": "401873154",
+  "game_time": "Q1 4:45",
+  "play_key": "401873154:401873154712",
+  "played_at": "2026-12-28T01:50:56Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137365835249532929/img/h2I0NNc8fg-pS3Et.jpg",
+  "published": "2026-12-28T01:52:37Z",
+  "video": "https://video.twimg.com/amplify_video/2137365835249532929/vid/avc1/1920x1080/SVQBdTFaiYpqy7Lk.mp4"
+ },
+ "https://x.com/NFL/status/2137372995735974269": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137372758103486464/img/6F9ZdR_jLVDzRHp-.jpg",
+  "published": "2026-12-28T02:20:07Z",
+  "video": "https://video.twimg.com/amplify_video/2137372758103486464/vid/avc1/1920x1080/-Rn61a3ub32ta0YW.mp4"
+ },
+ "https://x.com/NFL/status/2137375356822999383": {
+  "game_id": "401873154",
+  "game_time": "Q2 6:50",
+  "play_key": "401873154:4018731541632",
+  "played_at": "2026-12-28T02:27:48Z",
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137375103705083904/img/03rlQgK0FmISG_WI.jpg",
+  "published": "2026-12-28T02:29:30Z",
+  "video": "https://video.twimg.com/amplify_video/2137375103705083904/vid/avc1/1920x1080/B2QdOU8q6OTtjQgQ.mp4"
+ },
+ "https://x.com/NFL/status/2137381105317880090": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137380940309843968/img/311_4b3HmKNxFfBx.jpg",
+  "published": "2026-12-28T02:52:20Z",
+  "video": "https://video.twimg.com/amplify_video/2137380940309843968/vid/avc1/1920x1080/s-HODt6bOKjE-7nt.mp4"
+ },
+ "https://x.com/NFL/status/2137390676539326942": {
+  "poster": "https://pbs.twimg.com/amplify_video_thumb/2137390461790928896/img/2kc4WZ1L3r1e-P1L.jpg",
+  "published": "2026-12-28T03:30:22Z",
+  "video": "https://video.twimg.com/amplify_video/2137390461790928896/vid/avc1/1920x1080/Rnzy8v2GJscUEIZB.mp4"
  },
  "https://x.com/NFLBrasil/status/2093514185812431184": {
   "poster": "https://pbs.twimg.com/amplify_video_thumb/2093514163834269696/img/j7GWyppCmf8GOls3.jpg?name=orig",

@@ -4,24 +4,24 @@
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
-      "url": "https://x.com/Jaguars/status/2137361786441552229",
+      "url": "https://x.com/NFL/status/2137361551678230830",
       "player": "Bhayshul Tuten",
       "meta": "RB \u00b7 JAX",
       "date": "2026-12-28",
-      "author": "Jaguars",
-      "text": "One way or another! \ud83d\ude82\n\n#JAXvsDAL on NBC",
+      "author": "NFL",
+      "text": "Bhayshul Tuten to the end zone for the TD!\n\nJAXvsDAL on NBC/Peacock\nStream on @NFLPlus",
       "verified": true,
-      "faves": 489,
+      "faves": 801,
       "secs": 7,
       "game_id": "401873154",
       "game_time": "Q1 12:04",
       "play_key": "401873154:401873154306",
       "played_at": "2026-12-28T01:33:27Z",
       "poster": "https://pbs.twimg.com/amplify_video_thumb/2137361408262361088/img/Hmjgi_DRnGEvUNFW.jpg",
-      "published": "2026-12-28T01:35:34Z",
+      "published": "2026-12-28T01:34:38Z",
       "video": "https://video.twimg.com/amplify_video/2137361408262361088/vid/avc1/1920x1080/VsG0CvLAkwC0DWj_.mp4",
-      "author_name": "Jacksonville Jaguars",
-      "avatar": "",
+      "author_name": "NFL",
+      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
       "author_verified": true
     },
     {
@@ -166,6 +166,21 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/91c7806f701247f9bfe750e933270309866/91c7806f701247f9bfe750e933270309866.jpg",
       "published": "2026-12-25T18:41:15Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/91c7806f-7012-47f9-bfe7-50e933270309/91c7806f-7012-47f9-bfe7-50e933270309.mp4"
+    },
+    {
+      "url": "https://www.espn.com/video/clip/_/id/50894013/kaytron-allen-runs-lane-put-miami-ahead",
+      "player": "Kaytron Allen",
+      "meta": "RB \u00b7 MIA",
+      "date": "2026-12-27",
+      "author": "ESPN",
+      "text": "Kaytron Allen runs through a lane to put Miami ahead",
+      "verified": true,
+      "faves": 0,
+      "secs": 0,
+      "espn_game": "401873150",
+      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1227/4d05632a209848ca917bb36102802454987/4d05632a209848ca917bb36102802454987.jpg",
+      "published": "2026-12-27T20:54:06Z",
+      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/4d05632a-2098-48ca-917b-b36102802454/4d05632a-2098-48ca-917b-b36102802454.mp4"
     },
     {
       "url": "https://x.com/NFL/status/2136651437501534279",
