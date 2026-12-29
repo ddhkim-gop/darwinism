@@ -1,6 +1,6 @@
-import { api, SEASONS, COMPLETED, CURRENT, yearOptions } from "./dataService.js?v=202612292331";
-import { formatItems, lineup } from "./rules.js?v=202612292331";
-import { renderNav } from "./components/nav.js?v=202612292331";
+import { api, SEASONS, COMPLETED, CURRENT, yearOptions } from "./dataService.js?v=202612291531";
+import { formatItems, lineup } from "./rules.js?v=202612291531";
+import { renderNav } from "./components/nav.js?v=202612291531";
 
 const YEARS = SEASONS;
 let standingsData = null;
