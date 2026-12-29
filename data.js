@@ -255673,5 +255673,5 @@ window.__STATIC_DATA__ = {
     "2024",
     "2025"
   ],
-  "finished_week": 15
+  "finished_week": 16
 };
