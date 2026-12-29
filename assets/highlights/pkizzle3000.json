@@ -1,6 +1,6 @@
 {
   "team": "Pkizzle3000",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -40,27 +40,6 @@
       "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1225/91c7806f701247f9bfe750e933270309866/91c7806f701247f9bfe750e933270309866.jpg",
       "published": "2026-12-25T18:41:15Z",
       "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/91c7806f-7012-47f9-bfe7-50e933270309/91c7806f-7012-47f9-bfe7-50e933270309.mp4"
-    },
-    {
-      "url": "https://www.youtube.com/shorts/F853NRbuSC4",
-      "player": "Reggie Virgil",
-      "meta": "WR \u00b7 ARI",
-      "date": "2026-12-21",
-      "author": "AZCardinals",
-      "text": "OH MY, REGGIE \ud83d\ude31 Insane catch by the rookie #NYJvsAZ #NFL #AZCradinals (\ud83d\udcfa Fox)",
-      "verified": true,
-      "faves": 35,
-      "secs": 10,
-      "game_id": "401873135",
-      "game_time": "Q4 2:52",
-      "play_key": "401873135:4018731354287",
-      "played_at": "2026-12-21T00:03:19Z",
-      "poster": "https://i.ytimg.com/vi/F853NRbuSC4/hqdefault.jpg",
-      "published": "2026-12-21T00:07:27Z",
-      "youtube": "F853NRbuSC4",
-      "author_name": "Arizona Cardinals",
-      "avatar": "",
-      "author_verified": true
     },
     {
       "url": "https://x.com/NFL/status/2137286654901796961",
