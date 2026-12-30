@@ -15171,19 +15171,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 40
         },
         {
-          "player_id": "13293",
+          "player_id": "13281",
           "espn_id": null,
-          "name": "Ja'Kobi Lane",
+          "name": "Jordyn Tyson",
           "position": "WR",
-          "team": "BAL",
-          "birth_date": "2004-05-05",
-          "college": "USC",
-          "height": "76",
-          "weight": "205",
+          "team": "NO",
+          "birth_date": "2004-08-12",
+          "college": "Arizona State",
+          "height": "74",
+          "weight": "200",
           "years_exp": 0,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 147
+          "search_rank": 62
         },
         {
           "player_id": "13337",
@@ -15214,21 +15214,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 161
-        },
-        {
-          "player_id": "3163",
-          "espn_id": 3046779,
-          "name": "Jared Goff",
-          "position": "QB",
-          "team": "DET",
-          "birth_date": "1994-10-14",
-          "college": "California",
-          "height": "76",
-          "weight": "217",
-          "years_exp": 10,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 62
         },
         {
           "player_id": "4034",
@@ -15366,11 +15351,11 @@ window.__STATIC_DATA__ = {
           "search_rank": 5
         },
         {
-          "player_id": "NO",
+          "player_id": "BUF",
           "espn_id": null,
-          "name": "New Orleans Saints",
+          "name": "Buffalo Bills",
           "position": "DEF",
-          "team": "NO",
+          "team": "BUF",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -18615,6 +18600,84 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 12:32 AM PT",
+      "transaction_id": "1443918639420952576",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Buffalo Bills",
+          "position": "DEF",
+          "team": "BUF"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "New Orleans Saints",
+          "position": "DEF",
+          "team": "NO"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 12:30 AM PT",
+      "transaction_id": "1443918279163805696",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Jordyn Tyson",
+          "position": "WR",
+          "team": "NO"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Ja'Kobi Lane",
+          "position": "WR",
+          "team": "BAL"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 12:30 AM PT",
+      "transaction_id": "1443918084040593408",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Jared Goff",
+          "position": "QB",
+          "team": "DET"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 16,
