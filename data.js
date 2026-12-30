@@ -15678,21 +15678,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 132
         },
         {
-          "player_id": "12472",
-          "espn_id": null,
-          "name": "Raheim Sanders",
-          "position": "RB",
-          "team": "CLE",
-          "birth_date": "2002-06-08",
-          "college": "South Carolina",
-          "height": "72",
-          "weight": "230",
-          "years_exp": 1,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 690
-        },
-        {
           "player_id": "12487",
           "espn_id": null,
           "name": "Terrance Ferguson",
@@ -15813,21 +15798,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 91
         },
         {
-          "player_id": "9480",
-          "espn_id": null,
-          "name": "Brenton Strange",
-          "position": "TE",
-          "team": "JAX",
-          "birth_date": "2000-12-27",
-          "college": "Penn State",
-          "height": "76",
-          "weight": "253",
-          "years_exp": 3,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 104
-        },
-        {
           "player_id": "9488",
           "espn_id": null,
           "name": "Jaxon Smith-Njigba",
@@ -15858,11 +15828,26 @@ window.__STATIC_DATA__ = {
           "search_rank": 111
         },
         {
-          "player_id": "TB",
+          "player_id": "KC",
           "espn_id": null,
-          "name": "Tampa Bay Buccaneers",
+          "name": "Kansas City Chiefs",
           "position": "DEF",
-          "team": "TB",
+          "team": "KC",
+          "birth_date": null,
+          "college": null,
+          "height": null,
+          "weight": null,
+          "years_exp": null,
+          "status": null,
+          "injury_status": null,
+          "search_rank": null
+        },
+        {
+          "player_id": "LAR",
+          "espn_id": null,
+          "name": "Los Angeles Rams",
+          "position": "DEF",
+          "team": "LAR",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -18600,6 +18585,100 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 10:51 AM PT",
+      "transaction_id": "1444074399421444096",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "Paul_Yoon"
+      ],
+      "added": [
+        {
+          "name": "Los Angeles Rams",
+          "position": "DEF",
+          "team": "LAR"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Tampa Bay Buccaneers",
+          "position": "DEF",
+          "team": "TB"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 10:50 AM PT",
+      "transaction_id": "1444074230994993152",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "Paul_Yoon"
+      ],
+      "added": [
+        {
+          "name": "Kansas City Chiefs",
+          "position": "DEF",
+          "team": "KC"
+        }
+      ],
+      "dropped": [],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 10:50 AM PT",
+      "transaction_id": "1444074195888672768",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "Paul_Yoon"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "team": "CLE"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 10:50 AM PT",
+      "transaction_id": "1444074171444244480",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "Paul_Yoon"
+      ],
+      "added": [],
+      "dropped": [
+        {
+          "name": "Brenton Strange",
+          "position": "TE",
+          "team": "JAX"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 17,
