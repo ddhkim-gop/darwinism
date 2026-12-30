@@ -15186,21 +15186,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 62
         },
         {
-          "player_id": "13337",
-          "espn_id": null,
-          "name": "Emmett Johnson",
-          "position": "RB",
-          "team": "KC",
-          "birth_date": "2003-10-10",
-          "college": "Nebraska",
-          "height": "71",
-          "weight": "200",
-          "years_exp": 0,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 113
-        },
-        {
           "player_id": "13414",
           "espn_id": null,
           "name": "Kaelon Black",
@@ -15356,6 +15341,21 @@ window.__STATIC_DATA__ = {
           "name": "Buffalo Bills",
           "position": "DEF",
           "team": "BUF",
+          "birth_date": null,
+          "college": null,
+          "height": null,
+          "weight": null,
+          "years_exp": null,
+          "status": null,
+          "injury_status": null,
+          "search_rank": null
+        },
+        {
+          "player_id": "DEN",
+          "espn_id": null,
+          "name": "Denver Broncos",
+          "position": "DEF",
+          "team": "DEN",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -18600,6 +18600,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 12:32 AM PT",
+      "transaction_id": "1443918775375101952",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "ddhk"
+      ],
+      "added": [
+        {
+          "name": "Denver Broncos",
+          "position": "DEF",
+          "team": "DEN"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Emmett Johnson",
+          "position": "RB",
+          "team": "KC"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 17,
