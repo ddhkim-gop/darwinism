@@ -16893,6 +16893,36 @@ window.__STATIC_DATA__ = {
       "roster_id": 8,
       "players": [
         {
+          "player_id": "11533",
+          "espn_id": null,
+          "name": "Brandon Aubrey",
+          "position": "K",
+          "team": "DAL",
+          "birth_date": "1995-03-14",
+          "college": "Notre Dame",
+          "height": "75",
+          "weight": "218",
+          "years_exp": 3,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 91
+        },
+        {
+          "player_id": "11562",
+          "espn_id": null,
+          "name": "Spencer Rattler",
+          "position": "QB",
+          "team": "NO",
+          "birth_date": "2000-09-28",
+          "college": "South Carolina",
+          "height": "72",
+          "weight": "211",
+          "years_exp": 2,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 686
+        },
+        {
           "player_id": "11566",
           "espn_id": null,
           "name": "Jayden Daniels",
@@ -16923,21 +16953,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 172
         },
         {
-          "player_id": "12524",
-          "espn_id": null,
-          "name": "Shedeur Sanders",
-          "position": "QB",
-          "team": "CLE",
-          "birth_date": "2002-02-07",
-          "college": "Colorado",
-          "height": "74",
-          "weight": "212",
-          "years_exp": 1,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 227
-        },
-        {
           "player_id": "2449",
           "espn_id": 2976212,
           "name": "Stefon Diggs",
@@ -16951,21 +16966,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 105
-        },
-        {
-          "player_id": "4195",
-          "espn_id": 3050478,
-          "name": "Jake Elliott",
-          "position": "K",
-          "team": "PHI",
-          "birth_date": "1995-01-21",
-          "college": "Memphis",
-          "height": "69",
-          "weight": "167",
-          "years_exp": 9,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 214
         },
         {
           "player_id": "4217",
@@ -17118,11 +17118,11 @@ window.__STATIC_DATA__ = {
           "search_rank": 40
         },
         {
-          "player_id": "WAS",
+          "player_id": "LV",
           "espn_id": null,
-          "name": "Washington Commanders",
+          "name": "Las Vegas Raiders",
           "position": "DEF",
-          "team": "WAS",
+          "team": "LV",
           "birth_date": null,
           "college": null,
           "height": null,
@@ -18600,6 +18600,90 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 1:11 AM PT",
+      "transaction_id": "1443928531363971072",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "jonsung"
+      ],
+      "added": [
+        {
+          "name": "Brandon Aubrey",
+          "position": "K",
+          "team": "DAL"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Jake Elliott",
+          "position": "K",
+          "team": "PHI"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 1:11 AM PT",
+      "transaction_id": "1443928407061561344",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "jonsung"
+      ],
+      "added": [
+        {
+          "name": "Las Vegas Raiders",
+          "position": "DEF",
+          "team": "LV"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Washington Commanders",
+          "position": "DEF",
+          "team": "WAS"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 1:10 AM PT",
+      "transaction_id": "1443928292578041856",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "jonsung"
+      ],
+      "added": [
+        {
+          "name": "Spencer Rattler",
+          "position": "QB",
+          "team": "NO"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Shedeur Sanders",
+          "position": "QB",
+          "team": "CLE"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 17,
@@ -182943,7 +183027,8 @@ window.__STATIC_DATA__ = {
     "Kenneth Walker III": "8151",
     "Brian Thomas Jr.": "11631",
     "Tyrone Tracy Jr.": "11655",
-    "Isaac TeSlaa": "12535"
+    "Isaac TeSlaa": "12535",
+    "Spencer Rattler": "11562"
   },
   "keepers": {
     "2026": {
