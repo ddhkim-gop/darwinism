@@ -1,6 +1,6 @@
 {
   "team": "andyxia124",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
     {
@@ -41,27 +41,6 @@
       "video": "https://video.twimg.com/amplify_video/2137730112548110336/vid/avc1/1920x1080/MV7iZbu66L6-yJEF.mp4",
       "author_name": "Detroit Lions",
       "avatar": "https://pbs.twimg.com/profile_images/2135230692241924096/lma38-wy_normal.jpg",
-      "author_verified": true
-    },
-    {
-      "url": "https://x.com/NFL/status/2137336811936772301",
-      "player": "Brock Bowers",
-      "meta": "TE \u00b7 LV",
-      "date": "2026-12-27",
-      "author": "NFL",
-      "text": "Fernando Mendoza and Brock Bowers get the much needed first down \ud83d\udc4f\n\nTENvsLV on FOX/FOX One\nStream on @NFLPlus",
-      "verified": true,
-      "faves": 1049,
-      "secs": 10,
-      "game_id": "401873152",
-      "game_time": "Q4 2:45",
-      "play_key": "401873152:4018731524125",
-      "played_at": "2026-12-27T23:54:31Z",
-      "poster": "https://pbs.twimg.com/amplify_video_thumb/2137336498978787328/img/0o-d7Myzp-A8J67A.jpg",
-      "published": "2026-12-27T23:56:20Z",
-      "video": "https://video.twimg.com/amplify_video/2137336498978787328/vid/avc1/1920x1080/2JQbmtGE_FrHV2kT.mp4",
-      "author_name": "NFL",
-      "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
       "author_verified": true
     },
     {

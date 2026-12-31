@@ -1,27 +1,8 @@
 {
   "team": "ddhk",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "note": "Curated: X has no public search API, so posts are collected by hand and matched to rosters by this script.",
   "tweets": [
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50905703/jameson-williams-big-catch-sets-jahmyr-gibbs-td",
-      "player": "Jared Goff",
-      "meta": "QB \u00b7 DET",
-      "date": "2026-12-29",
-      "author": "ESPN",
-      "text": "Jameson Williams' big-time catch sets up a Jahmyr Gibbs TD",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873155",
-      "game_id": "401873155",
-      "game_time": "Q2 11:19",
-      "play_key": "401873155:4018731551181",
-      "played_at": "2026-12-29T02:01:40Z",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/2026/1228/ss_20261228_210745484_38089231275/ss_20261228_210745484_38089231275.jpg",
-      "published": "2026-12-29T02:07:44Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_210745484_3808923/ss_20261228_210745484_3808923.mp4"
-    },
     {
       "url": "https://www.espn.com/video/clip/_/id/50893137/dolphins-fake-reverse-ollie-gordon-ii-rumbles-td",
       "player": "Ollie Gordon II",
@@ -124,21 +105,6 @@
       "author_name": "NFL",
       "avatar": "https://pbs.twimg.com/profile_images/1619895559334273028/PHKS_mjX_normal.jpg",
       "author_verified": true
-    },
-    {
-      "url": "https://www.espn.com/video/clip/_/id/50892572/jakobi-lane-makes-sensational-one-handed-snag",
-      "player": "Ja'Kobi Lane",
-      "meta": "WR \u00b7 BAL",
-      "date": "2026-12-27",
-      "author": "ESPN",
-      "text": "Ja'Kobi Lane makes a sensational one-handed snag",
-      "verified": true,
-      "faves": 0,
-      "secs": 0,
-      "espn_game": "401873149",
-      "poster": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1227/748804c6-ea50-419e-a933-02228586dfb7/748804c6-ea50-419e-a933-02228586dfb7.jpg",
-      "published": "2026-12-27T18:21:13Z",
-      "video": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/748804c6-ea50-419e-a933-02228586dfb7/748804c6-ea50-419e-a933-02228586dfb7.mp4"
     }
   ]
 }
