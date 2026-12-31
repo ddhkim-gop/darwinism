@@ -17661,21 +17661,6 @@ window.__STATIC_DATA__ = {
           "search_rank": 190
         },
         {
-          "player_id": "11588",
-          "espn_id": null,
-          "name": "Jawhar Jordan",
-          "position": "RB",
-          "team": "HOU",
-          "birth_date": "1999-08-18",
-          "college": "Louisville",
-          "height": "70",
-          "weight": "185",
-          "years_exp": 2,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 643
-        },
-        {
           "player_id": "11610",
           "espn_id": null,
           "name": "Malik Washington",
@@ -17736,19 +17721,19 @@ window.__STATIC_DATA__ = {
           "search_rank": 45
         },
         {
-          "player_id": "13317",
+          "player_id": "13269",
           "espn_id": null,
-          "name": "Ted Hurst III",
-          "position": "WR",
-          "team": "TB",
-          "birth_date": "2004-07-02",
-          "college": "Georgia State",
-          "height": "75",
-          "weight": "195",
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV",
+          "birth_date": "2003-10-01",
+          "college": "Indiana",
+          "height": "77",
+          "weight": "225",
           "years_exp": 0,
           "status": "Active",
           "injury_status": null,
-          "search_rank": 196
+          "search_rank": 108
         },
         {
           "player_id": "3451",
@@ -17869,6 +17854,21 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 102
+        },
+        {
+          "player_id": "CIN",
+          "espn_id": null,
+          "name": "Cincinnati Bengals",
+          "position": "DEF",
+          "team": "CIN",
+          "birth_date": null,
+          "college": null,
+          "height": null,
+          "weight": null,
+          "years_exp": null,
+          "status": null,
+          "injury_status": null,
+          "search_rank": null
         },
         {
           "player_id": "LAC",
@@ -18585,6 +18585,62 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 8:10 PM PT",
+      "transaction_id": "1444215190399770624",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "danseung"
+      ],
+      "added": [
+        {
+          "name": "Cincinnati Bengals",
+          "position": "DEF",
+          "team": "CIN"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Ted Hurst III",
+          "position": "WR",
+          "team": "TB"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 30, 2026 • 8:09 PM PT",
+      "transaction_id": "1444214782310748160",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "danseung"
+      ],
+      "added": [
+        {
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Jawhar Jordan",
+          "position": "RB",
+          "team": "HOU"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 17,
