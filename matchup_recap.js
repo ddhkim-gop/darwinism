@@ -1,5 +1,5 @@
-import { api, SEASONS_DESC, latestPlayed, newestFirst } from "./dataService.js?v=202612302332";
-import { renderNav } from "./components/nav.js?v=202612302332";
+import { api, SEASONS_DESC, latestPlayed, newestFirst } from "./dataService.js?v=202612310154";
+import { renderNav } from "./components/nav.js?v=202612310154";
 
 renderNav();
 
