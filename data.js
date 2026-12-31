@@ -17244,6 +17244,21 @@ window.__STATIC_DATA__ = {
           "search_rank": 60
         },
         {
+          "player_id": "2306",
+          "espn_id": 2969939,
+          "name": "Jameis Winston",
+          "position": "QB",
+          "team": "NYG",
+          "birth_date": "1994-01-06",
+          "college": "Florida State",
+          "height": "76",
+          "weight": "231",
+          "years_exp": 11,
+          "status": "Active",
+          "injury_status": null,
+          "search_rank": 468
+        },
+        {
           "player_id": "4199",
           "espn_id": 3042519,
           "name": "Aaron Jones Sr.",
@@ -17257,21 +17272,6 @@ window.__STATIC_DATA__ = {
           "status": "Active",
           "injury_status": null,
           "search_rank": 85
-        },
-        {
-          "player_id": "421",
-          "espn_id": 12483,
-          "name": "Matthew Stafford",
-          "position": "QB",
-          "team": "LAR",
-          "birth_date": "1988-02-07",
-          "college": "Georgia",
-          "height": "75",
-          "weight": "214",
-          "years_exp": 17,
-          "status": "Active",
-          "injury_status": null,
-          "search_rank": 65
         },
         {
           "player_id": "4983",
@@ -18585,6 +18585,34 @@ window.__STATIC_DATA__ = {
     }
   ],
   "transactions": [
+    {
+      "season": "2026",
+      "week": 17,
+      "created": "Dec 31, 2026 • 8:24 AM PT",
+      "transaction_id": "1444399934349524992",
+      "type": "free_agent",
+      "status": "complete",
+      "teams": [
+        "spiffster"
+      ],
+      "added": [
+        {
+          "name": "Jameis Winston",
+          "position": "QB",
+          "team": "NYG"
+        }
+      ],
+      "dropped": [
+        {
+          "name": "Matthew Stafford",
+          "position": "QB",
+          "team": "LAR"
+        }
+      ],
+      "faab": 0,
+      "waiver_bid": 0,
+      "notes": null
+    },
     {
       "season": "2026",
       "week": 17,
