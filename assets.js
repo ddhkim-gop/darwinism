@@ -1,5 +1,5 @@
-import { api, CURRENT, FUTURE } from "./dataService.js?v=202612310039";
-import { renderNav } from "./components/nav.js?v=202612310039";
+import { api, CURRENT, FUTURE } from "./dataService.js?v=202612301650";
+import { renderNav } from "./components/nav.js?v=202612301650";
 
 renderNav();
 
