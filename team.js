@@ -1,6 +1,6 @@
-import { api, SEASONS, SEASONS_DESC, COMPLETED, CURRENT, FUTURE } from "./dataService.js?v=202701011831";
-import { renderNav } from "./components/nav.js?v=202701011831";
-import { ensurePlayerCardPopover, openPlayerCard } from "./playerCard.js?v=202701011831";
+import { api, SEASONS, SEASONS_DESC, COMPLETED, CURRENT, FUTURE } from "./dataService.js?v=202701011042";
+import { renderNav } from "./components/nav.js?v=202701011042";
+import { ensurePlayerCardPopover, openPlayerCard } from "./playerCard.js?v=202701011042";
 
 renderNav();
 
