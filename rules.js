@@ -1,5 +1,5 @@
-import { api, SEASONS, CURRENT } from "./dataService.js?v=202612311355";
-import { renderNav } from "./components/nav.js?v=202612311355";
+import { api, SEASONS, CURRENT } from "./dataService.js?v=202701010242";
+import { renderNav } from "./components/nav.js?v=202701010242";
 
 // Everything Sleeper knows comes from data/<season>/rules.json, which the auto-refresh
 // keeps current. Only what the league agreed on by itself is written here.
