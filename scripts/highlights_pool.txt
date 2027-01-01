@@ -827,8 +827,10 @@ https://www.youtube.com/shorts/LUqPURj65pw
 https://www.youtube.com/shorts/L_5Xp3Xw-iQ
 https://www.youtube.com/shorts/MRtO-QhLyMo
 https://www.youtube.com/shorts/Mq0ABgzC5no
+https://www.youtube.com/shorts/NMRTvFK4D4o
 https://www.youtube.com/shorts/NOFhRVdybKo
 https://www.youtube.com/shorts/NOl0lm1LLsM
+https://www.youtube.com/shorts/NQVo5TihZ6s
 https://www.youtube.com/shorts/NZJNGQ3hmuU
 https://www.youtube.com/shorts/NiKchhnHVMI
 https://www.youtube.com/shorts/NkbBqEPpQCs
@@ -849,12 +851,9 @@ https://www.youtube.com/shorts/RfW1LX2XwNs
 https://www.youtube.com/shorts/SYDkE-D32t0
 https://www.youtube.com/shorts/Skwo3iZJ0fI
 https://www.youtube.com/shorts/SmSlrlZmRDc
-https://www.youtube.com/shorts/T8mBv_5zW5w
 https://www.youtube.com/shorts/TVZej39Kgdw
 https://www.youtube.com/shorts/TW8iJy4GbWI
-https://www.youtube.com/shorts/T_TwaSui14k
 https://www.youtube.com/shorts/TaG30lw537U
-https://www.youtube.com/shorts/U-dDAyeD3Pw
 https://www.youtube.com/shorts/U7tfKcAHoEo
 https://www.youtube.com/shorts/UTWN858YWfw
 https://www.youtube.com/shorts/UdzJgyKFnPI
@@ -871,7 +870,6 @@ https://www.youtube.com/shorts/XzSqqWE3OfM
 https://www.youtube.com/shorts/Y678R_uLOIc
 https://www.youtube.com/shorts/Y7sFLyQXYxE
 https://www.youtube.com/shorts/YL5vydEZ2PQ
-https://www.youtube.com/shorts/YRIfU7P7peQ
 https://www.youtube.com/shorts/Yru-ABfatYQ
 https://www.youtube.com/shorts/Yxl6fI1Umlo
 https://www.youtube.com/shorts/ZAjQUq8KC60
@@ -889,7 +887,6 @@ https://www.youtube.com/shorts/bMG4jCOCDj8
 https://www.youtube.com/shorts/bQUJ8-0B-LM
 https://www.youtube.com/shorts/bY3hSbjueho
 https://www.youtube.com/shorts/b_-kSRU9Lao
-https://www.youtube.com/shorts/btlqhocR8qk
 https://www.youtube.com/shorts/bzjTOJxltX0
 https://www.youtube.com/shorts/cKw584gM4Vo
 https://www.youtube.com/shorts/czmmx9T0LGg
@@ -898,6 +895,7 @@ https://www.youtube.com/shorts/d0rOUCKJLa0
 https://www.youtube.com/shorts/d5pJV4RQp9I
 https://www.youtube.com/shorts/dMiOXxseF0k
 https://www.youtube.com/shorts/dmfTnfHs5A4
+https://www.youtube.com/shorts/dxuCqN2-hmc
 https://www.youtube.com/shorts/eHszdG9NXJ8
 https://www.youtube.com/shorts/eOFoQ3j4vUo
 https://www.youtube.com/shorts/eVy-MjzRaxk
@@ -936,7 +934,6 @@ https://www.youtube.com/shorts/pzDyhwyroCM
 https://www.youtube.com/shorts/pzEqG_nkRY0
 https://www.youtube.com/shorts/qAU-g88R5H4
 https://www.youtube.com/shorts/qbGeiIjJhYI
-https://www.youtube.com/shorts/qgGnjcosRYM
 https://www.youtube.com/shorts/rZK2zYip9GY
 https://www.youtube.com/shorts/sg6k2QHYsOU
 https://www.youtube.com/shorts/tBNhe74-HEQ
@@ -949,7 +946,6 @@ https://www.youtube.com/shorts/uh04PL8s7CM
 https://www.youtube.com/shorts/vOIouQQri9Y
 https://www.youtube.com/shorts/vPcdUpOJKV8
 https://www.youtube.com/shorts/vPf_I_-6vLc
-https://www.youtube.com/shorts/vTw7G-7XOvw
 https://www.youtube.com/shorts/vYv6RhSczlU
 https://www.youtube.com/shorts/vcnGtjJOqoE
 https://www.youtube.com/shorts/vf_3iCtMP9c
@@ -1194,7 +1190,6 @@ https://x.com/NFL/status/2136617275071324641
 https://x.com/NFL/status/2136617602478641627
 https://x.com/NFL/status/2136624127179964700
 https://x.com/NFL/status/2136624613199167536
-https://x.com/NFL/status/2136633715191402506
 https://x.com/NFL/status/2136634742837858371
 https://x.com/NFL/status/2136648175092199846
 https://x.com/NFL/status/2136651437501534279
@@ -1259,6 +1254,8 @@ https://x.com/NFL/status/2137381105317880090
 https://x.com/NFL/status/2137390676539326942
 https://x.com/NFL/status/2137724410937446605
 https://x.com/NFL/status/2137739562898411781
+https://x.com/NFL/status/2138711785695846846
+https://x.com/NFL/status/2138810660993774060
 https://x.com/NFLTDsVideos/status/2098243863588540602
 https://x.com/NFLTDsVideos/status/2099189736858419294
 https://x.com/NFLTDsVideos/status/2099201418368262610
@@ -1352,7 +1349,6 @@ https://x.com/Patriots/status/2129700240282341841
 https://x.com/Patriots/status/2129700522479308970
 https://x.com/Philouimette_/status/2098217922950783404
 https://x.com/RCBTweets/status/2095858475142390244
-https://x.com/RamsNFL/status/2136633977863913511
 https://x.com/RamsNFL/status/2136652080089858140
 https://x.com/RapSheet/status/2095935429207867767
 https://x.com/RapSheet/status/2095957628618723773
